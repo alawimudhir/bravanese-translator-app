@@ -2,7 +2,7 @@
   "course": {
     "id": "chimini-en",
     "title": "Chimini for English speakers",
-    "source": "Kisseberth et al., Chimiini Lexicon and Chrestomathy (2016), via the bravanese-translator dataset"
+    "source": "Kisseberth et al., Chimiini Lexicon and Chrestomathy (2019 edition), via the bravanese-translator dataset"
   },
   "units": [
     {
@@ -21,7 +21,8 @@
               "kw": [
                 "hello",
                 "welcome"
-              ]
+              ],
+              "page2019": 26
             },
             {
               "hw": "assalaamu aleekum",
@@ -29,7 +30,8 @@
               "en": "peace be on you",
               "kw": [
                 "peace"
-              ]
+              ],
+              "page2019": 99
             },
             {
               "hw": "bariida",
@@ -37,7 +39,8 @@
               "en": "good morning",
               "kw": [
                 "morning"
-              ]
+              ],
+              "page2019": 143
             },
             {
               "hw": "barsama",
@@ -45,7 +48,8 @@
               "en": "good morning (reply)",
               "kw": [
                 "morning"
-              ]
+              ],
+              "page2019": 145
             }
           ],
           "replies": [
@@ -66,7 +70,8 @@
               "kw": [
                 "news",
                 "how are you"
-              ]
+              ],
+              "page2019": 665
             },
             {
               "hw": "amaani",
@@ -75,7 +80,8 @@
               "kw": [
                 "peace",
                 "safe"
-              ]
+              ],
+              "page2019": 50
             },
             {
               "hw": "ashkali",
@@ -85,7 +91,8 @@
                 "how are you",
                 "better",
                 "fine"
-              ]
+              ],
+              "page2019": 96
             },
             {
               "hw": "waraadi",
@@ -94,7 +101,8 @@
               "kw": [
                 "goodbye",
                 "farewell"
-              ]
+              ],
+              "page2019": 1574
             }
           ],
           "replies": [
@@ -126,7 +134,8 @@
               "en": "yes",
               "kw": [
                 "yes"
-              ]
+              ],
+              "page2019": 283
             },
             {
               "hw": "a’a",
@@ -134,7 +143,8 @@
               "en": "no",
               "kw": [
                 "no"
-              ]
+              ],
+              "page2019": 8
             },
             {
               "hw": "haye",
@@ -146,7 +156,8 @@
                 "hey",
                 "well",
                 "alright"
-              ]
+              ],
+              "page2019": 464
             },
             {
               "hw": "ahsanta",
@@ -154,7 +165,8 @@
               "en": "thank you",
               "kw": [
                 "thank"
-              ]
+              ],
+              "page2019": 28
             }
           ]
         }
@@ -172,16 +184,18 @@
             {
               "hw": "maama",
               "cm": "maama",
-              "en": "mother"
+              "en": "mother",
+              "page2019": 855
             },
             {
               "hw": "baaba",
               "cm": "baaba",
-              "en": "(my) father"
+              "en": "(my) father",
+              "page2019": 119
             },
             {
               "hw": "m-aana (w-)",
-              "cm": "maana",
+              "cm": "mwaana",
               "pl": "waana",
               "en": "child, boy",
               "cls": "1/2",
@@ -191,12 +205,14 @@
                 "daughter",
                 "boy",
                 "girl"
-              ]
+              ],
+              "page2019": 66
             },
             {
               "hw": "daada",
               "cm": "daada",
-              "en": "(my) grandmother"
+              "en": "(my) grandmother",
+              "page2019": 210
             }
           ]
         },
@@ -216,7 +232,8 @@
                 "women",
                 "wives",
                 "widow"
-              ]
+              ],
+              "page2019": 658
             },
             {
               "hw": "mu-bli (wa-)",
@@ -228,17 +245,19 @@
                 "husband",
                 "man",
                 "men"
-              ]
+              ],
+              "page2019": 172
             },
             {
               "hw": "m-eenza (w-)",
-              "cm": "meenza",
+              "cm": "mweenza",
               "pl": "weenza",
               "en": "friend",
               "cls": "1/2",
               "kw": [
                 "friend"
-              ]
+              ],
+              "page2019": 295
             }
           ]
         },
@@ -253,7 +272,8 @@
               "note": "Said by a girl or woman about her older sister.",
               "kw": [
                 "sister"
-              ]
+              ],
+              "page2019": 151
             },
             {
               "hw": "mbuja",
@@ -262,7 +282,8 @@
               "note": "Said by a boy or man about his sister.",
               "kw": [
                 "sister"
-              ]
+              ],
+              "page2019": 885
             },
             {
               "hw": "mkula",
@@ -271,7 +292,8 @@
               "note": "Said by a boy or man about his elder brother.",
               "kw": [
                 "brother"
-              ]
+              ],
+              "page2019": 901
             }
           ]
         }
@@ -289,27 +311,32 @@
             {
               "hw": "-mo(oyi)",
               "cm": "mooyi",
-              "en": "one"
+              "en": "one",
+              "page2019": 909
             },
             {
               "hw": "m-bili",
               "cm": "mbili",
-              "en": "two"
+              "en": "two",
+              "page2019": 167
             },
             {
               "hw": "-tatu",
               "cm": "tatu",
-              "en": "three"
+              "en": "three",
+              "page2019": 1459
             },
             {
               "hw": "-nne",
               "cm": "nne",
-              "en": "four"
+              "en": "four",
+              "page2019": 969
             },
             {
               "hw": "-taano",
               "cm": "taano",
-              "en": "five"
+              "en": "five",
+              "page2019": 1359
             }
           ]
         },
@@ -320,27 +347,32 @@
             {
               "hw": "sita",
               "cm": "sita",
-              "en": "six"
+              "en": "six",
+              "page2019": 1282
             },
             {
               "hw": "saba",
               "cm": "saba",
-              "en": "seven"
+              "en": "seven",
+              "page2019": 1186
             },
             {
               "hw": "naane",
               "cm": "naane",
-              "en": "eight"
+              "en": "eight",
+              "page2019": 948
             },
             {
               "hw": "keendra",
               "cm": "keendra",
-              "en": "nine"
+              "en": "nine",
+              "page2019": 661
             },
             {
               "hw": "i-kumi",
               "cm": "ikumi",
-              "en": "ten"
+              "en": "ten",
+              "page2019": 742
             },
             {
               "hw": "na",
@@ -349,7 +381,8 @@
               "kw": [
                 "and",
                 "teen"
-              ]
+              ],
+              "page2019": 929
             }
           ],
           "pin": [
@@ -371,14 +404,15 @@
             {
               "hw": "maayi",
               "cm": "maayi",
-              "en": "water"
+              "en": "water",
+              "page2019": 880
             },
             {
               "hw": "ch-aayi (z-)",
               "cm": "chaayi",
-              "pl": "zaayi",
               "en": "tea",
-              "cls": "7/8"
+              "cls": "7/8",
+              "page2019": 112
             },
             {
               "hw": "ku-na",
@@ -387,7 +421,8 @@
               "kw": [
                 "drink",
                 "drank"
-              ]
+              ],
+              "page2019": 937
             },
             {
               "hw": "ni",
@@ -396,7 +431,8 @@
               "kw": [
                 "is",
                 "are"
-              ]
+              ],
+              "page2019": 965
             }
           ]
         },
@@ -413,7 +449,8 @@
               "kw": [
                 "bread",
                 "cake"
-              ]
+              ],
+              "page2019": 652
             },
             {
               "hw": "rooti",
@@ -421,7 +458,8 @@
               "en": "wheat bread",
               "kw": [
                 "bread"
-              ]
+              ],
+              "page2019": 1175
             },
             {
               "hw": "ku-ja",
@@ -431,7 +469,8 @@
                 "eat",
                 "food",
                 "ate"
-              ]
+              ],
+              "page2019": 554
             },
             {
               "hw": "ch-aakuja (z-)",
@@ -439,7 +478,8 @@
               "en": "food",
               "kw": [
                 "food"
-              ]
+              ],
+              "page2019": 40
             }
           ],
           "pin": [
@@ -461,7 +501,8 @@
               "hw": "nuumba",
               "cm": "nuumba",
               "en": "house",
-              "cls": "9/10"
+              "cls": "9/10",
+              "page2019": 979
             },
             {
               "hw": "karka",
@@ -469,14 +510,16 @@
               "en": "in",
               "kw": [
                 "in"
-              ]
+              ],
+              "page2019": 643
             },
             {
               "hw": "m-laango (mi-)",
               "cm": "mlaango",
               "pl": "milaango",
               "en": "door",
-              "cls": "3/4"
+              "cls": "3/4",
+              "page2019": 794
             },
             {
               "hw": "leelo",
@@ -485,7 +528,8 @@
               "kw": [
                 "today",
                 "now"
-              ]
+              ],
+              "page2019": 801
             }
           ],
           "pin": [
@@ -494,5 +538,10 @@
         }
       ]
     }
-  ]
+  ],
+  "respell": {
+    "_note": "The 2016 dataset drops the w in mw- words. Words starting with these are respelled to match the 2019 dictionary.",
+    "maana": "mwaana",
+    "meenza": "mweenza"
+  }
 }

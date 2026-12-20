@@ -57,7 +57,7 @@ function Intro({ ex }: { ex: Extract<Exercise, { kind: 'intro' }> }) {
         {w.cls ? <Text style={styles.detail}>noun class {w.cls}</Text> : null}
         {w.note ? <Text style={[styles.detail, { marginTop: 10, textAlign: 'center' }]}>{w.note}</Text> : null}
       </Card>
-      {w.page ? <Text style={styles.source}>Dictionary page {w.page}</Text> : null}
+      {w.page ? <Text style={styles.source}>Dictionary (2019 edition), PDF page {w.page}</Text> : null}
     </View>
   );
 }

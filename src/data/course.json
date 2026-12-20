@@ -2,7 +2,7 @@
  "course": {
   "id": "chimini-en",
   "title": "Chimini for English speakers",
-  "source": "Kisseberth et al., Chimiini Lexicon and Chrestomathy (2016), via the bravanese-translator dataset"
+  "source": "Kisseberth et al., Chimiini Lexicon and Chrestomathy (2019 edition), via the bravanese-translator dataset"
  },
  "units": [
   {
@@ -21,7 +21,7 @@
         "hello",
         "welcome"
        ],
-       "page": 45,
+       "page": 26,
        "ascii": "ahlan"
       },
       {
@@ -30,7 +30,7 @@
        "kw": [
         "peace"
        ],
-       "page": 105,
+       "page": 99,
        "ascii": "assalaamu aleekum"
       },
       {
@@ -39,7 +39,7 @@
        "kw": [
         "morning"
        ],
-       "page": 142,
+       "page": 143,
        "ascii": "bariida"
       },
       {
@@ -48,7 +48,7 @@
        "kw": [
         "morning"
        ],
-       "page": 144,
+       "page": 145,
        "ascii": "barsama"
       }
      ],
@@ -71,7 +71,7 @@
         "news",
         "how are you"
        ],
-       "page": 580,
+       "page": 665,
        "ascii": "khabari gani"
       },
       {
@@ -81,7 +81,7 @@
         "peace",
         "safe"
        ],
-       "page": 64,
+       "page": 50,
        "ascii": "amaani"
       },
       {
@@ -92,7 +92,7 @@
         "better",
         "fine"
        ],
-       "page": 102,
+       "page": 96,
        "ascii": "ashkali"
       },
       {
@@ -102,7 +102,7 @@
         "goodbye",
         "farewell"
        ],
-       "page": 1359,
+       "page": 1574,
        "ascii": "waraadi"
       }
      ],
@@ -136,7 +136,7 @@
        "kw": [
         "yes"
        ],
-       "page": 259,
+       "page": 283,
        "ascii": "ee"
       },
       {
@@ -145,7 +145,7 @@
        "kw": [
         "no"
        ],
-       "page": 29,
+       "page": 8,
        "ascii": "a'a"
       },
       {
@@ -158,7 +158,7 @@
         "well",
         "alright"
        ],
-       "page": 410,
+       "page": 464,
        "ascii": "haye"
       },
       {
@@ -167,7 +167,7 @@
        "kw": [
         "thank"
        ],
-       "page": 46,
+       "page": 28,
        "ascii": "ahsanta"
       }
      ],
@@ -187,17 +187,17 @@
       {
        "cm": "maama",
        "en": "mother",
-       "page": 746,
+       "page": 855,
        "ascii": "maama"
       },
       {
        "cm": "baaba",
        "en": "(my) father",
-       "page": 122,
+       "page": 119,
        "ascii": "baaba"
       },
       {
-       "cm": "maana",
+       "cm": "mwaana",
        "pl": "waana",
        "en": "child, boy",
        "cls": "1/2",
@@ -208,14 +208,14 @@
         "boy",
         "girl"
        ],
-       "page": 76,
-       "ascii": "maana",
+       "page": 66,
+       "ascii": "mwaana",
        "plAscii": "waana"
       },
       {
        "cm": "daada",
        "en": "(my) grandmother",
-       "page": 197,
+       "page": 210,
        "ascii": "daada"
       }
      ],
@@ -244,7 +244,7 @@
         "wives",
         "widow"
        ],
-       "page": 575,
+       "page": 658,
        "ascii": "muke",
        "plAscii": "wake"
       },
@@ -258,20 +258,20 @@
         "man",
         "men"
        ],
-       "page": 165,
+       "page": 172,
        "ascii": "mubli",
        "plAscii": "wabli"
       },
       {
-       "cm": "meenza",
+       "cm": "mweenza",
        "pl": "weenza",
        "en": "friend",
        "cls": "1/2",
        "kw": [
         "friend"
        ],
-       "page": 269,
-       "ascii": "meenza",
+       "page": 295,
+       "ascii": "mweenza",
        "plAscii": "weenza"
       }
      ],
@@ -288,7 +288,7 @@
        "kw": [
         "sister"
        ],
-       "page": 148,
+       "page": 151,
        "ascii": "baaya"
       },
       {
@@ -298,7 +298,7 @@
        "kw": [
         "sister"
        ],
-       "page": 770,
+       "page": 885,
        "ascii": "mbuja"
       },
       {
@@ -308,7 +308,7 @@
        "kw": [
         "brother"
        ],
-       "page": 784,
+       "page": 901,
        "ascii": "mkula"
       }
      ],
@@ -328,31 +328,31 @@
       {
        "cm": "mooyi",
        "en": "one",
-       "page": 790,
+       "page": 909,
        "ascii": "mooyi"
       },
       {
        "cm": "mbili",
        "en": "two",
-       "page": 161,
+       "page": 167,
        "ascii": "mbili"
       },
       {
        "cm": "tatu",
        "en": "three",
-       "page": 1265,
+       "page": 1459,
        "ascii": "tatu"
       },
       {
        "cm": "nne",
        "en": "four",
-       "page": 841,
+       "page": 969,
        "ascii": "nne"
       },
       {
        "cm": "taano",
        "en": "five",
-       "page": 1180,
+       "page": 1359,
        "ascii": "taano"
       }
      ],
@@ -365,31 +365,31 @@
       {
        "cm": "sita",
        "en": "six",
-       "page": 1116,
+       "page": 1282,
        "ascii": "sita"
       },
       {
        "cm": "saba",
        "en": "seven",
-       "page": 1032,
+       "page": 1186,
        "ascii": "saba"
       },
       {
        "cm": "naane",
        "en": "eight",
-       "page": 823,
+       "page": 948,
        "ascii": "naane"
       },
       {
        "cm": "keendra",
        "en": "nine",
-       "page": 577,
+       "page": 661,
        "ascii": "keendra"
       },
       {
        "cm": "ikumi",
        "en": "ten",
-       "page": 646,
+       "page": 742,
        "ascii": "ikumi"
       },
       {
@@ -399,7 +399,7 @@
         "and",
         "teen"
        ],
-       "page": 806,
+       "page": 929,
        "ascii": "na"
       }
      ],
@@ -423,15 +423,15 @@
        "page": 577
       },
       {
-       "cm": "maana na weenzá",
+       "cm": "mwaana na weenzá",
        "en": "a boy and friends",
-       "ascii": "maana na weenza",
+       "ascii": "mwaana na weenza",
        "page": 269
       },
       {
-       "cm": "maana na meenzá",
+       "cm": "mwaana na mweenzá",
        "en": "a boy and a friend",
-       "ascii": "maana na meenza",
+       "ascii": "mwaana na mweenza",
        "page": 269
       }
      ]
@@ -450,17 +450,15 @@
       {
        "cm": "maayi",
        "en": "water",
-       "page": 765,
+       "page": 880,
        "ascii": "maayi"
       },
       {
        "cm": "chaayi",
-       "pl": "zaayi",
        "en": "tea",
        "cls": "7/8",
-       "page": 115,
-       "ascii": "chaayi",
-       "plAscii": "zaayi"
+       "page": 112,
+       "ascii": "chaayi"
       },
       {
        "cm": "kuna",
@@ -469,7 +467,7 @@
         "drink",
         "drank"
        ],
-       "page": 813,
+       "page": 937,
        "ascii": "kuna"
       },
       {
@@ -479,7 +477,7 @@
         "is",
         "are"
        ],
-       "page": 837,
+       "page": 965,
        "ascii": "ni"
       }
      ],
@@ -498,7 +496,7 @@
         "bread",
         "cake"
        ],
-       "page": 570,
+       "page": 652,
        "ascii": "mkate",
        "plAscii": "mikate"
       },
@@ -508,7 +506,7 @@
        "kw": [
         "bread"
        ],
-       "page": 1023,
+       "page": 1175,
        "ascii": "rooti"
       },
       {
@@ -519,7 +517,7 @@
         "food",
         "ate"
        ],
-       "page": 488,
+       "page": 554,
        "ascii": "kuja"
       },
       {
@@ -528,7 +526,7 @@
        "kw": [
         "food"
        ],
-       "page": 56,
+       "page": 40,
        "ascii": "chaakuja"
       }
      ],
@@ -540,15 +538,15 @@
        "page": 1023
       },
       {
-       "cm": "maana na mikaté",
+       "cm": "mwaana na mikaté",
        "en": "a boy and cakes",
-       "ascii": "maana na mikate",
+       "ascii": "mwaana na mikate",
        "page": 570
       },
       {
-       "cm": "maana na mkaté",
+       "cm": "mwaana na mkaté",
        "en": "a boy and bread",
-       "ascii": "maana na mkate",
+       "ascii": "mwaana na mkate",
        "page": 570
       }
      ]
@@ -568,7 +566,7 @@
        "cm": "nuumba",
        "en": "house",
        "cls": "9/10",
-       "page": 850,
+       "page": 979,
        "ascii": "nuumba"
       },
       {
@@ -577,7 +575,7 @@
        "kw": [
         "in"
        ],
-       "page": 562,
+       "page": 643,
        "ascii": "karka"
       },
       {
@@ -585,7 +583,7 @@
        "pl": "milaango",
        "en": "door",
        "cls": "3/4",
-       "page": 692,
+       "page": 794,
        "ascii": "mlaango",
        "plAscii": "milaango"
       },
@@ -596,7 +594,7 @@
         "today",
         "now"
        ],
-       "page": 698,
+       "page": 801,
        "ascii": "leelo"
       }
      ],

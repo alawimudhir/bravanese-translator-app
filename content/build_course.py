@@ -67,6 +67,18 @@ def load_review(path):
     return decisions
 
 
+def respell(text, rules):
+    """Put back the w that the 2016 extraction dropped (maana -> mwaana)."""
+    def fix(m):
+        word = m.group(0)
+        folded = ascii_fold(word).lower()
+        for old, new in rules.items():
+            if folded.startswith(old):
+                return word[:1] + "w" + word[1:]
+        return word
+    return re.sub(r"[^\W\d_]+", fix, text) if rules else text
+
+
 def usable(s):
     if s.get("register"):
         return False
@@ -124,6 +136,7 @@ def word_matches(word, toks):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True, help="path to the bravanese-translator folder")
+    ap.add_argument("--check", help="text of the 2019 dictionary (pdftotext -layout); every word and sentence must appear in it")
     args = ap.parse_args()
 
     lexicon, sentences = load(args)
@@ -133,6 +146,9 @@ def main():
 
     with open(os.path.join(HERE, "seed.json"), encoding="utf-8") as f:
         seed = json.load(f)
+    rules = {k: v for k, v in seed.pop("respell", {}).items() if not k.startswith("_")}
+    for s in sentences:
+        s["bravanese_original"] = respell(s["bravanese_original"], rules)
     review_path = os.path.join(HERE, "review.csv")
     decisions = load_review(review_path)
     review_rows = []
@@ -147,7 +163,7 @@ def main():
                 if not e:
                     problems.append(f"{lesson['id']}: headword not in lexicon: {w['hw']}")
                     continue
-                w["page"] = e.get("page")
+                w["page"] = w.pop("page2019", None) or e.get("page")
                 w["ascii"] = ascii_fold(w["cm"]).lower()
                 if w.get("pl"):
                     w["plAscii"] = ascii_fold(w["pl"]).lower()
@@ -202,6 +218,21 @@ def main():
                 used_sentences.add(s["bravanese_original"].strip())
                 out.append({"cm": cm, "en": en, "ascii": " ".join(tokens(cm)), "page": s.get("page")})
             lesson["sentences"] = out
+
+    if args.check:
+        def squash(s):
+            return re.sub(r"\s+", " ", ascii_fold(s.replace("/", "").replace("ʰ", "")).lower())
+        with open(args.check, encoding="utf-8") as f:
+            book = squash(f.read())
+        for unit in seed["units"]:
+            for lesson in unit["lessons"]:
+                for w in lesson["words"]:
+                    for form in filter(None, (w["cm"], w.get("pl"))):
+                        if not re.search(r"\b" + re.escape(squash(form)) + r"\b", book):
+                            problems.append(f"{lesson['id']}: word not in the 2019 dictionary: {form}")
+                for s in lesson["sentences"]:
+                    if squash(s["cm"]).rstrip(".!?") not in book:
+                        problems.append(f"{lesson['id']}: sentence not in the 2019 dictionary: {s['cm']}")
 
     if problems:
         print("\n".join(problems), file=sys.stderr)
