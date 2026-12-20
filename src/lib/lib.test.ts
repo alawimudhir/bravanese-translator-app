@@ -5,6 +5,7 @@ import type { Course } from './course.ts';
 import { checkTyped, fold } from './answer.ts';
 import { buildLesson, buildPractice } from './exercises.ts';
 import { seeded } from './random.ts';
+import { grade } from './grade.ts';
 import { emptyProgress, finishLesson, currentStreak, reviewWord, weakestWords } from './progress-core.ts';
 
 const course: Course = JSON.parse(readFileSync(new URL('../data/course.json', import.meta.url), 'utf8'));
@@ -71,8 +72,6 @@ test('missed words come back first in practice', () => {
   p = reviewWord(p, 'kuna', true, now);
   assert.deepEqual(weakestWords(p, ['maayi', 'chaayi', 'kuna', 'never-seen'], 2, now), ['chaayi', 'kuna']);
 });
-
-import { grade } from './grade.ts';
 
 test('grading each kind of answer', () => {
   const lesson = lessons.find((l) => l.sentences.length >= 2)!;

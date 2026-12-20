@@ -1,5 +1,5 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { ExerciseView } from '../../components/ExerciseView';
 import { Page } from '../../components/Page';
@@ -21,7 +21,7 @@ export default function LessonScreen() {
   const found = isPractice ? undefined : findLesson(String(id));
 
   // Build the exercise list once per visit.
-  const initial = useMemo<Exercise[]>(() => {
+  const [initial] = useState<Exercise[]>(() => {
     if (isPractice) {
       const known = allWords.filter((w) => progress.words[w.ascii]).map((w) => w.ascii);
       const pick = new Set(weakestWords(progress, known, 8, Date.now()));
@@ -30,8 +30,7 @@ export default function LessonScreen() {
     if (!found) return [];
     const seenBefore = (progress.completed[found.lesson.id] ?? 0) > 0;
     return buildLesson(found.lesson, allWords, allSentences, Math.random, { intros: !seenBefore });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [id]);
+  });
 
   const [queue, setQueue] = useState<Exercise[]>(initial);
   const [pos, setPos] = useState(0);

@@ -19,6 +19,8 @@
   "devDependencies": {
     "@types/node": "^22.20.8",
     "@types/react": "~19.3.0",
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~58.0.4",
     "typescript": "~6.0.3"
   },
   "scripts": {
@@ -28,7 +30,8 @@
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
     "test": "node --test --experimental-strip-types src/lib/*.test.ts",
-    "content": "python3 content/build_course.py --data ../bravanese-translator"
+    "content": "python3 content/build_course.py --data ../bravanese-translator",
+    "lint": "expo lint"
   },
   "private": true
 }

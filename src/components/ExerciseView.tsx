@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
 import type { Exercise } from '../lib/exercises';
 import type { Answer } from '../lib/grade';
@@ -72,7 +72,6 @@ function Pick(props: {
   onAnswer: (a: Answer | null) => void;
 }) {
   const [picked, setPicked] = useState<string | null>(null);
-  useEffect(() => setPicked(null), [props.prompt]);
   return (
     <View>
       <Title>{props.title}</Title>
