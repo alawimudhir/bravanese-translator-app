@@ -83,9 +83,11 @@ export function buildLesson(
 
   const sentences = sample(lesson.sentences, 4, rng);
   const allEn = sentencePool.map((s) => s.en);
-  const allTiles = sentencePool.flatMap(sentenceWords);
+  const allTiles = Array.from(new Set([...sentencePool.flatMap(sentenceWords), ...cmPool.filter((c) => !c.includes(' '))]));
+  const enchoices = new Set(allEn);
   sentences.forEach((sentence, i) => {
-    if (i % 2 === 0) {
+    // A meaning question needs at least two wrong answers; otherwise build the sentence instead.
+    if (i % 2 === 0 && enchoices.size >= 3) {
       out.push({ kind: 'sentenceMeaning', sentence, answer: sentence.en, choices: choicesFor(sentence.en, allEn, 3, rng) });
     } else {
       const answer = sentenceWords(sentence);

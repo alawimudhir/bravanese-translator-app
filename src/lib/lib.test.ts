@@ -91,3 +91,27 @@ test('grading each kind of answer', () => {
     assert.equal(grade(typed, typed.word.cm.toUpperCase()).correct, true);
   }
 });
+
+test('lessons only use words taught so far', () => {
+  lessons.forEach((lesson, i) => {
+    const sofar = lessons.slice(0, i + 1);
+    const words = sofar.flatMap((l) => l.words);
+    const known = new Set(words.flatMap((w) => [w.ascii, w.plAscii, ...w.ascii.split(' ')]).filter(Boolean));
+    const exs = buildLesson(lesson, words, sofar.flatMap((l) => l.sentences), seeded(i));
+    const en = new Set(words.map((w) => w.en));
+    const cm = new Set(words.map((w) => w.cm));
+    for (const ex of exs) {
+      if (ex.kind === 'pickMeaning') for (const c of ex.choices) assert.ok(en.has(c), `${lesson.id}: ${c}`);
+      if (ex.kind === 'pickWord') for (const c of ex.choices) assert.ok(cm.has(c), `${lesson.id}: ${c}`);
+      if ('choices' in ex) assert.ok(ex.choices.length >= (ex.kind === 'plural' ? 2 : 3), `${lesson.id}: ${ex.kind} has only ${ex.choices.length} options`);
+    }
+    for (const s of lesson.sentences) {
+      for (const t of fold(s.cm).split(' ')) assert.ok(known.has(t), `${lesson.id}: "${t}" in "${s.cm}" not taught yet`);
+    }
+  });
+});
+
+test('no sentence appears in two lessons', () => {
+  const all = lessons.flatMap((l) => l.sentences.map((s) => s.cm));
+  assert.equal(new Set(all).size, all.length);
+});

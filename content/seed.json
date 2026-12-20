@@ -156,9 +156,6 @@
                 "thank"
               ]
             }
-          ],
-          "pin": [
-            "Sultaani chimaambila ahsanta maanawá."
           ]
         }
       ]
@@ -186,7 +183,7 @@
               "hw": "m-aana (w-)",
               "cm": "maana",
               "pl": "waana",
-              "en": "child",
+              "en": "child, boy",
               "cls": "1/2",
               "kw": [
                 "child",
@@ -344,14 +341,20 @@
               "hw": "i-kumi",
               "cm": "ikumi",
               "en": "ten"
+            },
+            {
+              "hw": "na",
+              "cm": "na",
+              "en": "and",
+              "kw": [
+                "and",
+                "teen"
+              ]
             }
           ],
           "pin": [
-            "askari sita",
             "ikumi na sita",
-            "askarii saba",
-            "ikumi na naane",
-            "skapu zinaane"
+            "ikumi na naane"
           ]
         }
       ]
@@ -385,10 +388,16 @@
                 "drink",
                 "drank"
               ]
+            },
+            {
+              "hw": "ni",
+              "cm": "ni",
+              "en": "is, are",
+              "kw": [
+                "is",
+                "are"
+              ]
             }
-          ],
-          "pin": [
-            "Chaayi ni chimulo."
           ]
         },
         {
@@ -434,8 +443,7 @@
             }
           ],
           "pin": [
-            "kuja rooti",
-            "Chiwa’ulila rooti."
+            "kuja rooti"
           ]
         }
       ]
@@ -456,6 +464,14 @@
               "cls": "9/10"
             },
             {
+              "hw": "karka",
+              "cm": "karka",
+              "en": "in",
+              "kw": [
+                "in"
+              ]
+            },
+            {
               "hw": "m-laango (mi-)",
               "cm": "mlaango",
               "pl": "milaango",
@@ -473,8 +489,7 @@
             }
           ],
           "pin": [
-            "karka nuumba",
-            "ndrani ya nuumba"
+            "karka nuumba"
           ]
         }
       ]

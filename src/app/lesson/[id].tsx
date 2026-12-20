@@ -12,7 +12,6 @@ import { weakestWords } from '../../lib/progress-core';
 import { colors } from '../../lib/theme';
 
 const HEARTS = 5;
-const allSentences = allLessons.flatMap((l) => l.sentences);
 
 export default function LessonScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -23,13 +22,21 @@ export default function LessonScreen() {
   // Build the exercise list once per visit.
   const [initial] = useState<Exercise[]>(() => {
     if (isPractice) {
-      const known = allWords.filter((w) => progress.words[w.ascii]).map((w) => w.ascii);
-      const pick = new Set(weakestWords(progress, known, 8, Date.now()));
-      return buildPractice(allWords.filter((w) => pick.has(w.ascii)), allWords, Math.random);
+      const met = allWords.filter((w) => progress.words[w.ascii]);
+      const pick = new Set(weakestWords(progress, met.map((w) => w.ascii), 8, Date.now()));
+      return buildPractice(allWords.filter((w) => pick.has(w.ascii)), met, Math.random);
     }
     if (!found) return [];
+    // Answer options only use words from this lesson and the ones before it.
+    const sofar = allLessons.slice(0, found.index + 1);
     const seenBefore = (progress.completed[found.lesson.id] ?? 0) > 0;
-    return buildLesson(found.lesson, allWords, allSentences, Math.random, { intros: !seenBefore });
+    return buildLesson(
+      found.lesson,
+      sofar.flatMap((l) => l.words),
+      sofar.flatMap((l) => l.sentences),
+      Math.random,
+      { intros: !seenBefore },
+    );
   });
 
   const [queue, setQueue] = useState<Exercise[]>(initial);

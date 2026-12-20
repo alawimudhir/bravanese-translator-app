@@ -97,6 +97,16 @@ def english_fits(word, en):
     return any(re.search(r"\b" + re.escape(k), low) for k in keywords(word))
 
 
+def token_known(tok, words):
+    for w in words:
+        for f in (w["ascii"], w.get("plAscii")):
+            if f and " " not in f and tok == f:
+                return True
+        if " " in w["ascii"] and tok in w["ascii"].split():
+            return True
+    return False
+
+
 def word_matches(word, toks):
     forms = {ascii_fold(word["cm"]).lower()}
     if word.get("pl"):
@@ -128,6 +138,8 @@ def main():
     review_rows = []
     problems = []
 
+    taught = []  # words from this and earlier lessons
+    used_sentences = set()  # a sentence appears in one lesson only
     for unit in seed["units"]:
         for lesson in unit["lessons"]:
             for w in lesson["words"]:
@@ -141,12 +153,17 @@ def main():
                     w["plAscii"] = ascii_fold(w["pl"]).lower()
                 del w["hw"]
 
+            taught.extend(lesson["words"])
             pinned = lesson.pop("pin", [])
-            chosen, seen = [], set()
+            chosen, seen = [], set(used_sentences)
             for text in pinned:
                 hit = next((s for s in sentences if s["bravanese_original"].strip() == text), None)
                 if not hit:
                     problems.append(f"{lesson['id']}: pinned sentence not found: {text}")
+                    continue
+                unknown = [t for t in tokens(text) if not token_known(t, taught)]
+                if unknown:
+                    problems.append(f"{lesson['id']}: pinned sentence uses untaught words {unknown}: {text}")
                     continue
                 chosen.append((hit, "pinned"))
                 seen.add(text)
@@ -158,6 +175,8 @@ def main():
                 if " ".join(tokens(text)) in {w["ascii"] for w in lesson["words"]}:
                     continue  # the bare word itself, already taught as vocabulary
                 toks = tokens(text)
+                if "-" in text or not all(token_known(t, taught) for t in toks):
+                    continue  # only sentences made entirely of words the learner has met
                 if any(word_matches(w, toks) and english_fits(w, s["english"]) for w in lesson["words"]):
                     candidates.append(s)
                     seen.add(text)
@@ -180,6 +199,7 @@ def main():
                                     "english_fix": (d or {}).get("english_fix", "")})
                 if status == "drop":
                     continue
+                used_sentences.add(s["bravanese_original"].strip())
                 out.append({"cm": cm, "en": en, "ascii": " ".join(tokens(cm)), "page": s.get("page")})
             lesson["sentences"] = out
 

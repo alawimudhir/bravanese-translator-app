@@ -9,7 +9,10 @@ Android app later from the same code.
 ## What's in it
 
 - 5 units and 11 lessons: greetings, family, numbers, food and drink, at home.
-  That's 42 words and about 70 example sentences, all taken from the dictionary.
+  That's 45 words and 10 example sentences, all taken from the dictionary.
+  Lessons only use words you have already been taught: answer options come from
+  this and earlier lessons, and an example sentence is used only if every word
+  in it has been taught.
 - Exercise types: new word cards, pick the meaning, choose the Chimini word,
   match pairs, pick the reply to a greeting, pick the plural, sentence meaning,
   build a sentence from tiles, and type the word. Typed answers ignore accents,

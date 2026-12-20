@@ -124,44 +124,7 @@
        "waraadi"
       ]
      ],
-     "sentences": [
-      {
-       "cm": "ka amaani",
-       "en": "peacefully",
-       "ascii": "ka amaani",
-       "page": 64
-      },
-      {
-       "cm": "khpa waraadi",
-       "en": "to bid farewell",
-       "ascii": "khpa waraadi",
-       "page": 1359
-      },
-      {
-       "cm": "Mpele waraadi.",
-       "en": "He bid me farewell.",
-       "ascii": "mpele waraadi",
-       "page": 1359
-      },
-      {
-       "cm": "Waraadi nnakiyolokelá.",
-       "en": "Goodbye! I am going.",
-       "ascii": "waraadi nnakiyolokela",
-       "page": 1359
-      },
-      {
-       "cm": "ndila ya amaani",
-       "en": "a safe road",
-       "ascii": "ndila ya amaani",
-       "page": 64
-      },
-      {
-       "cm": "amaani kamba numbaani",
-       "en": "as safe as in a house",
-       "ascii": "amaani kamba numbaani",
-       "page": 64
-      }
-     ]
+     "sentences": []
     },
     {
      "id": "greetings-3",
@@ -208,50 +171,7 @@
        "ascii": "ahsanta"
       }
      ],
-     "sentences": [
-      {
-       "cm": "Sultaani chimaambila ahsanta maanawá.",
-       "en": "The sultan said: thank you, my son.",
-       "ascii": "sultaani chimaambila ahsanta maanawa",
-       "page": 46
-      },
-      {
-       "cm": "Haye maama.",
-       "en": "Yes, mother.",
-       "ascii": "haye maama",
-       "page": 410
-      },
-      {
-       "cm": "Haye mzeele.",
-       "en": "Hey, old woman!",
-       "ascii": "haye mzeele",
-       "page": 410
-      },
-      {
-       "cm": "Haye nakhsuulaní.",
-       "en": "Yes, what do you want?",
-       "ascii": "haye nakhsuulani",
-       "page": 410
-      },
-      {
-       "cm": "Haye mpelekele.",
-       "en": "Alright, take it to him.",
-       "ascii": "haye mpelekele",
-       "page": 410
-      },
-      {
-       "cm": "Ee nnayo mtanaani.",
-       "en": "Yes, it is in the room.",
-       "ascii": "ee nnayo mtanaani",
-       "page": 1403
-      },
-      {
-       "cm": "Ee yiko mezaani.",
-       "en": "Yes, it is on the table.",
-       "ascii": "ee yiko mezaani",
-       "page": 774
-      }
-     ]
+     "sentences": []
     }
    ]
   },
@@ -279,7 +199,7 @@
       {
        "cm": "maana",
        "pl": "waana",
-       "en": "child",
+       "en": "child, boy",
        "cls": "1/2",
        "kw": [
         "child",
@@ -301,40 +221,10 @@
      ],
      "sentences": [
       {
-       "cm": "maana wiitu",
-       "en": "our child",
-       "ascii": "maana wiitu",
-       "page": 479
-      },
-      {
-       "cm": "maanaa mule",
-       "en": "tall child",
-       "ascii": "maanaa mule",
-       "page": 76
-      },
-      {
-       "cm": "maana waawo",
-       "en": "their child",
-       "ascii": "maana waawo",
-       "page": 112
-      },
-      {
        "cm": "Haye maama.",
        "en": "Yes, mother.",
        "ascii": "haye maama",
        "page": 410
-      },
-      {
-       "cm": "maana mchaafu",
-       "en": "a dirty child",
-       "ascii": "maana mchaafu",
-       "page": 188
-      },
-      {
-       "cm": "Baaba rudiile.",
-       "en": "Father returned.",
-       "ascii": "baaba rudiile",
-       "page": 1023
       }
      ]
     },
@@ -385,44 +275,7 @@
        "plAscii": "weenza"
       }
      ],
-     "sentences": [
-      {
-       "cm": "wake araamila",
-       "en": "widows",
-       "ascii": "wake araamila",
-       "page": 96
-      },
-      {
-       "cm": "muke armala",
-       "en": "a widow",
-       "ascii": "muke armala",
-       "page": 98
-      },
-      {
-       "cm": "mubli ajuuza",
-       "en": "an old man",
-       "ascii": "mubli ajuuza",
-       "page": 50
-      },
-      {
-       "cm": "kh-fanya weenza",
-       "en": "to make friends",
-       "ascii": "kh fanya weenza",
-       "page": 269
-      },
-      {
-       "cm": "muke ajuuza",
-       "en": "an old woman",
-       "ascii": "muke ajuuza",
-       "page": 50
-      },
-      {
-       "cm": "mubli wasiliilopó",
-       "en": "when the man arrived",
-       "ascii": "mubli wasiliilopo",
-       "page": 1361
-      }
-     ]
+     "sentences": []
     },
     {
      "id": "family-3",
@@ -459,44 +312,7 @@
        "ascii": "mkula"
       }
      ],
-     "sentences": [
-      {
-       "cm": "mbuja yiitu",
-       "en": "our sister",
-       "ascii": "mbuja yiitu",
-       "page": 176
-      },
-      {
-       "cm": "mbuja yiinu",
-       "en": "your sister",
-       "ascii": "mbuja yiinu",
-       "page": 176
-      },
-      {
-       "cm": "mbuja ziitu",
-       "en": "our sisters",
-       "ascii": "mbuja ziitu",
-       "page": 176
-      },
-      {
-       "cm": "mbuja zaawo",
-       "en": "their sisters",
-       "ascii": "mbuja zaawo",
-       "page": 176
-      },
-      {
-       "cm": "mbuja ziinu",
-       "en": "your sisters",
-       "ascii": "mbuja ziinu",
-       "page": 176
-      },
-      {
-       "cm": "mbuja yaawo",
-       "en": "their sister",
-       "ascii": "mbuja yaawo",
-       "page": 176
-      }
-     ]
+     "sentences": []
     }
    ]
   },
@@ -540,44 +356,7 @@
        "ascii": "taano"
       }
      ],
-     "sentences": [
-      {
-       "cm": "sku mooyi",
-       "en": "one day",
-       "ascii": "sku mooyi",
-       "page": 1120
-      },
-      {
-       "cm": "asbu’i mooyi",
-       "en": "one week",
-       "ascii": "asbu'i mooyi",
-       "page": 101
-      },
-      {
-       "cm": "kalima mooyi",
-       "en": "one word",
-       "ascii": "kalima mooyi",
-       "page": 548
-      },
-      {
-       "cm": "ayamuu mbili",
-       "en": "two weeks",
-       "ascii": "ayamuu mbili",
-       "page": 115
-      },
-      {
-       "cm": "mambarani mooyi",
-       "en": "one shark",
-       "ascii": "mambarani mooyi",
-       "page": 748
-      },
-      {
-       "cm": "melii mbili",
-       "en": "two miles",
-       "ascii": "melii mbili",
-       "page": 771
-      }
-     ]
+     "sentences": []
     },
     {
      "id": "numbers-2",
@@ -612,26 +391,24 @@
        "en": "ten",
        "page": 646,
        "ascii": "ikumi"
+      },
+      {
+       "cm": "na",
+       "en": "and",
+       "kw": [
+        "and",
+        "teen"
+       ],
+       "page": 806,
+       "ascii": "na"
       }
      ],
      "sentences": [
-      {
-       "cm": "askari sita",
-       "en": "six policemen",
-       "ascii": "askari sita",
-       "page": 1116
-      },
       {
        "cm": "ikumi na sita",
        "en": "sixteen",
        "ascii": "ikumi na sita",
        "page": 1116
-      },
-      {
-       "cm": "askarii saba",
-       "en": "seven soldiers",
-       "ascii": "askarii saba",
-       "page": 1032
       },
       {
        "cm": "ikumi na naane",
@@ -640,46 +417,22 @@
        "page": 823
       },
       {
-       "cm": "skapu zinaane",
-       "en": "eight baskets",
-       "ascii": "skapu zinaane",
-       "page": 823
-      },
-      {
-       "cm": "kalima ikumi",
-       "en": "ten words",
-       "ascii": "kalima ikumi",
-       "page": 548
-      },
-      {
-       "cm": "miya keendra",
-       "en": "nine hundred",
-       "ascii": "miya keendra",
-       "page": 783
-      },
-      {
-       "cm": "wana sita",
-       "en": "six children",
-       "ascii": "wana sita",
-       "page": 1116
-      },
-      {
        "cm": "ikumi na keendra",
        "en": "nineteen",
        "ascii": "ikumi na keendra",
        "page": 577
       },
       {
-       "cm": "ikumi naa saba",
-       "en": "seventeen",
-       "ascii": "ikumi naa saba",
-       "page": 1032
+       "cm": "maana na weenzá",
+       "en": "a boy and friends",
+       "ascii": "maana na weenza",
+       "page": 269
       },
       {
-       "cm": "miya na ikumí",
-       "en": "a hundred and ten",
-       "ascii": "miya na ikumi",
-       "page": 783
+       "cm": "maana na meenzá",
+       "en": "a boy and a friend",
+       "ascii": "maana na meenza",
+       "page": 269
       }
      ]
     }
@@ -718,52 +471,19 @@
        ],
        "page": 813,
        "ascii": "kuna"
+      },
+      {
+       "cm": "ni",
+       "en": "is, are",
+       "kw": [
+        "is",
+        "are"
+       ],
+       "page": 837,
+       "ascii": "ni"
       }
      ],
-     "sentences": [
-      {
-       "cm": "Chaayi ni chimulo.",
-       "en": "The tea is hot.",
-       "ascii": "chaayi ni chimulo",
-       "page": 115
-      },
-      {
-       "cm": "khtila chaayi",
-       "en": "to pour tea",
-       "ascii": "khtila chaayi",
-       "page": 115
-      },
-      {
-       "cm": "khpanza maayi",
-       "en": "to pump water",
-       "ascii": "khpanza maayi",
-       "page": 910
-      },
-      {
-       "cm": "kuvula maayi",
-       "en": "to bail water",
-       "ascii": "kuvula maayi",
-       "page": 1330
-      },
-      {
-       "cm": "khtilila chaayi",
-       "en": "to pour tea for",
-       "ascii": "khtilila chaayi",
-       "page": 115
-      },
-      {
-       "cm": "kubola maayi",
-       "en": "to steal water",
-       "ascii": "kubola maayi",
-       "page": 168
-      },
-      {
-       "cm": "Chaayi chileesela.",
-       "en": "Tea was brought.",
-       "ascii": "chaayi chileesela",
-       "page": 700
-      }
-     ]
+     "sentences": []
     },
     {
      "id": "food-2",
@@ -820,34 +540,16 @@
        "page": 1023
       },
       {
-       "cm": "Chiwa’ulila rooti.",
-       "en": "He bought bread for them.",
-       "ascii": "chiwa'ulila rooti",
-       "page": 1023
+       "cm": "maana na mikaté",
+       "en": "a boy and cakes",
+       "ascii": "maana na mikate",
+       "page": 570
       },
       {
-       "cm": "kuja taamu",
-       "en": "tasty food",
-       "ascii": "kuja taamu",
-       "page": 1174
-      },
-      {
-       "cm": "kuja paasta",
-       "en": "to eat pasta",
-       "ascii": "kuja paasta",
-       "page": 923
-      },
-      {
-       "cm": "kuja matuundra",
-       "en": "to eat fruits",
-       "ascii": "kuja matuundra",
-       "page": 1293
-      },
-      {
-       "cm": "kudorsataa kuja",
-       "en": "to choose food",
-       "ascii": "kudorsataa kuja",
-       "page": 227
+       "cm": "maana na mkaté",
+       "en": "a boy and bread",
+       "ascii": "maana na mkate",
+       "page": 570
       }
      ]
     }
@@ -868,6 +570,15 @@
        "cls": "9/10",
        "page": 850,
        "ascii": "nuumba"
+      },
+      {
+       "cm": "karka",
+       "en": "in",
+       "kw": [
+        "in"
+       ],
+       "page": 562,
+       "ascii": "karka"
       },
       {
        "cm": "mlaango",
@@ -895,48 +606,6 @@
        "en": "in the house",
        "ascii": "karka nuumba",
        "page": 562
-      },
-      {
-       "cm": "ndrani ya nuumba",
-       "en": "inside the house",
-       "ascii": "ndrani ya nuumba",
-       "page": 228
-      },
-      {
-       "cm": "Fungani mlaango.",
-       "en": "Close the door!",
-       "ascii": "fungani mlaango",
-       "page": 320
-      },
-      {
-       "cm": "Shfunzile milaangó.",
-       "en": "We closed doors.",
-       "ascii": "shfunzile milaango",
-       "page": 320
-      },
-      {
-       "cm": "khfunga mlaango",
-       "en": "to close the door",
-       "ascii": "khfunga mlaango",
-       "page": 320
-      },
-      {
-       "cm": "Nuumba siyí.",
-       "en": "Here is the house.",
-       "ascii": "nuumba siyi",
-       "page": 1102
-      },
-      {
-       "cm": "Funzile mlaango.",
-       "en": "He closed the door.",
-       "ascii": "funzile mlaango",
-       "page": 320
-      },
-      {
-       "cm": "Nuumba yiikopi.",
-       "en": "Where is the house?",
-       "ascii": "nuumba yiikopi",
-       "page": 612
       }
      ]
     }
