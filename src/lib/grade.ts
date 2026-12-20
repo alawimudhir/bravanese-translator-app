@@ -1,0 +1,38 @@
+import { checkTyped, fold } from './answer.ts';
+import type { Exercise } from './exercises.ts';
+
+export type Answer = string | string[];
+export type Grade = { correct: boolean; typo?: boolean; solution: string };
+
+export function solutionOf(ex: Exercise): string {
+  switch (ex.kind) {
+    case 'typeIt':
+      return ex.word.cm;
+    case 'build':
+      return ex.sentence.cm;
+    case 'intro':
+    case 'match':
+      return '';
+    default:
+      return ex.answer;
+  }
+}
+
+export function grade(ex: Exercise, answer: Answer): Grade {
+  const solution = solutionOf(ex);
+  switch (ex.kind) {
+    case 'typeIt': {
+      const v = checkTyped(String(answer), ex.word.cm);
+      return { correct: v !== 'wrong', typo: v === 'typo', solution };
+    }
+    case 'build': {
+      const given = Array.isArray(answer) ? answer.join(' ') : answer;
+      return { correct: fold(given) === fold(ex.answer.join(' ')), solution };
+    }
+    case 'intro':
+    case 'match':
+      return { correct: true, solution };
+    default:
+      return { correct: answer === ex.answer, solution };
+  }
+}
