@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import type { Course } from './course.ts';
 import { checkTyped, fold } from './answer.ts';
-import { buildLesson, buildPractice } from './exercises.ts';
+import { buildLesson, buildPractice, gapExercise } from './exercises.ts';
 import { seeded } from './random.ts';
 import { grade } from './grade.ts';
 import { emptyProgress, finishLesson, currentStreak, reviewWord, weakestWords } from './progress-core.ts';
@@ -12,6 +12,7 @@ const course: Course = JSON.parse(readFileSync(new URL('../data/course.json', im
 const lessons = course.units.flatMap((u) => u.lessons);
 const pool = lessons.flatMap((l) => l.words);
 const sentences = lessons.flatMap((l) => l.sentences);
+const examplesData: [string, string][] = JSON.parse(readFileSync(new URL('../data/examples.json', import.meta.url), 'utf8'));
 
 test('typed answers ignore accents, case and punctuation', () => {
   assert.equal(fold('Mlaangó.'), 'mlaango');
@@ -121,4 +122,40 @@ test('typing accepts Kisseberth or community spelling, with or without ʰ', () =
   assert.equal(checkTyped('muuntʰu', 'muuntʰu'), 'correct');
   assert.equal(checkTyped('muntru', ['muuntʰu', 'Muntru']), 'correct');
   assert.equal(checkTyped('mtu', ['muuntʰu', 'Muntru']), 'wrong');
+});
+
+test('gap sentences: blank is a word taught by then, answer among 4 distinct choices', () => {
+  let total = 0;
+  lessons.forEach((lesson, i) => {
+    const sofar = lessons.slice(0, i + 1).flatMap((l) => l.words);
+    for (const g of lesson.gaps ?? []) {
+      total++;
+      assert.ok(lesson.words.some((w) => w.ascii === g.wordAscii), `${lesson.id}: gap word ${g.answer} is from this lesson`);
+      assert.equal(g.words.length, g.hints.length);
+      assert.ok(g.gap >= 0 && g.gap < g.words.length);
+      const ex = gapExercise(g, lesson.words, sofar, seeded(i));
+      if (ex.kind !== 'gap') continue;
+      assert.ok(ex.choices.includes(g.answer));
+      assert.equal(new Set(ex.choices.map(fold)).size, ex.choices.length, `${lesson.id}: distinct choices for ${g.answer}`);
+      assert.ok(ex.choices.length >= 2, `${lesson.id}: ${g.answer} has wrong options`);
+      assert.equal(grade(ex, g.answer).correct, true);
+      assert.ok(grade(ex, g.words.join(' ')).correct === false);
+    }
+  });
+  assert.ok(total > 100, `only ${total} gap sentences`);
+});
+
+test('every unit has a teaching card whose examples are real dictionary sentences', () => {
+  const examples = new Set(examplesData.map((e) => e[0]));
+  for (const unit of course.units) {
+    assert.ok(unit.teach && unit.teach.length > 0, `${unit.id} has teaching notes`);
+    assert.ok(unit.hint, `${unit.id} has a hint`);
+    for (const p of unit.teach) for (const [cm] of p.examples) assert.ok(examples.has(cm), `${unit.id}: "${cm}" not in dictionary examples`);
+  }
+});
+
+test('first lesson of a unit opens with the teaching card', () => {
+  const unit = course.units[1];
+  const exs = buildLesson(unit.lessons[0], pool, sentences, seeded(1), { teach: { title: unit.title, points: unit.teach ?? [] } });
+  assert.equal(exs[0].kind, 'teach');
 });

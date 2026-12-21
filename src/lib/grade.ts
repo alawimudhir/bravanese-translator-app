@@ -10,7 +10,10 @@ export function solutionOf(ex: Exercise): string {
       return ex.word.cm;
     case 'build':
       return ex.sentence.cm;
+    case 'gap':
+      return ex.gap.words.map((w, i) => (i === ex.gap.gap ? ex.answer : w)).join(' ');
     case 'intro':
+    case 'teach':
     case 'match':
       return '';
     default:
@@ -31,6 +34,7 @@ export function grade(ex: Exercise, answer: Answer): Grade {
       return { correct: fold(given) === fold(ex.answer.join(' ')), solution };
     }
     case 'intro':
+    case 'teach':
     case 'match':
       return { correct: true, solution };
     default:

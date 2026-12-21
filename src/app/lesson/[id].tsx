@@ -24,18 +24,21 @@ export default function LessonScreen() {
     if (isPractice) {
       const met = allWords.filter((w) => progress.words[w.ascii]);
       const pick = new Set(weakestWords(progress, met.map((w) => w.ascii), 8, Date.now()));
-      return buildPractice(allWords.filter((w) => pick.has(w.ascii)), met, Math.random);
+      return buildPractice(allWords.filter((w) => pick.has(w.ascii)), met, Math.random, allLessons.flatMap((l) => l.gaps ?? []));
     }
     if (!found) return [];
     // Answer options only use words from this lesson and the ones before it.
     const sofar = allLessons.slice(0, found.index + 1);
     const seenBefore = (progress.completed[found.lesson.id] ?? 0) > 0;
+    // The first lesson of a unit opens with how the unit's grammar works.
+    const firstInUnit = found.unit.lessons[0].id === found.lesson.id;
+    const teach = firstInUnit && !seenBefore && found.unit.teach ? { title: found.unit.title, points: found.unit.teach } : undefined;
     return buildLesson(
       found.lesson,
       sofar.flatMap((l) => l.words),
       sofar.flatMap((l) => l.sentences),
       Math.random,
-      { intros: !seenBefore },
+      { intros: !seenBefore, teach },
     );
   });
 
@@ -49,7 +52,7 @@ export default function LessonScreen() {
   const [earned, setEarned] = useState(0);
 
   const ex = queue[pos];
-  const gradedCount = initial.filter((e) => e.kind !== 'intro').length;
+  const gradedCount = initial.filter((e) => e.kind !== 'intro' && e.kind !== 'teach').length;
 
   const advance = useCallback(() => {
     setAnswer(null);
@@ -120,9 +123,10 @@ export default function LessonScreen() {
     );
   }
 
-  const isIntro = ex.kind === 'intro';
+  const isIntro = ex.kind === 'intro' || ex.kind === 'teach';
+  const hint = found?.unit.hint;
   const isMatch = ex.kind === 'match';
-  const doneGraded = queue.slice(0, pos).filter((e) => e.kind !== 'intro').length;
+  const doneGraded = queue.slice(0, pos).filter((e) => e.kind !== 'intro' && e.kind !== 'teach').length;
 
   return (
     <Page>
@@ -155,6 +159,7 @@ export default function LessonScreen() {
               {result.correct ? (result.typo ? 'Nearly! Watch the spelling:' : 'Correct!') : 'Correct answer:'}
             </Text>
             {result.solution && (!result.correct || result.typo) ? <Text style={styles.solution}>{result.solution}</Text> : null}
+            {!result.correct && hint ? <Text style={styles.hint}>💡 {hint}</Text> : null}
           </View>
         ) : null}
         {isIntro ? (
@@ -176,6 +181,7 @@ const styles = StyleSheet.create({
   footer: { padding: 16, borderTopWidth: 2, borderColor: colors.line },
   verdict: { fontSize: 20, fontWeight: '900' },
   solution: { fontSize: 18, color: colors.ink, marginTop: 4 },
+  hint: { fontSize: 15, color: colors.ink, marginTop: 8, lineHeight: 21 },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 24 },
   endEmoji: { fontSize: 64 },
   endTitle: { fontSize: 28, fontWeight: '900', color: colors.ink, marginTop: 12, marginBottom: 8 },

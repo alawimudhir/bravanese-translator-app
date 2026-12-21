@@ -65,6 +65,16 @@ export default function Home() {
             {tipFor === unit.id ? (
               <Card style={{ marginBottom: 12 }}>
                 <Text style={styles.tip}>{unit.tip}</Text>
+                {(unit.teach ?? []).map((p, i) => (
+                  <View key={i} style={{ marginTop: 12 }}>
+                    <Text style={styles.tip}>{p.text}</Text>
+                    {p.examples.map(([cm, en]) => (
+                      <Text key={cm} style={styles.tipExample}>
+                        <Text style={{ fontWeight: '800', color: colors.seaDark }}>{cm}</Text> · {en}
+                      </Text>
+                    ))}
+                  </View>
+                ))}
               </Card>
             ) : null}
             {unit.lessons.map((lesson) => {
@@ -127,6 +137,7 @@ const styles = StyleSheet.create({
   tipBtn: { borderWidth: 2, borderColor: '#CDEBEE', borderRadius: 12, paddingVertical: 6, paddingHorizontal: 12 },
   tipBtnText: { color: '#fff', fontWeight: '800' },
   tip: { fontSize: 16, lineHeight: 23, color: colors.ink },
+  tipExample: { fontSize: 15, color: colors.muted, marginTop: 4, paddingLeft: 10 },
   spellHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   spellTitle: { fontSize: 18, fontWeight: '800', color: colors.ink },
   spellToggle: { fontSize: 15, fontWeight: '800', color: colors.sea },

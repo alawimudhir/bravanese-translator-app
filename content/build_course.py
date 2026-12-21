@@ -29,8 +29,9 @@ import unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 MAX_SENTENCES = 6
+MAX_GAPS = 8  # fill-in-the-gap sentences per lesson
 BAD_EN = re.compile(r"[=\[\]()*]|\blit\.|\bOr:|\bcf\.|\bCf\.|\?\?|^\W")
-BAD_CM = re.compile(r"[\d=\[\]()*…]|\.\.")
+BAD_CM = re.compile(r"[Ã\d=\[\]()*…]|\.\.")
 
 
 def fold(s):
@@ -75,6 +76,58 @@ def usable(cm, en):
     return 2 <= n <= 7 and 1 <= m <= 2 * n + 3 and m <= 14
 
 
+ENGLISH_WORDS = {"the", "and", "excuse", "me", "speaker", "or", "is", "of", "to", "he", "she", "it"}
+
+
+def gap_usable(cm, en):
+    if BAD_EN.search(en) or BAD_CM.search(cm) or ":" in cm or "/" in en:
+        return False
+    if ENGLISH_WORDS & set(tokens(cm)) - {"na", "ni"}:
+        return False
+    n = len(tokens(cm))
+    m = len(en.split())
+    return 3 <= n <= 10 and 2 <= m <= 2 * n + 4 and m <= 20
+
+
+def load_glosses(path):
+    """Plain dictionary headword -> short gloss, for tap-to-see hints."""
+    glosses = {}
+    with open(path, encoding="utf-8") as f:
+        for e in json.load(f):
+            if e.get("src") != "k" or not e.get("en"):
+                continue
+            key = " ".join(tokens(e["cm"].replace("-", "")))
+            if key and " " not in key and key not in glosses:
+                glosses[key] = clean_gloss(e["en"])
+    glosses.update(FUNCTION_WORDS)
+    return glosses
+
+
+# Small grammar words, whose dictionary entries describe grammar instead of giving a meaning.
+FUNCTION_WORDS = {
+    "mi": "I, me", "wewe": "you", "ye": "he, she", "si": "we; not", "nywinywi": "you (all)", "wo": "they",
+    "yo": "it, that one", "ni": "is, it is", "siwo": "is not", "ka": "with, by", "ichi": "this",
+    "ili": "this", "so": "isn't it?", "we": "his, her", "wé": "his, her", "mada": "",
+}
+BROKEN_START = re.compile(r"(egative|onstrative|icle|ative|ositive|ssessive)\b")  # first letters lost in the PDF text
+GRAMMAR_TALK = re.compile(r"prefix|pronoun|enclitic|copular|element|demon|example|particle|morpheme|suffix|verb variant")
+
+
+def clean_gloss(en):
+    """A short everyday meaning from a dictionary definition, or '' if it only describes grammar."""
+    g = re.split(r"[;(\[]|variant form|--", en)[0].strip()
+    g = g.replace("amazemen t", "amazement").replace("naize", "maize")
+    if GRAMMAR_TALK.search(g) or BROKEN_START.match(g):
+        return ""
+    parts = [x.strip() for x in g.split(",") if x.strip()][:3]
+    out = ""
+    for x in parts:
+        if len(out) + len(x) > 34:
+            break
+        out = f"{out}, {x}" if out else x
+    return out or (parts[0][:34].rsplit(" ", 1)[0] if parts else "")
+
+
 def load_book(path):
     with open(path, encoding="utf-8") as f:
         pages = f.read().replace("\uf048", "ʰ").split("\f")
@@ -107,13 +160,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--book", required=True, help="pdftotext -layout output of the 2019 Kisseberth lexicon")
     ap.add_argument("--examples", default=os.path.join(ROOT, "src", "data", "examples.json"))
+    ap.add_argument("--dictionary", default=os.path.join(ROOT, "src", "data", "dictionary.json"))
     args = ap.parse_args()
 
     with open(os.path.join(HERE, "seed.json"), encoding="utf-8") as f:
         seed = json.load(f)
     with open(args.examples, encoding="utf-8") as f:
         examples = [(clean(cm), clean(en)) for cm, en in json.load(f)]
+    ex_tokens = {cm: tokens(cm) for cm, _ in examples}
     pages = load_book(args.book)
+    glosses = load_glosses(args.dictionary)
+    taught_gloss = {}
     book = fold(" ".join(pages).replace("/", " "))
 
     review_path = os.path.join(HERE, "review.csv")
@@ -138,6 +195,8 @@ def main():
                     if not in_book(w["pl"], book):
                         problems.append(f"{lesson['id']}: plural not found in the 2019 dictionary: {w['pl']}")
                 taught |= forms(w)
+                for f in forms(w):
+                    taught_gloss.setdefault(f, w["en"])
 
             picked = []
             for cm, en in examples:
@@ -169,6 +228,49 @@ def main():
                     out.append({"cm": cm, "en": fix or en, "ascii": " ".join(tokens(cm))})
             lesson["sentences"] = out
 
+            # Fill-in-the-gap: real sentences where the blank is one of this
+            # lesson's words. Other words may be new; they get tap-to-see hints.
+            gaps = []
+            for w in lesson["words"]:
+                if " " in w["ascii"]:
+                    continue
+                wforms = {w["ascii"]} | ({w["plAscii"]} if w.get("plAscii") else set())
+                cands = []
+                for cm, en in examples:
+                    if not wforms & set(ex_tokens[cm]):
+                        continue
+                    key = " ".join(ex_tokens[cm])
+                    if key in used or not gap_usable(cm, en) or not english_fits(w, en):
+                        continue
+                    raw = cm.split()
+                    idx = [i for i, r in enumerate(raw) if " ".join(tokens(r)) in wforms]
+                    if len(idx) != 1:
+                        continue
+                    toks = [" ".join(tokens(r)) for r in raw]
+                    known = sum(1 for x in toks if x in taught)
+                    cands.append((-known / len(toks), len(toks), cm, en, idx[0], raw, toks))
+                cands.sort()
+                for _, _, cm, en, i, raw, toks in cands[: max(2, MAX_GAPS // max(1, len(lesson["words"])) + 1)]:
+                    d = decisions.get((lesson["id"], "GAP " + cm), {})
+                    status = (d.get("status") or "keep").strip().lower()
+                    fix = (d.get("english_fix") or "").strip()
+                    review_rows.append({"lesson": lesson["id"], "chimini": "GAP " + cm, "english": en, "status": status, "english_fix": fix})
+                    used.add(" ".join(tokens(cm)))
+                    if status == "drop":
+                        continue
+                    hints = [taught_gloss.get(x) or glosses.get(x) or "" for x in toks]
+                    shown = w["cm"] if toks[i] == w["ascii"] else w["pl"]
+                    gaps.append({"words": raw, "gap": i, "answer": shown, "wordAscii": w["ascii"], "en": fix or en, "hints": hints})
+            lesson["gaps"] = gaps[:MAX_GAPS]
+
+    # Teaching cards: every example must be one of the dictionary's own examples.
+    known_examples = {cm for cm, _ in examples}
+    for unit in seed["units"]:
+        for point in unit.get("teach", []):
+            for cm, _ in point["examples"]:
+                if clean(cm) not in known_examples:
+                    problems.append(f"{unit['id']}: teaching example not in the dictionary's examples: {cm}")
+
     if problems:
         print("\n".join(problems), file=sys.stderr)
         sys.exit(1)
@@ -181,7 +283,8 @@ def main():
         wr.writerows(review_rows)
     lessons = [l for u in seed["units"] for l in u["lessons"]]
     print(f"Wrote course.json: {len(seed['units'])} units, {len(lessons)} lessons, "
-          f"{sum(len(l['words']) for l in lessons)} words, {sum(len(l['sentences']) for l in lessons)} sentences")
+          f"{sum(len(l['words']) for l in lessons)} words, {sum(len(l['sentences']) for l in lessons)} sentences, "
+          f"{sum(len(l['gaps']) for l in lessons)} gap sentences")
 
 
 if __name__ == "__main__":
