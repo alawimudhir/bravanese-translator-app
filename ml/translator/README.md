@@ -97,7 +97,7 @@ same: dictionary first, model for sentences.
 ## Running it on iPhone
 
 `export.py` writes an int8-quantized ONNX encoder and decoder plus the SentencePiece
-tokenizer files. They run with [ONNX Runtime](https://onnxruntime.ai/docs/tutorials/mobile/)
+tokenizer files and the dictionary (`dictionary.json`). They run with [ONNX Runtime](https://onnxruntime.ai/docs/tutorials/mobile/)
 (`onnxruntime-react-native` in this Expo app, which needs a development build, or
 `onnxruntime-objc` in a native app). Decoding is a short loop: run the encoder once,
 then the decoder one token at a time, feeding back its past key/values, until `</s>`.
