@@ -6,6 +6,8 @@ export type Word = {
   ascii: string;
   pl?: string;
   plAscii?: string;
+  comm?: string; // community spelling, where the community word list has the word
+  commPl?: string;
   cls?: string;
   note?: string;
   kw?: string[];
@@ -26,6 +28,7 @@ export type Unit = { id: string; title: string; tip: string; lessons: Lesson[] }
 
 export type Course = {
   course: { id: string; title: string; source: string };
+  spelling?: [string, string][];
   units: Unit[];
 };
 

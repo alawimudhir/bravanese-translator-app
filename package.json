@@ -31,7 +31,7 @@
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
     "test": "node --test --experimental-strip-types src/lib/*.test.ts",
-    "content": "python3 content/build_course.py --data ../bravanese-translator",
+    "content": "python3 content/build_course.py --book lexicon-2019.txt",
     "lint": "expo lint"
   },
   "private": true

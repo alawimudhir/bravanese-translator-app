@@ -1,11 +1,28 @@
-lesson,chimini,english,page,picked,status,english_fix
-family-1,Haye maama.,"Yes, mother.",410,auto,keep,
-numbers-2,ikumi na sita,sixteen,1116,pinned,keep,
-numbers-2,ikumi na naane,eighteen,823,pinned,keep,
-numbers-2,ikumi na keendra,nineteen,577,auto,keep,
-numbers-2,mwaana na weenzá,a boy and friends,269,auto,keep,
-numbers-2,mwaana na mweenzá,a boy and a friend,269,auto,keep,
-food-2,kuja rooti,to eat bread,1023,pinned,keep,
-food-2,mwaana na mikaté,a boy and cakes,570,auto,keep,
-food-2,mwaana na mkaté,a boy and bread,570,auto,keep,
-home-1,karka nuumba,in the house,562,pinned,keep,
+lesson,chimini,english,status,english_fix
+numbers-2,ikumi na sita,sixteen,keep,
+numbers-2,ikumi na keendra,nineteen,keep,
+numbers-2,ikumi na naane,eighteen,keep,
+people-2,mwaana na weenzá,a boy and friends,keep,
+people-2,mwaana na mweenzá,a boy and a friend,keep,
+this-2,Ni apa,It is here.,keep,
+family-1,Haye maama,"Yes, mother.",keep,
+linking-1,za waalimu,herbal medicines of the waalimu,drop,
+linking-2,karka nuumba,in the house,keep,
+linking-2,kama uyu,freedom like this,drop,
+mine-1,mwaana na mweenzawé,a boy and his friend,keep,
+mine-2,Nuumba ni nuumbaye,The houe is her house.,keep,The house is her house.
+food-2,mkate wa mpuunga,a rice cake,keep,
+food-2,mwaana na mkaté,a boy and bread,keep,
+food-2,mwaana na mikaté,a boy and cakes,keep,
+places-2,bahari iyi,this ocean,keep,
+time-1,sku mooyi,one day,keep,
+time-1,sku ya taano,the fifth day,keep,the fifth day
+time-1,ya sku gani,of which days?,keep,
+past-1,Mwaana jiile,The boy ate.,keep,
+past-1,Baaba rudiile,Father returned.,keep,
+past-1,Nuzile chibuukú,I bought a book.,keep,
+past-1,Oloshele kulaala,He went to sleep.,keep,
+past-1,Muuntʰu oloshele numbaani,The/a man went home.,keep,The man went home.
+past-2,Siisi chiintʰu,I do not know anything.,keep,
+questions-1,Nama yiikopi,Where is the meat at?,keep,Where is the meat?
+questions-1,Yiikopi nama,Where is the meat at?,keep,Where is the meat?

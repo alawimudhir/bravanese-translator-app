@@ -8,11 +8,17 @@ Android app later from the same code.
 
 ## What's in it
 
-- 5 units and 11 lessons: greetings, family, numbers, food and drink, at home.
-  That's 45 words and 10 example sentences, all taken from the dictionary.
-  Lessons only use words you have already been taught: answer options come from
-  this and earlier lessons, and an example sentence is used only if every word
-  in it has been taught.
+- 17 units and 34 lessons in a Duolingo-style order: greetings, numbers,
+  people and things (singular and plural), "this is…", family, of/and/in,
+  my/your/his, food, home and town (-ni), animals, the body, time, verbs,
+  present (na-, hu-), past (-ile) and negatives, and questions. That's 114
+  words and 24 example sentences.
+- Every word is checked against the 2019 Kisseberth dictionary, and every
+  sentence is one of its own example sentences. A lesson only uses words taught
+  in it or earlier lessons.
+- Words are shown in Kisseberth's spelling (muuntʰu), with the community word
+  list's spelling (Muntru) underneath where it has the word. Learners can type
+  either. A "How Chimini is written" card on the home page explains the spelling.
 - Exercise types: new word cards, pick the meaning, choose the Chimini word,
   match pairs, pick the reply to a greeting, pick the plural, sentence meaning,
   build a sentence from tiles, and type the word. Typed answers ignore accents,
@@ -82,25 +88,44 @@ merged wrongly. A speaker should spot-check them, and the AI's "inferred" parts.
 The course is generated, not hand-typed:
 
 ```
-content/seed.json         which dictionary words go in which lesson, with short learner glosses and unit tips
-content/build_course.py   checks words against the lexicon and picks short, clean example sentences
+content/seed.json         the units, lessons and words, with learner glosses, community spellings and unit tips
+content/build_course.py   checks every word against the 2019 dictionary and picks example sentences
 content/review.csv        every picked sentence; set status to "drop" or fill english_fix to correct it
 src/data/course.json      the output the app loads
 ```
 
-To rebuild after editing the seed or the review sheet, clone bravanese-translator
-next to this repo and run:
+Sentences come from `src/data/examples.json`, the 2019 dictionary's own
+examples. A sentence goes into a lesson only if every word in it has been
+taught by then, it uses one of the lesson's words, and its English fits that
+word's meaning.
+
+To rebuild after editing the seed or the review sheet:
 
 ```bash
-npm run content      # = python3 content/build_course.py --data ../bravanese-translator
+pdftotext -layout Kisseberth-Chimiini-Lexicon-2019.pdf lexicon-2019.txt
+python3 content/build_course.py --book lexicon-2019.txt
 ```
 
-To add a lesson, add an entry to `seed.json` using the exact `headword_original`
-from `lexicon.json`. The script stops with an error if a headword isn't found.
+The script stops with an error if a lesson word or plural isn't in the book.
+It also records the PDF page where each word is a headword, which the new-word
+card shows. A seed entry can set `page` by hand where the automatic match is
+wrong.
 
-**Please review before sharing widely.** The dictionary data was extracted
-automatically from a PDF. The script filters out broken rows, but a Chimini
-speaker should check `review.csv` and the glosses in `seed.json`.
+**Please review before sharing widely.** The sentence pairs were extracted
+automatically from the PDF. A Chimini speaker should check `review.csv` and the
+glosses in `seed.json`.
+
+## Website (GitHub Pages)
+
+The lessons and the offline dictionary run as a static site:
+
+```bash
+PAGES_BASE=/bravanese-translator-app npx expo export --platform web
+cp dist/index.html dist/404.html && touch dist/.nojekyll
+```
+
+Then publish `dist/` to the `gh-pages` branch. The AI translation needs a
+server, so on GitHub Pages it shows "not set up".
 
 ## Code layout
 
@@ -121,7 +146,7 @@ src/lib/grammar.ts, ai-prompt.ts  what the AI is told
 ## Source and credit
 
 Words, glosses and example sentences come from C. W. Kisseberth et al.,
-*Chimiini Lexicon and Chrestomathy* (2016). The translator also uses Charles
+*Chimiini Lexicon and Chrestomathy* (2016 draft for the first version, 2019 draft now). The app also uses Charles
 W. Kisseberth, *Contributions to the Description of Chimiini #1: Chimiini Lexicon
 and Chrestomathy* (draft of 12-25-2019) and the community Chimini word list. Confirm the authors' terms before
 publishing the app publicly.

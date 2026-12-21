@@ -2,13 +2,13 @@
  "course": {
   "id": "chimini-en",
   "title": "Chimini for English speakers",
-  "source": "Kisseberth et al., Chimiini Lexicon and Chrestomathy (2019 edition), via the bravanese-translator dataset"
+  "source": "Kisseberth et al., Chimiini Lexicon and Chrestomathy (2019 edition), and the community word list"
  },
  "units": [
   {
    "id": "greetings",
    "title": "Greetings",
-   "tip": "Chimini greetings come in pairs: each greeting has a fixed reply. Someone says bariida in the morning and you answer barsama. To khabari gani (what's the news?) the reply is amaani (peace). Ashkali (how are you?) is answered with ashkali.",
+   "tip": "Chimini greetings come in pairs, and each greeting has a fixed reply. Someone says bariida in the morning and you answer barsama. To khabari gani (what's the news?) the reply is amaani (peace). Ashkali (how are you?) is answered with ashkali.",
    "lessons": [
     {
      "id": "greetings-1",
@@ -21,7 +21,7 @@
         "hello",
         "welcome"
        ],
-       "page": 26,
+       "page": null,
        "ascii": "ahlan"
       },
       {
@@ -48,7 +48,7 @@
        "kw": [
         "morning"
        ],
-       "page": 145,
+       "page": null,
        "ascii": "barsama"
       }
      ],
@@ -67,6 +67,7 @@
       {
        "cm": "khabari gani",
        "en": "what's the news?",
+       "comm": "Khabari Gani",
        "kw": [
         "news",
         "how are you"
@@ -77,6 +78,7 @@
       {
        "cm": "amaani",
        "en": "peace (reply)",
+       "comm": "Amaani",
        "kw": [
         "peace",
         "safe"
@@ -89,8 +91,7 @@
        "en": "how are you? / fine",
        "kw": [
         "how are you",
-        "better",
-        "fine"
+        "better"
        ],
        "page": 96,
        "ascii": "ashkali"
@@ -98,6 +99,7 @@
       {
        "cm": "waraadi",
        "en": "goodbye",
+       "comm": "Waradi",
        "kw": [
         "goodbye",
         "farewell"
@@ -133,6 +135,7 @@
       {
        "cm": "ee",
        "en": "yes",
+       "comm": "Eeh",
        "kw": [
         "yes"
        ],
@@ -140,17 +143,19 @@
        "ascii": "ee"
       },
       {
-       "cm": "a'a",
+       "cm": "a’a",
        "en": "no",
+       "comm": "Ha'A",
        "kw": [
         "no"
        ],
-       "page": 8,
+       "page": null,
        "ascii": "a'a"
       },
       {
        "cm": "haye",
        "en": "OK, well",
+       "comm": "Haye",
        "kw": [
         "ok",
         "yes",
@@ -164,6 +169,7 @@
       {
        "cm": "ahsanta",
        "en": "thank you",
+       "comm": "As-Hanta",
        "kw": [
         "thank"
        ],
@@ -176,87 +182,206 @@
    ]
   },
   {
-   "id": "family",
-   "title": "Family",
-   "tip": "Words for people belong to noun class 1/2. The singular usually starts with m- or mu- and the plural with w- or wa-: muke (woman), wake (women); maana (child), waana (children). Some family words already mean 'my': baaba is 'my father' and daada is 'my grandmother'.",
+   "id": "numbers",
+   "title": "Numbers",
+   "tip": "Numbers 1 to 5 are Bantu words and 6 to 9 come from Arabic. Some numbers change shape to agree with what they count (watatu, three people), but these are the counting forms. The teens are 'ten and ...': ikumi na sita is sixteen.",
    "lessons": [
     {
-     "id": "family-1",
-     "title": "Parents and children",
+     "id": "numbers-1",
+     "title": "One to five",
      "words": [
       {
-       "cm": "maama",
-       "en": "mother",
-       "page": 855,
-       "ascii": "maama"
+       "cm": "mooyi",
+       "en": "one",
+       "comm": "Musi",
+       "page": null,
+       "ascii": "mooyi"
       },
       {
-       "cm": "baaba",
-       "en": "(my) father",
-       "page": 119,
-       "ascii": "baaba"
+       "cm": "mbili",
+       "en": "two",
+       "comm": "Mbiŕi",
+       "page": 167,
+       "ascii": "mbili"
+      },
+      {
+       "cm": "tatu",
+       "en": "three",
+       "comm": "Ntratru",
+       "page": 1459,
+       "ascii": "tatu"
+      },
+      {
+       "cm": "nne",
+       "en": "four",
+       "comm": "Neh",
+       "page": 969,
+       "ascii": "nne"
+      },
+      {
+       "cm": "taano",
+       "en": "five",
+       "comm": "Ntaano",
+       "page": 1359,
+       "ascii": "taano"
+      }
+     ],
+     "sentences": []
+    },
+    {
+     "id": "numbers-2",
+     "title": "Six to ten",
+     "words": [
+      {
+       "cm": "sita",
+       "en": "six",
+       "comm": "Sita",
+       "page": 1282,
+       "ascii": "sita"
+      },
+      {
+       "cm": "saba",
+       "en": "seven",
+       "comm": "Saba",
+       "page": 1186,
+       "ascii": "saba"
+      },
+      {
+       "cm": "naane",
+       "en": "eight",
+       "comm": "Naane",
+       "page": 948,
+       "ascii": "naane"
+      },
+      {
+       "cm": "keendra",
+       "en": "nine",
+       "comm": "Kendra",
+       "page": 661,
+       "ascii": "keendra"
+      },
+      {
+       "cm": "ikumi",
+       "en": "ten",
+       "comm": "Ikumi",
+       "page": 742,
+       "ascii": "ikumi"
+      },
+      {
+       "cm": "na",
+       "en": "and",
+       "comm": "Na",
+       "kw": [
+        "and",
+        "teen"
+       ],
+       "page": 929,
+       "ascii": "na"
+      }
+     ],
+     "pin": [
+      "ikumi na sita",
+      "ikumi na naane"
+     ],
+     "sentences": [
+      {
+       "cm": "ikumi na sita",
+       "en": "sixteen",
+       "ascii": "ikumi na sita"
+      },
+      {
+       "cm": "ikumi na keendra",
+       "en": "nineteen",
+       "ascii": "ikumi na keendra"
+      },
+      {
+       "cm": "ikumi na naane",
+       "en": "eighteen",
+       "ascii": "ikumi na naane"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "title": "People: one and many",
+   "tip": "Words for people are in noun class 1/2. The singular starts with m-, mu- or mw- and the plural with wa- or w-: muuntʰu (person), waantʰu (people). Kisseberth writes ʰ after a breathy t, k, p or ch; the community spelling writes muntru instead.",
+   "lessons": [
+    {
+     "id": "people-1",
+     "title": "Person, child, woman",
+     "words": [
+      {
+       "cm": "muuntʰu",
+       "en": "person",
+       "pl": "waantʰu",
+       "cls": "1/2",
+       "comm": "Muntru",
+       "commPl": "Waantru",
+       "kw": [
+        "person",
+        "man",
+        "someone",
+        "people",
+        "human"
+       ],
+       "page": 978,
+       "ascii": "muuntu",
+       "plAscii": "waantu"
       },
       {
        "cm": "mwaana",
-       "pl": "waana",
        "en": "child, boy",
+       "pl": "waana",
        "cls": "1/2",
+       "comm": "Maana",
        "kw": [
         "child",
-        "son",
-        "daughter",
         "boy",
-        "girl"
+        "son",
+        "children",
+        "daughter"
        ],
        "page": 66,
        "ascii": "mwaana",
        "plAscii": "waana"
       },
       {
-       "cm": "daada",
-       "en": "(my) grandmother",
-       "page": 210,
-       "ascii": "daada"
-      }
-     ],
-     "sentences": [
-      {
-       "cm": "Haye maama.",
-       "en": "Yes, mother.",
-       "ascii": "haye maama",
-       "page": 410
-      }
-     ]
-    },
-    {
-     "id": "family-2",
-     "title": "Women, men, friends",
-     "words": [
-      {
        "cm": "muke",
-       "pl": "wake",
        "en": "woman, wife",
+       "pl": "wake",
        "cls": "1/2",
+       "comm": "Muke",
        "kw": [
         "woman",
         "wife",
         "women",
-        "wives",
-        "widow"
+        "wives"
        ],
        "page": 658,
        "ascii": "muke",
        "plAscii": "wake"
-      },
+      }
+     ],
+     "sentences": []
+    },
+    {
+     "id": "people-2",
+     "title": "Man, friend, guest",
+     "words": [
       {
        "cm": "mubli",
+       "en": "man, husband",
        "pl": "wabli",
-       "en": "husband, man",
        "cls": "1/2",
+       "comm": "Muwvli",
+       "commPl": "Wavli",
        "kw": [
-        "husband",
         "man",
-        "men"
+        "husband",
+        "men",
+        "male"
        ],
        "page": 172,
        "ascii": "mubli",
@@ -264,21 +389,337 @@
       },
       {
        "cm": "mweenza",
-       "pl": "weenza",
        "en": "friend",
+       "pl": "weenza",
        "cls": "1/2",
+       "comm": "Menzá",
+       "commPl": "Weenza",
        "kw": [
-        "friend"
+        "friend",
+        "companion"
        ],
        "page": 295,
        "ascii": "mweenza",
        "plAscii": "weenza"
+      },
+      {
+       "cm": "mgeeni",
+       "en": "guest",
+       "pl": "wageeni",
+       "cls": "1/2",
+       "comm": "Marti",
+       "kw": [
+        "guest",
+        "stranger",
+        "visitor"
+       ],
+       "page": 395,
+       "ascii": "mgeeni",
+       "plAscii": "wageeni"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "mwaana na weenzá",
+       "en": "a boy and friends",
+       "ascii": "mwaana na weenza"
+      },
+      {
+       "cm": "mwaana na mweenzá",
+       "en": "a boy and a friend",
+       "ascii": "mwaana na mweenza"
+      }
+     ]
+    },
+    {
+     "id": "people-3",
+     "title": "Teacher and sultan",
+     "words": [
+      {
+       "cm": "mwaalimu",
+       "en": "teacher",
+       "pl": "waalimu",
+       "cls": "1/2",
+       "comm": "Maalimu",
+       "kw": [
+        "teacher"
+       ],
+       "page": 42,
+       "ascii": "mwaalimu",
+       "plAscii": "waalimu"
+      },
+      {
+       "cm": "sultaani",
+       "en": "sultan, king",
+       "comm": "Surtaani",
+       "kw": [
+        "sultan",
+        "king"
+       ],
+       "page": 1316,
+       "ascii": "sultaani"
+      }
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "things",
+   "title": "Things: one and many",
+   "tip": "Many everyday things are in class 7/8: chi- in the singular, zi- in the plural, as in chiintʰu (thing), ziintʰu (things). Class 3/4 has m- or mu- in the singular and mi- in the plural: muti (tree), miti (trees).",
+   "lessons": [
+    {
+     "id": "things-1",
+     "title": "Thing, book, chair",
+     "words": [
+      {
+       "cm": "chiintʰu",
+       "en": "thing",
+       "pl": "ziintʰu",
+       "cls": "7/8",
+       "comm": "Chintru",
+       "kw": [
+        "thing",
+        "anything",
+        "something",
+        "nothing"
+       ],
+       "page": 977,
+       "ascii": "chiintu",
+       "plAscii": "ziintu"
+      },
+      {
+       "cm": "chibuuku",
+       "en": "book",
+       "pl": "zibuuku",
+       "cls": "7/8",
+       "comm": "Buuku",
+       "kw": [
+        "book"
+       ],
+       "page": null,
+       "ascii": "chibuuku",
+       "plAscii": "zibuuku"
+      },
+      {
+       "cm": "chiti",
+       "en": "chair",
+       "pl": "ziti",
+       "cls": "7/8",
+       "comm": "Chitri",
+       "kw": [
+        "chair",
+        "seat"
+       ],
+       "page": 1467,
+       "ascii": "chiti",
+       "plAscii": "ziti"
       }
      ],
      "sentences": []
     },
     {
-     "id": "family-3",
+     "id": "things-2",
+     "title": "Tree, door, house",
+     "words": [
+      {
+       "cm": "muti",
+       "en": "tree",
+       "pl": "miti",
+       "cls": "3/4",
+       "comm": "Ishaka",
+       "kw": [
+        "tree",
+        "wood",
+        "stick"
+       ],
+       "page": 1467,
+       "ascii": "muti",
+       "plAscii": "miti"
+      },
+      {
+       "cm": "mlaango",
+       "en": "door",
+       "pl": "milaango",
+       "cls": "3/4",
+       "comm": "Mnaango",
+       "kw": [
+        "door",
+        "gate"
+       ],
+       "page": 794,
+       "ascii": "mlaango",
+       "plAscii": "milaango"
+      },
+      {
+       "cm": "nuumba",
+       "en": "house",
+       "cls": "9/10",
+       "comm": "Nuumbah",
+       "kw": [
+        "house",
+        "home"
+       ],
+       "note": "Class 9/10 nouns look the same in the singular and plural.",
+       "page": 979,
+       "ascii": "nuumba"
+      }
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "this-is",
+   "title": "This is…",
+   "tip": "Ni means 'is' or 'are' and links two words: Nuumba ni nuumbaye (the house is her house). 'This' comes after the noun and agrees with it: nuumba iyi (this house), chiti ichi (this chair), muuntʰu uyu (this person).",
+   "lessons": [
+    {
+     "id": "this-1",
+     "title": "Is, this",
+     "words": [
+      {
+       "cm": "ni",
+       "en": "is, are",
+       "kw": [
+        "is",
+        "are",
+        "am",
+        "it's"
+       ],
+       "page": 965,
+       "ascii": "ni"
+      },
+      {
+       "cm": "iyi",
+       "en": "this (house, goat…)",
+       "comm": "Iyi",
+       "kw": [
+        "this"
+       ],
+       "page": 549,
+       "ascii": "iyi"
+      },
+      {
+       "cm": "ichi",
+       "en": "this (chi- things)",
+       "kw": [
+        "this"
+       ],
+       "page": 492,
+       "ascii": "ichi"
+      },
+      {
+       "cm": "uyu",
+       "en": "this (person, tree…)",
+       "comm": "Uyu",
+       "kw": [
+        "this"
+       ],
+       "page": 1526,
+       "ascii": "uyu"
+      }
+     ],
+     "sentences": []
+    },
+    {
+     "id": "this-2",
+     "title": "Here and there",
+     "words": [
+      {
+       "cm": "apa",
+       "en": "here",
+       "comm": "Apa",
+       "kw": [
+        "here"
+       ],
+       "page": 84,
+       "ascii": "apa"
+      },
+      {
+       "cm": "apo",
+       "en": "there, then",
+       "kw": [
+        "there",
+        "then"
+       ],
+       "page": 85,
+       "ascii": "apo"
+      },
+      {
+       "cm": "ije",
+       "en": "that",
+       "comm": "Ije",
+       "kw": [
+        "that"
+       ],
+       "page": 498,
+       "ascii": "ije"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "Ni apa",
+       "en": "It is here.",
+       "ascii": "ni apa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": "Family",
+   "tip": "Some family words already mean 'my': baaba is 'my father' and daada is 'my grandmother'. The words for brothers and sisters depend on who is speaking.",
+   "lessons": [
+    {
+     "id": "family-1",
+     "title": "Parents",
+     "words": [
+      {
+       "cm": "maama",
+       "en": "mother",
+       "comm": "Maama",
+       "kw": [
+        "mother",
+        "mom"
+       ],
+       "page": 855,
+       "ascii": "maama"
+      },
+      {
+       "cm": "baaba",
+       "en": "(my) father",
+       "comm": "Baaba",
+       "kw": [
+        "father",
+        "dad"
+       ],
+       "page": 119,
+       "ascii": "baaba"
+      },
+      {
+       "cm": "daada",
+       "en": "(my) grandmother",
+       "comm": "Daadah",
+       "kw": [
+        "grandmother"
+       ],
+       "page": 210,
+       "ascii": "daada"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "Haye maama",
+       "en": "Yes, mother.",
+       "ascii": "haye maama"
+      }
+     ]
+    },
+    {
+     "id": "family-2",
      "title": "Brothers and sisters",
      "words": [
       {
@@ -294,11 +735,12 @@
       {
        "cm": "mbuja",
        "en": "sister (of a boy)",
+       "comm": "Mbujá",
        "note": "Said by a boy or man about his sister.",
        "kw": [
         "sister"
        ],
-       "page": 885,
+       "page": 184,
        "ascii": "mbuja"
       },
       {
@@ -317,122 +759,217 @@
    ]
   },
   {
-   "id": "numbers",
-   "title": "Numbers",
-   "tip": "The numbers 1 to 10. Some numbers change shape to agree with the noun they count (for example -tatu, three), but these are the forms you will hear most. Teens are built with na (and): ikumi na sita is sixteen.",
+   "id": "linking",
+   "title": "Of, and, in",
+   "tip": "Of agrees with the thing owned: ya for n-class things (nuumba ya sultaani, the sultan's house), wa for people, cha for chi- things, za for plurals. Karka means 'in' and ka means 'with' or 'to'.",
    "lessons": [
     {
-     "id": "numbers-1",
-     "title": "One to five",
+     "id": "linking-1",
+     "title": "Of",
      "words": [
       {
-       "cm": "mooyi",
-       "en": "one",
-       "page": 909,
-       "ascii": "mooyi"
+       "cm": "ya",
+       "en": "of (n-class)",
+       "comm": "Ya",
+       "kw": [
+        "of",
+        "'s"
+       ],
+       "page": null,
+       "ascii": "ya"
       },
       {
-       "cm": "mbili",
-       "en": "two",
-       "page": 167,
-       "ascii": "mbili"
+       "cm": "wa",
+       "en": "of (people)",
+       "kw": [
+        "of",
+        "'s"
+       ],
+       "page": 1547,
+       "ascii": "wa"
       },
       {
-       "cm": "tatu",
-       "en": "three",
-       "page": 1459,
-       "ascii": "tatu"
+       "cm": "cha",
+       "en": "of (chi- things)",
+       "kw": [
+        "of",
+        "'s"
+       ],
+       "page": null,
+       "ascii": "cha"
       },
       {
-       "cm": "nne",
-       "en": "four",
-       "page": 969,
-       "ascii": "nne"
-      },
-      {
-       "cm": "taano",
-       "en": "five",
-       "page": 1359,
-       "ascii": "taano"
+       "cm": "za",
+       "en": "of (plurals)",
+       "kw": [
+        "of",
+        "'s"
+       ],
+       "page": null,
+       "ascii": "za"
       }
      ],
      "sentences": []
     },
     {
-     "id": "numbers-2",
-     "title": "Six to ten",
+     "id": "linking-2",
+     "title": "In, with",
      "words": [
       {
-       "cm": "sita",
-       "en": "six",
-       "page": 1282,
-       "ascii": "sita"
-      },
-      {
-       "cm": "saba",
-       "en": "seven",
-       "page": 1186,
-       "ascii": "saba"
-      },
-      {
-       "cm": "naane",
-       "en": "eight",
-       "page": 948,
-       "ascii": "naane"
-      },
-      {
-       "cm": "keendra",
-       "en": "nine",
-       "page": 661,
-       "ascii": "keendra"
-      },
-      {
-       "cm": "ikumi",
-       "en": "ten",
-       "page": 742,
-       "ascii": "ikumi"
-      },
-      {
-       "cm": "na",
-       "en": "and",
+       "cm": "karka",
+       "en": "in, from, among",
        "kw": [
-        "and",
-        "teen"
+        "in",
+        "from",
+        "among",
+        "inside"
        ],
-       "page": 929,
-       "ascii": "na"
+       "page": 643,
+       "ascii": "karka"
+      },
+      {
+       "cm": "ka",
+       "en": "with, to, by",
+       "kw": [
+        "with",
+        "to",
+        "by",
+        "for"
+       ],
+       "page": 599,
+       "ascii": "ka"
+      },
+      {
+       "cm": "kama",
+       "en": "like, as",
+       "kw": [
+        "like",
+        "as",
+        "if"
+       ],
+       "page": 626,
+       "ascii": "kama"
       }
      ],
      "sentences": [
       {
-       "cm": "ikumi na sita",
-       "en": "sixteen",
-       "ascii": "ikumi na sita",
-       "page": 1116
+       "cm": "karka nuumba",
+       "en": "in the house",
+       "ascii": "karka nuumba"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mine",
+   "title": "My, your, his",
+   "tip": "'My' and 'his/her' often fuse onto the noun: mwaanawa (my child), mwaanawe (his or her child), mweenzawa (my friend), mukeewe (his wife), nuumbaye (her house). Before a chi- thing you can also say chaako (yours).",
+   "lessons": [
+    {
+     "id": "mine-1",
+     "title": "My child, my friend",
+     "words": [
+      {
+       "cm": "mwaanawa",
+       "en": "my child",
+       "kw": [
+        "my child",
+        "my son",
+        "my daughter"
+       ],
+       "page": null,
+       "ascii": "mwaanawa"
       },
       {
-       "cm": "ikumi na naane",
-       "en": "eighteen",
-       "ascii": "ikumi na naane",
-       "page": 823
+       "cm": "mwaanawe",
+       "en": "his/her child",
+       "kw": [
+        "his child",
+        "her child",
+        "his son",
+        "her son",
+        "his daughter",
+        "her daughter"
+       ],
+       "page": null,
+       "ascii": "mwaanawe"
       },
       {
-       "cm": "ikumi na keendra",
-       "en": "nineteen",
-       "ascii": "ikumi na keendra",
-       "page": 577
+       "cm": "mweenzawa",
+       "en": "my friend",
+       "kw": [
+        "my friend"
+       ],
+       "page": null,
+       "ascii": "mweenzawa"
       },
       {
-       "cm": "mwaana na weenzá",
-       "en": "a boy and friends",
-       "ascii": "mwaana na weenza",
-       "page": 269
+       "cm": "mweenzawe",
+       "en": "his/her friend",
+       "kw": [
+        "his friend",
+        "her friend"
+       ],
+       "page": null,
+       "ascii": "mweenzawe"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "mwaana na mweenzawé",
+       "en": "a boy and his friend",
+       "ascii": "mwaana na mweenzawe"
+      }
+     ]
+    },
+    {
+     "id": "mine-2",
+     "title": "His wife, her house",
+     "words": [
+      {
+       "cm": "mukeewe",
+       "en": "his wife",
+       "kw": [
+        "his wife"
+       ],
+       "page": null,
+       "ascii": "mukeewe"
       },
       {
-       "cm": "mwaana na mweenzá",
-       "en": "a boy and a friend",
-       "ascii": "mwaana na mweenza",
-       "page": 269
+       "cm": "mukeewa",
+       "en": "my wife",
+       "kw": [
+        "my wife"
+       ],
+       "page": null,
+       "ascii": "mukeewa"
+      },
+      {
+       "cm": "nuumbaye",
+       "en": "his/her house",
+       "kw": [
+        "his house",
+        "her house"
+       ],
+       "page": null,
+       "ascii": "nuumbaye"
+      },
+      {
+       "cm": "chaako",
+       "en": "yours (chi- thing)",
+       "kw": [
+        "your"
+       ],
+       "page": null,
+       "ascii": "chaako"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "Nuumba ni nuumbaye",
+       "en": "The house is her house.",
+       "ascii": "nuumba ni nuumbaye"
       }
      ]
     }
@@ -441,7 +978,7 @@
   {
    "id": "food",
    "title": "Food and drink",
-   "tip": "Verbs are listed with ku- (to): kuja (to eat), kuna (to drink). Nouns in class 7/8 start with ch- in the singular and z- in the plural: chaayi (tea), zaayi (teas).",
+   "tip": "Verbs are listed with ku- (to): kuja (to eat), kuna (to drink). Nama is meat and mpuunga is rice.",
    "lessons": [
     {
      "id": "food-1",
@@ -450,13 +987,21 @@
       {
        "cm": "maayi",
        "en": "water",
+       "comm": "Maayi",
+       "kw": [
+        "water"
+       ],
        "page": 880,
        "ascii": "maayi"
       },
       {
        "cm": "chaayi",
        "en": "tea",
+       "comm": "Chaayi",
        "cls": "7/8",
+       "kw": [
+        "tea"
+       ],
        "page": 112,
        "ascii": "chaayi"
       },
@@ -464,21 +1009,10 @@
        "cm": "kuna",
        "en": "to drink",
        "kw": [
-        "drink",
-        "drank"
+        "drink"
        ],
        "page": 937,
        "ascii": "kuna"
-      },
-      {
-       "cm": "ni",
-       "en": "is, are",
-       "kw": [
-        "is",
-        "are"
-       ],
-       "page": 965,
-       "ascii": "ni"
       }
      ],
      "sentences": []
@@ -488,9 +1022,30 @@
      "title": "Eating",
      "words": [
       {
+       "cm": "kuja",
+       "en": "to eat; food",
+       "comm": "Já",
+       "kw": [
+        "eat",
+        "food"
+       ],
+       "page": 554,
+       "ascii": "kuja"
+      },
+      {
+       "cm": "nama",
+       "en": "meat",
+       "comm": "Nama",
+       "kw": [
+        "meat"
+       ],
+       "page": 947,
+       "ascii": "nama"
+      },
+      {
        "cm": "mkate",
-       "pl": "mikate",
        "en": "bread, cake",
+       "pl": "mikate",
        "cls": "3/4",
        "kw": [
         "bread",
@@ -501,113 +1056,701 @@
        "plAscii": "mikate"
       },
       {
-       "cm": "rooti",
-       "en": "wheat bread",
+       "cm": "mpuunga",
+       "en": "rice",
        "kw": [
-        "bread"
+        "rice"
        ],
-       "page": 1175,
-       "ascii": "rooti"
-      },
-      {
-       "cm": "kuja",
-       "en": "to eat",
-       "kw": [
-        "eat",
-        "food",
-        "ate"
-       ],
-       "page": 554,
-       "ascii": "kuja"
-      },
-      {
-       "cm": "chaakuja",
-       "en": "food",
-       "kw": [
-        "food"
-       ],
-       "page": 40,
-       "ascii": "chaakuja"
+       "page": 1123,
+       "ascii": "mpuunga"
       }
      ],
      "sentences": [
       {
-       "cm": "kuja rooti",
-       "en": "to eat bread",
-       "ascii": "kuja rooti",
-       "page": 1023
-      },
-      {
-       "cm": "mwaana na mikaté",
-       "en": "a boy and cakes",
-       "ascii": "mwaana na mikate",
-       "page": 570
+       "cm": "mkate wa mpuunga",
+       "en": "a rice cake",
+       "ascii": "mkate wa mpuunga"
       },
       {
        "cm": "mwaana na mkaté",
        "en": "a boy and bread",
-       "ascii": "mwaana na mkate",
-       "page": 570
+       "ascii": "mwaana na mkate"
+      },
+      {
+       "cm": "mwaana na mikaté",
+       "en": "a boy and cakes",
+       "ascii": "mwaana na mikate"
       }
      ]
     }
    ]
   },
   {
-   "id": "home",
-   "title": "At home",
-   "tip": "Most everyday things are class 9/10, where singular and plural look the same: nuumba is 'house' or 'houses'. Place words like karka (in) and ndrani ya (inside) come before the noun.",
+   "id": "places",
+   "title": "At home and in town",
+   "tip": "Add -ni to a place to mean 'at' or 'in': nuumba (house) becomes numbaani (at home), muuyi (town) becomes muyiini (in town). Notice the long vowel moves to the new ending.",
    "lessons": [
     {
-     "id": "home-1",
-     "title": "The house",
+     "id": "places-1",
+     "title": "Home and town",
      "words": [
       {
-       "cm": "nuumba",
-       "en": "house",
-       "cls": "9/10",
-       "page": 979,
-       "ascii": "nuumba"
-      },
-      {
-       "cm": "karka",
-       "en": "in",
+       "cm": "numbaani",
+       "en": "at home, in the house",
        "kw": [
-        "in"
+        "home",
+        "house"
        ],
-       "page": 643,
-       "ascii": "karka"
+       "page": null,
+       "ascii": "numbaani"
       },
       {
-       "cm": "mlaango",
-       "pl": "milaango",
-       "en": "door",
-       "cls": "3/4",
-       "page": 794,
-       "ascii": "mlaango",
-       "plAscii": "milaango"
+       "cm": "muuyi",
+       "en": "town",
+       "kw": [
+        "town",
+        "city"
+       ],
+       "page": 1624,
+       "ascii": "muuyi"
       },
+      {
+       "cm": "muyiini",
+       "en": "in town",
+       "kw": [
+        "town",
+        "city"
+       ],
+       "page": null,
+       "ascii": "muyiini"
+      }
+     ],
+     "sentences": []
+    },
+    {
+     "id": "places-2",
+     "title": "Around Brava",
+     "words": [
+      {
+       "cm": "skoola",
+       "en": "school",
+       "comm": "Skoola",
+       "kw": [
+        "school"
+       ],
+       "page": 1286,
+       "ascii": "skoola"
+      },
+      {
+       "cm": "bahari",
+       "en": "sea",
+       "comm": "Bahari",
+       "kw": [
+        "sea",
+        "ocean"
+       ],
+       "page": 126,
+       "ascii": "bahari"
+      },
+      {
+       "cm": "wowi",
+       "en": "river",
+       "comm": "Wowi",
+       "kw": [
+        "river"
+       ],
+       "page": 1601,
+       "ascii": "wowi"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "bahari iyi",
+       "en": "this ocean",
+       "ascii": "bahari iyi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "animals",
+   "title": "Animals",
+   "tip": "Most animal names are class 9/10, so the same word means one or many: ngoombe is 'cow' or 'cows'.",
+   "lessons": [
+    {
+     "id": "animals-1",
+     "title": "On the farm",
+     "words": [
+      {
+       "cm": "ngoombe",
+       "en": "cow",
+       "comm": "Ngoombe",
+       "kw": [
+        "cow",
+        "cattle"
+       ],
+       "page": 414,
+       "ascii": "ngoombe"
+      },
+      {
+       "cm": "mbuzi",
+       "en": "goat",
+       "kw": [
+        "goat"
+       ],
+       "page": 196,
+       "ascii": "mbuzi"
+      },
+      {
+       "cm": "mpʰaka",
+       "en": "cat",
+       "comm": "Mpaka",
+       "kw": [
+        "cat"
+       ],
+       "page": 1035,
+       "ascii": "mpaka"
+      }
+     ],
+     "sentences": []
+    },
+    {
+     "id": "animals-2",
+     "title": "In the wild",
+     "words": [
+      {
+       "cm": "siimba",
+       "en": "lion",
+       "comm": "Simbah",
+       "kw": [
+        "lion"
+       ],
+       "page": null,
+       "ascii": "siimba"
+      },
+      {
+       "cm": "nfuye",
+       "en": "monkey",
+       "kw": [
+        "monkey"
+       ],
+       "page": 378,
+       "ascii": "nfuye"
+      },
+      {
+       "cm": "nyunyi",
+       "en": "bird",
+       "kw": [
+        "bird"
+       ],
+       "page": 987,
+       "ascii": "nyunyi"
+      }
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "title": "The body",
+   "tip": "Body parts use several classes: chita/zita (head), mkono/mikono (hand), ito/maato (eye).",
+   "lessons": [
+    {
+     "id": "body-1",
+     "title": "Head, hand, eye",
+     "words": [
+      {
+       "cm": "chita",
+       "en": "head",
+       "pl": "zita",
+       "cls": "7/8",
+       "comm": "Chita",
+       "kw": [
+        "head"
+       ],
+       "page": 1326,
+       "ascii": "chita",
+       "plAscii": "zita"
+      },
+      {
+       "cm": "mkono",
+       "en": "hand, arm",
+       "pl": "mikono",
+       "cls": "3/4",
+       "comm": "Mkono",
+       "kw": [
+        "hand",
+        "arm"
+       ],
+       "page": 723,
+       "ascii": "mkono",
+       "plAscii": "mikono"
+      },
+      {
+       "cm": "ito",
+       "en": "eye",
+       "pl": "maato",
+       "cls": "5/6",
+       "comm": "Itoh",
+       "commPl": "Maatoh",
+       "kw": [
+        "eye"
+       ],
+       "page": 1410,
+       "ascii": "ito",
+       "plAscii": "maato"
+      }
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "title": "Days and time",
+   "tip": "Sku means day (a 24-hour day); fijiri is morning and masku is evening or night. Leelo is today.",
+   "lessons": [
+    {
+     "id": "time-1",
+     "title": "Today and tomorrow",
+     "words": [
       {
        "cm": "leelo",
        "en": "today",
+       "comm": "Ŕeeŕo",
        "kw": [
         "today",
         "now"
        ],
        "page": 801,
        "ascii": "leelo"
+      },
+      {
+       "cm": "sku",
+       "en": "day, days",
+       "comm": "Sku",
+       "kw": [
+        "day"
+       ],
+       "page": 1287,
+       "ascii": "sku"
+      },
+      {
+       "cm": "fijiri",
+       "en": "morning",
+       "comm": "Fijiri",
+       "kw": [
+        "morning"
+       ],
+       "page": 337,
+       "ascii": "fijiri"
+      },
+      {
+       "cm": "masku",
+       "en": "evening, night",
+       "comm": "Masku",
+       "kw": [
+        "evening",
+        "night"
+       ],
+       "page": 878,
+       "ascii": "masku"
       }
      ],
      "sentences": [
       {
-       "cm": "karka nuumba",
-       "en": "in the house",
-       "ascii": "karka nuumba",
-       "page": 562
+       "cm": "sku mooyi",
+       "en": "one day",
+       "ascii": "sku mooyi"
+      },
+      {
+       "cm": "sku ya taano",
+       "en": "the fifth day",
+       "ascii": "sku ya taano"
+      },
+      {
+       "cm": "ya sku gani",
+       "en": "of which days?",
+       "ascii": "ya sku gani"
       }
      ]
     }
    ]
+  },
+  {
+   "id": "verbs",
+   "title": "Doing things",
+   "tip": "The basic verb form starts with ku- or kh- (to): keendra (to go) is an exception. You'll learn the 'now' and 'past' forms in the next units.",
+   "lessons": [
+    {
+     "id": "verbs-1",
+     "title": "Go, want, know",
+     "words": [
+      {
+       "cm": "keendra",
+       "en": "to go",
+       "comm": "Endra",
+       "kw": [
+        "go",
+        "going"
+       ],
+       "page": 290,
+       "ascii": "keendra"
+      },
+      {
+       "cm": "khsuula",
+       "en": "to want",
+       "comm": "Khsuula",
+       "kw": [
+        "want",
+        "need"
+       ],
+       "page": 1312,
+       "ascii": "khsuula"
+      },
+      {
+       "cm": "kiiwa",
+       "en": "to know",
+       "comm": "Kiiwa",
+       "kw": [
+        "know"
+       ],
+       "page": 545,
+       "ascii": "kiiwa"
+      }
+     ],
+     "sentences": []
+    },
+    {
+     "id": "verbs-2",
+     "title": "Buy, sleep, say",
+     "words": [
+      {
+       "cm": "kuula",
+       "en": "to buy",
+       "comm": "Uŕa",
+       "kw": [
+        "buy"
+       ],
+       "page": 1503,
+       "ascii": "kuula"
+      },
+      {
+       "cm": "kulaala",
+       "en": "to sleep, lie down",
+       "comm": "Ŕaaŕa",
+       "kw": [
+        "sleep",
+        "lie"
+       ],
+       "page": 789,
+       "ascii": "kulaala"
+      },
+      {
+       "cm": "kuhada",
+       "en": "to say",
+       "comm": "Hada",
+       "kw": [
+        "say",
+        "said"
+       ],
+       "page": 431,
+       "ascii": "kuhada"
+      }
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "now",
+   "title": "Happening now",
+   "tip": "na- before a verb means it is happening now: nakuja (he is eating), nakuna (he is drinking), nakhsuula (I want, he wants). hu- means it usually happens: huuza (he sells), hujaa (they eat).",
+   "lessons": [
+    {
+     "id": "now-1",
+     "title": "Is eating, wants",
+     "words": [
+      {
+       "cm": "nakuja",
+       "en": "is eating",
+       "kw": [
+        "eating"
+       ],
+       "page": null,
+       "ascii": "nakuja"
+      },
+      {
+       "cm": "nakuna",
+       "en": "is drinking",
+       "kw": [
+        "drinking"
+       ],
+       "page": null,
+       "ascii": "nakuna"
+      },
+      {
+       "cm": "nakhsuula",
+       "en": "want(s)",
+       "kw": [
+        "want"
+       ],
+       "page": null,
+       "ascii": "nakhsuula"
+      },
+      {
+       "cm": "nakeendra",
+       "en": "is going",
+       "kw": [
+        "going",
+        "go"
+       ],
+       "page": null,
+       "ascii": "nakeendra"
+      }
+     ],
+     "sentences": []
+    },
+    {
+     "id": "now-2",
+     "title": "Every day",
+     "words": [
+      {
+       "cm": "hujaa",
+       "en": "(they) eat",
+       "kw": [
+        "eat"
+       ],
+       "page": null,
+       "ascii": "hujaa"
+      },
+      {
+       "cm": "huuza",
+       "en": "(he) sells",
+       "kw": [
+        "sell"
+       ],
+       "page": null,
+       "ascii": "huuza"
+      }
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "past",
+   "title": "Things that happened",
+   "tip": "The perfect ends in -ile or -eele: jiile (ate), oloshele (went), nuzile (I bought), rudiile (returned). Ntʰ- in front makes it negative: ntʰaakuja (did not eat).",
+   "lessons": [
+    {
+     "id": "past-1",
+     "title": "Ate, went, bought",
+     "words": [
+      {
+       "cm": "jiile",
+       "en": "ate, has eaten",
+       "kw": [
+        "eat",
+        "ate",
+        "eaten"
+       ],
+       "page": null,
+       "ascii": "jiile"
+      },
+      {
+       "cm": "oloshele",
+       "en": "went, has gone",
+       "kw": [
+        "went",
+        "go",
+        "gone"
+       ],
+       "page": null,
+       "ascii": "oloshele"
+      },
+      {
+       "cm": "nuzile",
+       "en": "I bought",
+       "kw": [
+        "bought"
+       ],
+       "page": null,
+       "ascii": "nuzile"
+      },
+      {
+       "cm": "rudiile",
+       "en": "returned",
+       "kw": [
+        "return",
+        "came back"
+       ],
+       "page": null,
+       "ascii": "rudiile"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "Mwaana jiile",
+       "en": "The boy ate.",
+       "ascii": "mwaana jiile"
+      },
+      {
+       "cm": "Baaba rudiile",
+       "en": "Father returned.",
+       "ascii": "baaba rudiile"
+      },
+      {
+       "cm": "Nuzile chibuukú",
+       "en": "I bought a book.",
+       "ascii": "nuzile chibuuku"
+      },
+      {
+       "cm": "Oloshele kulaala",
+       "en": "He went to sleep.",
+       "ascii": "oloshele kulaala"
+      },
+      {
+       "cm": "Muuntʰu oloshele numbaani",
+       "en": "The man went home.",
+       "ascii": "muuntu oloshele numbaani"
+      }
+     ]
+    },
+    {
+     "id": "past-2",
+     "title": "Not and don't",
+     "words": [
+      {
+       "cm": "ntʰaakuja",
+       "en": "did not eat",
+       "kw": [
+        "not eat",
+        "not eaten"
+       ],
+       "page": null,
+       "ascii": "ntaakuja"
+      },
+      {
+       "cm": "siisi",
+       "en": "I don't know",
+       "kw": [
+        "know"
+       ],
+       "page": 547,
+       "ascii": "siisi"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "Siisi chiintʰu",
+       "en": "I do not know anything.",
+       "ascii": "siisi chiintu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "questions",
+   "title": "Questions",
+   "tip": "Question words usually come after what they ask about: Naani iló? (Who came?), Nama yiikopi? (Where is the meat?), Hadafuyo nini? (What is your goal?).",
+   "lessons": [
+    {
+     "id": "questions-1",
+     "title": "Who, what, where",
+     "words": [
+      {
+       "cm": "naani",
+       "en": "who?",
+       "comm": "Naani",
+       "kw": [
+        "who"
+       ],
+       "page": 948,
+       "ascii": "naani"
+      },
+      {
+       "cm": "nini",
+       "en": "what?",
+       "kw": [
+        "what"
+       ],
+       "page": 966,
+       "ascii": "nini"
+      },
+      {
+       "cm": "yiikopi",
+       "en": "where is it?",
+       "comm": "Yikopi",
+       "kw": [
+        "where"
+       ],
+       "page": null,
+       "ascii": "yiikopi"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "Nama yiikopi",
+       "en": "Where is the meat?",
+       "ascii": "nama yiikopi"
+      }
+     ]
+    },
+    {
+     "id": "questions-2",
+     "title": "Which, how many",
+     "words": [
+      {
+       "cm": "gani",
+       "en": "which?",
+       "kw": [
+        "which",
+        "what"
+       ],
+       "page": 386,
+       "ascii": "gani"
+      },
+      {
+       "cm": "kamu",
+       "en": "how many? how much?",
+       "kw": [
+        "how many",
+        "how much",
+        "what time"
+       ],
+       "page": 631,
+       "ascii": "kamu"
+      }
+     ],
+     "sentences": []
+    }
+   ]
   }
+ ],
+ "spelling": [
+  [
+   "Long vowels are written twice",
+   "nuumba (house), mooyi (one). Say the doubled vowel longer."
+  ],
+  [
+   "ʰ marks a breathy sound",
+   "muuntʰu (person), mpʰaka (cat). The community spelling writes muntru and mpaka instead."
+  ],
+  [
+   "ch, sh, kh, dh",
+   "ch as in church, sh as in ship, kh like a soft k in the throat (khabari), dh or ð like th in this."
+  ],
+  [
+   "Accents show pitch",
+   "Kisseberth marks a high pitch on some vowels: nakhsuulá. You can ignore accents when typing."
+  ],
+  [
+   "Two spellings",
+   "Word cards show Kisseberth's dictionary spelling first and the community spelling underneath. You can type either one."
+  ]
  ]
 }

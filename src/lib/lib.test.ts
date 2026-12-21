@@ -115,3 +115,10 @@ test('no sentence appears in two lessons', () => {
   const all = lessons.flatMap((l) => l.sentences.map((s) => s.cm));
   assert.equal(new Set(all).size, all.length);
 });
+
+test('typing accepts Kisseberth or community spelling, with or without ʰ', () => {
+  assert.equal(checkTyped('muuntu', 'muuntʰu'), 'correct');
+  assert.equal(checkTyped('muuntʰu', 'muuntʰu'), 'correct');
+  assert.equal(checkTyped('muntru', ['muuntʰu', 'Muntru']), 'correct');
+  assert.equal(checkTyped('mtu', ['muuntʰu', 'Muntru']), 'wrong');
+});

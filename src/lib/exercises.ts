@@ -56,9 +56,13 @@ export function buildLesson(
   const out: Exercise[] = [];
 
   // New words: introduce each one, then test it straight away both ways.
+  // A word can have two meanings (keendra is "nine" and "to go"), so never offer
+  // its other meaning as a wrong answer.
+  const otherMeanings = (w: Word) => pool.filter((p) => p.ascii === w.ascii && p.en !== w.en).map((p) => p.en);
+  const meaningPool = (w: Word) => enPool.filter((e) => !otherMeanings(w).includes(e));
   for (const word of words) {
     if (intros) out.push({ kind: 'intro', word });
-    out.push({ kind: 'pickMeaning', word, choices: choicesFor(word.en, enPool, 4, rng), answer: word.en });
+    out.push({ kind: 'pickMeaning', word, choices: choicesFor(word.en, meaningPool(word), 4, rng), answer: word.en });
   }
   for (const word of shuffle(words, rng)) {
     out.push({ kind: 'pickWord', word, choices: choicesFor(word.cm, cmPool, 4, rng), answer: word.cm });
@@ -109,7 +113,9 @@ export function buildPractice(words: Word[], pool: Word[], rng: Rng): Exercise[]
   const out: Exercise[] = [];
   for (const word of shuffle(words, rng)) {
     const r = rng();
-    if (r < 0.4) out.push({ kind: 'pickMeaning', word, choices: choicesFor(word.en, enPool, 4, rng), answer: word.en });
+    const others = pool.filter((p) => p.ascii === word.ascii && p.en !== word.en).map((p) => p.en);
+    const meanings = enPool.filter((e) => !others.includes(e));
+    if (r < 0.4) out.push({ kind: 'pickMeaning', word, choices: choicesFor(word.en, meanings, 4, rng), answer: word.en });
     else if (r < 0.75 || word.cm.includes(' ')) out.push({ kind: 'pickWord', word, choices: choicesFor(word.cm, cmPool, 4, rng), answer: word.cm });
     else out.push({ kind: 'typeIt', word });
   }

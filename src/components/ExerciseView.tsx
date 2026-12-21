@@ -54,6 +54,12 @@ function Intro({ ex }: { ex: Extract<Exercise, { kind: 'intro' }> }) {
         <Text style={styles.big}>{w.cm}</Text>
         <Text style={styles.meaning}>{w.en}</Text>
         {w.pl ? <Text style={styles.detail}>plural: {w.pl}</Text> : null}
+        {w.comm ? (
+          <Text style={styles.detail}>
+            community spelling: {w.comm}
+            {w.commPl ? ` / ${w.commPl}` : ''}
+          </Text>
+        ) : null}
         {w.cls ? <Text style={styles.detail}>noun class {w.cls}</Text> : null}
         {w.note ? <Text style={[styles.detail, { marginTop: 10, textAlign: 'center' }]}>{w.note}</Text> : null}
       </Card>
@@ -116,7 +122,7 @@ function TypeIt({ prompt, locked, onAnswer, onSubmit }: { prompt: string; locked
         }}
         onSubmitEditing={onSubmit}
       />
-      <Text style={styles.source}>Accents are optional.</Text>
+      <Text style={styles.source}>Accents and ʰ are optional. The community spelling works too.</Text>
     </View>
   );
 }

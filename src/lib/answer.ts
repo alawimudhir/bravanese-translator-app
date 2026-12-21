@@ -3,6 +3,7 @@
 
 export function fold(s: string): string {
   return s
+    .replace(/ʰ/g, '')
     .replace(/[’‘ʼ`]/g, "'")
     .replace(/ð/g, 'dh')
     .replace(/Ð/g, 'Dh')
@@ -33,7 +34,11 @@ export function editDistance(a: string, b: string): number {
 export type Verdict = 'correct' | 'typo' | 'wrong';
 
 /** Exact (after folding) is correct; one slip in a word of 5+ letters counts as a typo, which still passes. */
-export function checkTyped(input: string, expected: string): Verdict {
+export function checkTyped(input: string, expected: string | string[]): Verdict {
+  if (Array.isArray(expected)) {
+    const verdicts = expected.map((e) => checkTyped(input, e));
+    return verdicts.includes('correct') ? 'correct' : verdicts.includes('typo') ? 'typo' : 'wrong';
+  }
   const a = fold(input);
   const b = fold(expected);
   if (!a) return 'wrong';
