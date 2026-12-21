@@ -22,5 +22,23 @@
     "sentences": 1000,
     "beams": 4,
     "ms_per_sentence": 500
+  },
+  "v2-dictionary": {
+    "chrF++": 46.02,
+    "BLEU": 27.47,
+    "label": "v2-dictionary",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 159,
+    "dictionary_word_accuracy": 31.0
+  },
+  "v1": {
+    "chrF++": 46.1,
+    "BLEU": 27.23,
+    "label": "v1",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 140,
+    "dictionary_word_accuracy": 26.8
   }
 }

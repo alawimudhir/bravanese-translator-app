@@ -28,13 +28,20 @@ DEFAULT_BASE = {"cm-en": "Helsinki-NLP/opus-mt-swc-en", "en-cm": "Helsinki-NLP/o
 NLLB_CODES = {"cm": "swh_Latn", "en": "eng_Latn"}  # Chimini borrows the Swahili code in NLLB
 
 
-def read_tsv(path, direction):
+def read_tsv(path, direction, kinds=None):
     rows = []
     with open(path, encoding="utf-8") as f:
         for r in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
-            cm, en = r[0], r[1]
-            rows.append((cm, en) if direction == "cm-en" else (en, cm))
+            cm, en, kind = r[0], r[1], r[2]
+            if kinds is None or kind in kinds:
+                rows.append((cm, en) if direction == "cm-en" else (en, cm))
     return rows
+
+
+def word_variants(src, tgt):
+    """Case variants of a dictionary entry, so "chocolate" and "Chocolate" both map."""
+    out = {(src, tgt), (src.lower(), tgt), (src[:1].upper() + src[1:], tgt)}
+    return sorted(out)
 
 
 def translate(model, tok, sources, device, batch_size=32, beams=4, max_len=128, forced_bos=None):
@@ -72,6 +79,12 @@ def main():
     ap.add_argument("--dev-size", type=int, default=200, help="dev sentences scored during training")
     ap.add_argument("--threads", type=int, default=0)
     ap.add_argument("--seed", type=int, default=13)
+    ap.add_argument("--word-repeat", type=int, default=1,
+                    help="repeat each dictionary word N times (with case variants) so the model memorizes them")
+    ap.add_argument("--sentence-fraction", type=float, default=1.0,
+                    help="use only this share of the training sentences (for a short dictionary top-up)")
+    ap.add_argument("--save-last", action="store_true",
+                    help="keep the final weights instead of the best dev checkpoint")
     args = ap.parse_args()
 
     base = args.base or DEFAULT_BASE[args.direction]
@@ -92,7 +105,14 @@ def main():
         forced_bos = tok.convert_tokens_to_ids(NLLB_CODES[tgt])
     print(f"base={base} params={sum(p.numel() for p in model.parameters())/1e6:.0f}M device={device}")
 
-    train = read_tsv(args.data / "train.tsv", args.direction)
+    sentences = read_tsv(args.data / "train.tsv", args.direction, kinds={"sentence", "phrase"})
+    random.shuffle(sentences)
+    sentences = sentences[: int(len(sentences) * args.sentence_fraction)]
+    words = read_tsv(args.data / "train.tsv", args.direction, kinds={"word"})
+    if args.word_repeat > 1:
+        words = [v for w in words for v in word_variants(*w)] * args.word_repeat
+    train = sentences + words
+    print(f"training pairs: {len(sentences)} sentences + {len(words)} dictionary words")
     dev = read_tsv(args.data / "dev.tsv", args.direction)[: args.dev_size]
 
     # Tokenize once; bucket by length so batches have little padding.
@@ -153,7 +173,7 @@ def main():
                       f"({rate:.2f}s/step, ~{rate*(total-step)/60:.0f} min left)", flush=True)
             if step % args.eval_every == 0 or step == total:
                 chrf = evaluate(f"step {step}")
-                if chrf > best:
+                if chrf > best or (args.save_last and step == total):
                     best = chrf
                     model.save_pretrained(out)
                     tok.save_pretrained(out)

@@ -22,8 +22,15 @@ inflected words; BLEU counts matching words.
 | | Chimini → English | English → Chimini |
 |---|---|---|
 | Swahili model, before training | chrF++ 10.6, BLEU 0.3 | chrF++ 17.2, BLEU 0.2 |
-| **Fine-tuned** | **chrF++ 46.1, BLEU 27.2** | **chrF++ 46.8, BLEU 16.6** |
-| Fine-tuned, int8 ONNX (on-device) | chrF++ 46.4, BLEU 27.7 | chrF++ 46.5, BLEU 16.2 |
+| Fine-tuned (v1) | chrF++ 46.1, BLEU 27.2 | chrF++ 46.8, BLEU 16.6 |
+| **+ dictionary top-up (v2, shipped)** | **chrF++ 46.0, BLEU 27.5** | **chrF++ 47.0, BLEU 16.5** |
+
+Dictionary words the model alone translates exactly as the dictionary does (500 sampled
+headwords): Chimini → English 26.8% → 31.0% (glosses must match word for word, e.g.
+"kindness, generosity, pity"); English → Chimini 30.0% → 43.8%.
+v2 continues v1 for one epoch with every dictionary word repeated twice in two letter
+cases (`--word-repeat 2`), so the model sees each word far more often without losing
+sentence quality. `translate.py` covers the rest with a dictionary lookup (below).
 
 Speed with int8 ONNX on one desktop CPU core, beam search of 4: about 0.3–0.5 s per sentence.
 
@@ -65,10 +72,27 @@ python evaluate.py --direction cm-en
 python evaluate.py --direction en-cm
 python export.py --direction cm-en   # -> models/cm-en-onnx/
 python export.py --direction en-cm   # -> models/en-cm-onnx/
+# optional dictionary top-up (v2): continue from the v1 model
+python train.py --direction en-cm --base models/en-cm --out models/en-cm-v2 \
+    --epochs 1 --lr 1e-4 --word-repeat 2 --save-last
 ```
 
 `train.py --base facebook/nllb-200-distilled-600M` trains a larger, likely better model
 (600M parameters, ~600 MB at int8) if you have a GPU, for example a free Colab or Kaggle one.
+
+## Trying it on a computer
+
+```bash
+python translate.py models/en-cm-onnx "chocolate"        # Chakulaata / Zakulaata (from the dictionary)
+python translate.py models/cm-en-onnx "Mbwa mnumiiló"    # The dog bit him.
+```
+
+`translate.py` answers single words and short phrases (up to three words) from the
+dictionary when it has them, because a 75M-parameter model does not reliably memorize
+10,000 rare words. For sentences it asks the model for 8 candidates, picks the one that
+uses the most dictionary words for the input's words, and lists those dictionary words
+under the translation. `--no-dictionary` shows the model alone. The app should do the
+same: dictionary first, model for sentences.
 
 ## Running it on iPhone
 

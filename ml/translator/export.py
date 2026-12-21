@@ -8,6 +8,7 @@ Produces models/<direction>-onnx/ with encoder_model.onnx, decoder_model_merged.
 (onnxruntime-react-native in the Expo app, or onnxruntime-objc in a native iOS app).
 """
 import argparse
+import json
 import shutil
 from pathlib import Path
 
@@ -16,6 +17,17 @@ from optimum.onnxruntime import ORTQuantizer
 from optimum.onnxruntime.configuration import AutoQuantizationConfig
 
 HERE = Path(__file__).resolve().parent
+
+
+def write_dictionary(path):
+    """Ship the dictionary's word pairs next to the model, for translate.py's lookups."""
+    pairs = []
+    with open(HERE / "data" / "train.tsv", encoding="utf-8") as f:
+        for line in f:
+            cm, en, kind = line.rstrip("\n").split("\t")
+            if kind == "word":
+                pairs.append([cm, en])
+    path.write_text(json.dumps(sorted(pairs), ensure_ascii=False), encoding="utf-8")
 
 
 def main():
@@ -38,6 +50,7 @@ def main():
         (out / f"{name}_quantized.onnx").rename(out / f"{name}.onnx")
     # optimum's loader also looks for the non-merged decoders; point it at the merged one.
     shutil.rmtree(fp32)
+    write_dictionary(out / "dictionary.json")
     total = sum(f.stat().st_size for f in out.iterdir()) / 1e6
     print(f"wrote {out} ({total:.0f} MB)")
 

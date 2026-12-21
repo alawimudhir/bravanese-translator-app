@@ -7,6 +7,7 @@ Writes results/<direction>.json (scores) and results/<direction>-samples.md.
 """
 import argparse
 import json
+import random
 import time
 from pathlib import Path
 
@@ -14,6 +15,19 @@ import torch
 from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
 
 from train import HERE, NLLB_CODES, read_tsv, score, translate
+
+
+def word_accuracy(model, tok, device, args, forced_bos):
+    """Share of dictionary words the model translates to one of the dictionary's forms."""
+    from translate import fold
+    answers = {}
+    for src, tgt in read_tsv(HERE / "data" / "train.tsv", args.direction, kinds={"word"}):
+        answers.setdefault(src, set()).add(fold(tgt).strip(" .!?"))
+    keys = sorted(answers)
+    random.Random(7).shuffle(keys)
+    keys = keys[: args.words]
+    hyps = translate(model, tok, keys, device, beams=args.beams, forced_bos=forced_bos)
+    return round(100 * sum(fold(h).strip(" .!?") in answers[k] for k, h in zip(keys, hyps)) / len(keys), 1)
 
 
 def main():
@@ -24,6 +38,8 @@ def main():
     ap.add_argument("--label", default="fine-tuned")
     ap.add_argument("--beams", type=int, default=4)
     ap.add_argument("--samples", type=int, default=40)
+    ap.add_argument("--words", type=int, default=500,
+                    help="also check this many dictionary words (model alone, no lookup)")
     args = ap.parse_args()
 
     path = args.model or HERE / "models" / args.direction
@@ -52,6 +68,8 @@ def main():
     s = score(hyps, refs)
     s.update(label=args.label, sentences=len(test), beams=args.beams,
              ms_per_sentence=round(1000 * secs / len(test)))
+    if args.words:
+        s["dictionary_word_accuracy"] = word_accuracy(model, tok, device, args, forced_bos)
     print(json.dumps(s))
 
     res = HERE / "results"
