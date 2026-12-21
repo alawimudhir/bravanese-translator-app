@@ -30,6 +30,7 @@ export default function Home() {
         </View>
       </View>
       <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 48 }}>
+        <Button label="Translator" tone="plain" onPress={() => router.push('/translate')} style={{ marginBottom: 12 }} />
         {practiceReady ? (
           <Button label="Practise weak words" tone="sand" onPress={() => router.push('/lesson/practice')} style={{ marginBottom: 20 }} />
         ) : null}
