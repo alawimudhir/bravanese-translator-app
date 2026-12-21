@@ -13,7 +13,28 @@ translate with no internet connection.
 Chimini (Bravanese) is a Swahili dialect, so both start from Helsinki-NLP's Swahili
 MarianMT models and are fine-tuned on Chimini.
 
-RESULTS_PLACEHOLDER
+## Results
+
+Scored on the 1,000 held-out test sentences, which the models never saw in training.
+chrF++ (0–100) counts matching character sequences and suits a language with long,
+inflected words; BLEU counts matching words.
+
+| | Chimini → English | English → Chimini |
+|---|---|---|
+| Swahili model, before training | chrF++ 10.6, BLEU 0.3 | chrF++ 17.2, BLEU 0.2 |
+| **Fine-tuned** | **chrF++ 46.1, BLEU 27.2** | **chrF++ 46.8, BLEU 16.6** |
+| Fine-tuned, int8 ONNX (on-device) | chrF++ 46.4, BLEU 27.7 | chrF++ 46.5, BLEU 16.2 |
+
+Speed with int8 ONNX on one desktop CPU core, beam search of 4: about 0.3–0.5 s per sentence.
+
+Example outputs are in [`results/cm-en-samples.md`](results/cm-en-samples.md) and
+[`results/en-cm-samples.md`](results/en-cm-samples.md). For example:
+
+| Chimini | Reference | Model |
+|---|---|---|
+| Sultaani shfurahika ntʰo ka ushujaa'a wa Hasani | The sultan became very happy with the courage of Hasani. | The sultan was very pleased with the courage of Hasani. |
+| nkʰuta za nuumba | walls of a house | the walls of the house |
+| Mukhtaa we takumalizo khfanya yaa mi khufaramiilo ruda kaaka | *(dev set)* | When you finish doing whatever I need, come back to my place. |
 
 ## Data
 
@@ -67,7 +88,7 @@ above, or download them from the link in the pull request.
 - Spelling differs between sources (Kisseberth's long vowels and tone accents versus
   Chimini.json's spelling). English → Chimini output follows whichever style was more
   common for similar sentences.
-- The Swahili tokenizer has no `ŕ`; it appears in ~400 training words and can come out
-  as an unknown token.
+- The Swahili tokenizer has no `ŕ` (in ~400 training words), and it normalizes `ʰ` to `h`,
+  so English → Chimini writes `ntho` for `ntʰo` and `nkhuta` for `nkʰuta`.
 - A speaker reviewing a few hundred outputs, and adding corrections to the training
   data, would be the biggest single improvement.

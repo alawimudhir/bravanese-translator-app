@@ -60,6 +60,8 @@ def main():
     allscores = json.loads(scores_file.read_text()) if scores_file.exists() else {}
     allscores[args.label] = s
     scores_file.write_text(json.dumps(allscores, indent=2) + "\n")
+    if not args.samples:
+        return
     lines = [f"# {args.direction} test samples ({args.label})\n",
              f"chrF++ {s['chrF++']}, BLEU {s['BLEU']} on {len(test)} held-out sentences.\n"]
     for src, ref, hyp in list(zip(srcs, refs, hyps))[: args.samples]:
