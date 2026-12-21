@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { StyleSheet, Text, TextInput, View } from 'react-native';
+import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import type { Exercise } from '../lib/exercises';
 import type { Answer } from '../lib/grade';
 import { shuffle } from '../lib/random';
@@ -16,8 +16,12 @@ type Props = {
 
 export function ExerciseView({ exercise: ex, locked, onAnswer, onMatchDone, onSubmit }: Props) {
   switch (ex.kind) {
+    case 'teach':
+      return <Teach ex={ex} />;
     case 'intro':
       return <Intro ex={ex} />;
+    case 'gap':
+      return <GapView ex={ex} locked={locked} onAnswer={onAnswer} />;
     case 'pickMeaning':
       return <Pick title="What does this mean?" prompt={ex.word.cm} big choices={ex.choices} locked={locked} onAnswer={onAnswer} />;
     case 'pickWord':
@@ -54,10 +58,89 @@ function Intro({ ex }: { ex: Extract<Exercise, { kind: 'intro' }> }) {
         <Text style={styles.big}>{w.cm}</Text>
         <Text style={styles.meaning}>{w.en}</Text>
         {w.pl ? <Text style={styles.detail}>plural: {w.pl}</Text> : null}
+        {w.comm ? (
+          <Text style={styles.detail}>
+            community spelling: {w.comm}
+            {w.commPl ? ` / ${w.commPl}` : ''}
+          </Text>
+        ) : null}
         {w.cls ? <Text style={styles.detail}>noun class {w.cls}</Text> : null}
         {w.note ? <Text style={[styles.detail, { marginTop: 10, textAlign: 'center' }]}>{w.note}</Text> : null}
       </Card>
-      {w.page ? <Text style={styles.source}>Dictionary page {w.page}</Text> : null}
+      {w.page ? <Text style={styles.source}>Dictionary (2019 edition), PDF page {w.page}</Text> : null}
+    </View>
+  );
+}
+
+function Teach({ ex }: { ex: Extract<Exercise, { kind: 'teach' }> }) {
+  return (
+    <View>
+      <Title>{`How it works: ${ex.title}`}</Title>
+      {ex.points.map((p, i) => (
+        <Card key={i} style={{ marginBottom: 12 }}>
+          <Text style={styles.teachText}>{p.text}</Text>
+          {p.examples.map(([cm, en]) => (
+            <View key={cm} style={styles.example}>
+              <Text style={styles.exampleCm}>{cm}</Text>
+              <Text style={styles.exampleEn}>{en}</Text>
+            </View>
+          ))}
+        </Card>
+      ))}
+      <Text style={styles.source}>Examples from the Chimiini dictionary (2019 edition).</Text>
+    </View>
+  );
+}
+
+/** A real sentence with one word blanked. Tap any other word to see what it means. */
+function GapView({ ex, locked, onAnswer }: { ex: Extract<Exercise, { kind: 'gap' }>; locked: boolean; onAnswer: (a: Answer | null) => void }) {
+  const [picked, setPicked] = useState<string | null>(null);
+  const [peek, setPeek] = useState<number | null>(null);
+  const g = ex.gap;
+  return (
+    <View>
+      <Title>Fill in the gap</Title>
+      <View style={styles.gapLine}>
+        {g.words.map((w, i) =>
+          i === g.gap ? (
+            <View key={i} style={[styles.blank, picked ? styles.blankFilled : null]}>
+              <Text style={styles.gapWord}>{picked ?? '      '}</Text>
+            </View>
+          ) : (
+            <Pressable
+              key={i}
+              accessibilityRole="button"
+              accessibilityHint="Shows what this word means"
+              onPress={() => setPeek(peek === i ? null : i)}
+              disabled={!g.hints[i]}
+            >
+              <Text style={[styles.gapWord, g.hints[i] ? styles.tappable : null, peek === i && styles.peeked]}>{w}</Text>
+            </Pressable>
+          ),
+        )}
+      </View>
+      {peek !== null ? (
+        <Text style={styles.peek}>
+          {g.words[peek]} = {g.hints[peek]}
+        </Text>
+      ) : (
+        <Text style={styles.source}>Tap an underlined word to see what it means.</Text>
+      )}
+      <Text style={styles.gapEn}>“{g.en}”</Text>
+      <View style={{ marginTop: 14 }}>
+        {ex.choices.map((c) => (
+          <Choice
+            key={c}
+            label={c}
+            selected={picked === c}
+            disabled={locked}
+            onPress={() => {
+              setPicked(c);
+              onAnswer(c);
+            }}
+          />
+        ))}
+      </View>
     </View>
   );
 }
@@ -116,7 +199,7 @@ function TypeIt({ prompt, locked, onAnswer, onSubmit }: { prompt: string; locked
         }}
         onSubmitEditing={onSubmit}
       />
-      <Text style={styles.source}>Accents are optional.</Text>
+      <Text style={styles.source}>Accents and ʰ are optional. The community spelling works too.</Text>
     </View>
   );
 }
@@ -218,5 +301,17 @@ const styles = StyleSheet.create({
     alignItems: 'flex-end',
     paddingBottom: 6,
   },
+  teachText: { fontSize: 17, lineHeight: 25, color: colors.ink },
+  example: { marginTop: 10, paddingLeft: 12, borderLeftWidth: 3, borderColor: colors.sea },
+  exampleCm: { fontSize: 18, fontWeight: '800', color: colors.seaDark },
+  exampleEn: { fontSize: 15, color: colors.muted, marginTop: 2 },
+  gapLine: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'flex-end', gap: 8, marginTop: 4 },
+  gapWord: { fontSize: 26, fontWeight: '800', color: colors.ink },
+  tappable: { textDecorationLine: 'underline', textDecorationStyle: 'dotted', textDecorationColor: colors.muted },
+  peeked: { color: colors.sea },
+  blank: { minWidth: 90, borderBottomWidth: 3, borderColor: colors.sand, alignItems: 'center' },
+  blankFilled: { borderColor: colors.sea },
+  peek: { fontSize: 16, color: colors.seaDark, marginTop: 12, textAlign: 'center', fontWeight: '700' },
+  gapEn: { fontSize: 18, color: colors.muted, marginTop: 14, fontStyle: 'italic' },
   tileBank: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', marginTop: 24 },
 });

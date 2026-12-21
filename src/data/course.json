@@ -2,13 +2,13 @@
  "course": {
   "id": "chimini-en",
   "title": "Chimini for English speakers",
-  "source": "Kisseberth et al., Chimiini Lexicon and Chrestomathy (2016), via the bravanese-translator dataset"
+  "source": "Kisseberth et al., Chimiini Lexicon and Chrestomathy (2019 edition), and the community word list"
  },
  "units": [
   {
    "id": "greetings",
    "title": "Greetings",
-   "tip": "Chimini greetings come in pairs: each greeting has a fixed reply. Someone says bariida in the morning and you answer barsama. To khabari gani (what's the news?) the reply is amaani (peace). Ashkali (how are you?) is answered with ashkali.",
+   "tip": "Chimini greetings come in pairs, and each greeting has a fixed reply. Someone says bariida in the morning and you answer barsama. To khabari gani (what's the news?) the reply is amaani (peace). Ashkali (how are you?) is answered with ashkali.",
    "lessons": [
     {
      "id": "greetings-1",
@@ -21,7 +21,7 @@
         "hello",
         "welcome"
        ],
-       "page": 45,
+       "page": null,
        "ascii": "ahlan"
       },
       {
@@ -30,7 +30,7 @@
        "kw": [
         "peace"
        ],
-       "page": 105,
+       "page": 99,
        "ascii": "assalaamu aleekum"
       },
       {
@@ -39,7 +39,7 @@
        "kw": [
         "morning"
        ],
-       "page": 142,
+       "page": 143,
        "ascii": "bariida"
       },
       {
@@ -48,7 +48,7 @@
        "kw": [
         "morning"
        ],
-       "page": 144,
+       "page": null,
        "ascii": "barsama"
       }
      ],
@@ -58,7 +58,8 @@
        "barsama"
       ]
      ],
-     "sentences": []
+     "sentences": [],
+     "gaps": []
     },
     {
      "id": "greetings-2",
@@ -67,21 +68,23 @@
       {
        "cm": "khabari gani",
        "en": "what's the news?",
+       "comm": "Khabari Gani",
        "kw": [
         "news",
         "how are you"
        ],
-       "page": 580,
+       "page": 665,
        "ascii": "khabari gani"
       },
       {
        "cm": "amaani",
        "en": "peace (reply)",
+       "comm": "Amaani",
        "kw": [
         "peace",
         "safe"
        ],
-       "page": 64,
+       "page": 50,
        "ascii": "amaani"
       },
       {
@@ -89,20 +92,20 @@
        "en": "how are you? / fine",
        "kw": [
         "how are you",
-        "better",
-        "fine"
+        "better"
        ],
-       "page": 102,
+       "page": 96,
        "ascii": "ashkali"
       },
       {
        "cm": "waraadi",
        "en": "goodbye",
+       "comm": "Waradi",
        "kw": [
         "goodbye",
         "farewell"
        ],
-       "page": 1359,
+       "page": 1574,
        "ascii": "waraadi"
       }
      ],
@@ -124,7 +127,133 @@
        "waraadi"
       ]
      ],
-     "sentences": []
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Mi",
+        "ntʰakhpata",
+        "amaani"
+       ],
+       "gap": 2,
+       "answer": "amaani",
+       "wordAscii": "amaani",
+       "en": "I will find peace.",
+       "hints": [
+        "I, me",
+        "",
+        "peace (reply)"
+       ]
+      },
+      {
+       "words": [
+        "Mwiini",
+        "siwo",
+        "amaani"
+       ],
+       "gap": 2,
+       "answer": "amaani",
+       "wordAscii": "amaani",
+       "en": "Brava is not safe.",
+       "hints": [
+        "the indigenous name of Brava",
+        "is not",
+        "peace (reply)"
+       ]
+      },
+      {
+       "words": [
+        "Walele",
+        "ka",
+        "amaani"
+       ],
+       "gap": 2,
+       "answer": "amaani",
+       "wordAscii": "amaani",
+       "en": "They slept peacefully.",
+       "hints": [
+        "",
+        "with, by",
+        "peace (reply)"
+       ]
+      },
+      {
+       "words": [
+        "Mada",
+        "Imaamu",
+        "ni",
+        "ashkali"
+       ],
+       "gap": 3,
+       "answer": "ashkali",
+       "wordAscii": "ashkali",
+       "en": "Mada Imaamu is better now.",
+       "hints": [
+        "",
+        "leader of the congregational",
+        "is, it is",
+        "how are you? / fine"
+       ]
+      },
+      {
+       "words": [
+        "Mwaana",
+        "chiwapa",
+        "waantʰu",
+        "waraadi"
+       ],
+       "gap": 3,
+       "answer": "waraadi",
+       "wordAscii": "waraadi",
+       "en": "The boy bid farewell to the people.",
+       "hints": [
+        "child",
+        "",
+        "",
+        "goodbye"
+       ]
+      },
+      {
+       "words": [
+        "Eelo",
+        "chimpa",
+        "sultaani",
+        "waraadi",
+        "chilawa"
+       ],
+       "gap": 3,
+       "answer": "waraadi",
+       "wordAscii": "waraadi",
+       "en": "The gazelle said goodbye to the king and left.",
+       "hints": [
+        "gazelle",
+        "",
+        "sultan, king",
+        "goodbye",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Ye",
+        "lazile",
+        "bila",
+        "kuhada",
+        "waraadi"
+       ],
+       "gap": 4,
+       "answer": "waraadi",
+       "wordAscii": "waraadi",
+       "en": "She left without saying goodbye.",
+       "hints": [
+        "he, she",
+        "",
+        "without",
+        "say",
+        "goodbye"
+       ]
+      }
+     ]
     },
     {
      "id": "greetings-3",
@@ -133,24 +262,27 @@
       {
        "cm": "ee",
        "en": "yes",
+       "comm": "Eeh",
        "kw": [
         "yes"
        ],
-       "page": 259,
+       "page": 283,
        "ascii": "ee"
       },
       {
-       "cm": "a'a",
+       "cm": "a’a",
        "en": "no",
+       "comm": "Ha'A",
        "kw": [
         "no"
        ],
-       "page": 29,
+       "page": null,
        "ascii": "a'a"
       },
       {
        "cm": "haye",
        "en": "OK, well",
+       "comm": "Haye",
        "kw": [
         "ok",
         "yes",
@@ -158,127 +290,2368 @@
         "well",
         "alright"
        ],
-       "page": 410,
+       "page": 464,
        "ascii": "haye"
       },
       {
        "cm": "ahsanta",
        "en": "thank you",
+       "comm": "As-Hanta",
        "kw": [
         "thank"
        ],
-       "page": 46,
+       "page": 28,
        "ascii": "ahsanta"
       }
      ],
-     "sentences": []
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Ee",
+        "nnacho",
+        "sandukhuuní"
+       ],
+       "gap": 0,
+       "answer": "ee",
+       "wordAscii": "ee",
+       "en": "Yes, I have them in the box.",
+       "hints": [
+        "yes",
+        "",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Ee",
+        "nnayo",
+        "mtanaani"
+       ],
+       "gap": 0,
+       "answer": "ee",
+       "wordAscii": "ee",
+       "en": "Yes, it is in the room.",
+       "hints": [
+        "yes",
+        "",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Ee",
+        "wumo",
+        "chisingaani"
+       ],
+       "gap": 0,
+       "answer": "ee",
+       "wordAscii": "ee",
+       "en": "Yes, it is in the bowl.",
+       "hints": [
+        "yes",
+        "",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Ma’askari",
+        "wachimjiiba",
+        "ã’ã",
+        "uyu",
+        "siwo",
+        "ye",
+        "uje",
+        "wa’ublelo",
+        "ngoombé"
+       ],
+       "gap": 2,
+       "answer": "a’a",
+       "wordAscii": "a'a",
+       "en": "The soldiers answered him: no, this one is not him who killed the cattle.",
+       "hints": [
+        "",
+        "",
+        "no",
+        "",
+        "is not",
+        "he, she",
+        "",
+        "",
+        "cow"
+       ]
+      },
+      {
+       "words": [
+        "Haye",
+        "chilaweni",
+        "wowiini"
+       ],
+       "gap": 0,
+       "answer": "haye",
+       "wordAscii": "haye",
+       "en": "Well, let us go to the river.",
+       "hints": [
+        "OK, well",
+        "",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Haye",
+        "chilaweni",
+        "wowiini",
+        "chihadó",
+        "siimba"
+       ],
+       "gap": 0,
+       "answer": "haye",
+       "wordAscii": "haye",
+       "en": "OK, let’s go to the river, the one who spoke was Lion.",
+       "hints": [
+        "OK, well",
+        "",
+        "",
+        "",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Ahsanta",
+        "maanzine",
+        "njiilé"
+       ],
+       "gap": 0,
+       "answer": "ahsanta",
+       "wordAscii": "ahsanta",
+       "en": "Thanks, I have already eaten.",
+       "hints": [
+        "thank you",
+        "already",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Sultaani",
+        "chimwaambila",
+        "ahsanta",
+        "mwaanawá"
+       ],
+       "gap": 2,
+       "answer": "ahsanta",
+       "wordAscii": "ahsanta",
+       "en": "The sultan said: thank you, my son.",
+       "hints": [
+        "sultan, king",
+        "",
+        "thank you",
+        ""
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "Greetings come in pairs: bariida → barsama, khabari gani → amaani, ashkali → ashkali, waraadi → waraadi.",
+   "teach": [
+    {
+     "text": "Every greeting has a fixed reply. You don't answer 'good morning' with your own words: bariida is always answered with barsama.",
+     "examples": []
+    },
+    {
+     "text": "Khabari gani (literally 'which news?') works any time of day. The reply is amaani, 'peace', even if your day went badly.",
+     "examples": [
+      [
+       "Mi ntʰakhpata amaani",
+       "I will find peace."
+      ]
+     ]
+    },
+    {
+     "text": "Waraadi is both 'goodbye' and its reply. Ee is 'yes', a’a is 'no', haye is 'OK' or 'well'.",
+     "examples": [
+      [
+       "Ee nnayo mtanaani",
+       "Yes, it is in the room."
+      ],
+      [
+       "Haye chilaweni wowiini",
+       "Well, let us go to the river."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "numbers",
+   "title": "Numbers",
+   "tip": "Numbers 1 to 5 are Bantu words and 6 to 9 come from Arabic. Some numbers change shape to agree with what they count (watatu, three people), but these are the counting forms. The teens are 'ten and ...': ikumi na sita is sixteen.",
+   "lessons": [
+    {
+     "id": "numbers-1",
+     "title": "One to five",
+     "words": [
+      {
+       "cm": "mooyi",
+       "en": "one",
+       "comm": "Musi",
+       "page": null,
+       "ascii": "mooyi"
+      },
+      {
+       "cm": "mbili",
+       "en": "two",
+       "comm": "Mbiŕi",
+       "page": 167,
+       "ascii": "mbili"
+      },
+      {
+       "cm": "tatu",
+       "en": "three",
+       "comm": "Ntratru",
+       "page": 1459,
+       "ascii": "tatu"
+      },
+      {
+       "cm": "nne",
+       "en": "four",
+       "comm": "Neh",
+       "page": 969,
+       "ascii": "nne"
+      },
+      {
+       "cm": "taano",
+       "en": "five",
+       "comm": "Ntaano",
+       "page": 1359,
+       "ascii": "taano"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Kanadá",
+        "mwaka",
+        "mooyi"
+       ],
+       "gap": 2,
+       "answer": "mooyi",
+       "wordAscii": "mooyi",
+       "en": "I worked in Canada for one year.",
+       "hints": [
+        "Canada",
+        "",
+        "one"
+       ]
+      },
+      {
+       "words": [
+        "dolari",
+        "iyi",
+        "mooyi"
+       ],
+       "gap": 2,
+       "answer": "mooyi",
+       "wordAscii": "mooyi",
+       "en": "this one dollar",
+       "hints": [
+        "",
+        "on. this",
+        "one"
+       ]
+      },
+      {
+       "words": [
+        "Letelela",
+        "bortii",
+        "mbili"
+       ],
+       "gap": 2,
+       "answer": "mbili",
+       "wordAscii": "mbili",
+       "en": "He was brought two poles.",
+       "hints": [
+        "",
+        "",
+        "two"
+       ]
+      },
+      {
+       "words": [
+        "Zinsalile",
+        "dolarii",
+        "mbili"
+       ],
+       "gap": 2,
+       "answer": "mbili",
+       "wordAscii": "mbili",
+       "en": "Two dollars remained to me.",
+       "hints": [
+        "",
+        "",
+        "two"
+       ]
+      },
+      {
+       "words": [
+        "chilungu",
+        "chaa",
+        "nne"
+       ],
+       "gap": 2,
+       "answer": "nne",
+       "wordAscii": "nne",
+       "en": "fourth floor",
+       "hints": [
+        "",
+        "",
+        "four"
+       ]
+      },
+      {
+       "words": [
+        "Luzi",
+        "ili",
+        "hupata",
+        "yardii",
+        "nne"
+       ],
+       "gap": 4,
+       "answer": "nne",
+       "wordAscii": "nne",
+       "en": "This string is about four yards.",
+       "hints": [
+        "thread",
+        "this",
+        "",
+        "",
+        "four"
+       ]
+      },
+      {
+       "words": [
+        "Numbaani",
+        "mdirshile",
+        "waawaye",
+        "bariziile",
+        "na",
+        "waanawe",
+        "wa",
+        "taano"
+       ],
+       "gap": 7,
+       "answer": "taano",
+       "wordAscii": "taano",
+       "en": "In the house he found his father sitting with his five children.",
+       "hints": [
+        "",
+        "",
+        "",
+        "",
+        "and",
+        "",
+        "Hamadi",
+        "five"
+       ]
+      },
+      {
+       "words": [
+        "Igazi",
+        "iyo",
+        "yile",
+        "hatá",
+        "chilungu",
+        "cha",
+        "taano",
+        "hukhadiroowa",
+        "khpandriloowa"
+       ],
+       "gap": 6,
+       "answer": "taano",
+       "wordAscii": "taano",
+       "en": "That big ladder is so tall, even five storeys are able to be climbed up.",
+       "hints": [
+        "",
+        "that one",
+        "",
+        "even",
+        "",
+        "",
+        "five",
+        "",
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "id": "numbers-2",
+     "title": "Six to ten",
+     "words": [
+      {
+       "cm": "sita",
+       "en": "six",
+       "comm": "Sita",
+       "page": 1282,
+       "ascii": "sita"
+      },
+      {
+       "cm": "saba",
+       "en": "seven",
+       "comm": "Saba",
+       "page": 1186,
+       "ascii": "saba"
+      },
+      {
+       "cm": "naane",
+       "en": "eight",
+       "comm": "Naane",
+       "page": 948,
+       "ascii": "naane"
+      },
+      {
+       "cm": "keendra",
+       "en": "nine",
+       "comm": "Kendra",
+       "page": 661,
+       "ascii": "keendra"
+      },
+      {
+       "cm": "ikumi",
+       "en": "ten",
+       "comm": "Ikumi",
+       "page": 742,
+       "ascii": "ikumi"
+      },
+      {
+       "cm": "na",
+       "en": "and",
+       "comm": "Na",
+       "kw": [
+        "and",
+        "teen"
+       ],
+       "page": 929,
+       "ascii": "na"
+      }
+     ],
+     "pin": [
+      "ikumi na sita",
+      "ikumi na naane"
+     ],
+     "sentences": [
+      {
+       "cm": "ikumi na sita",
+       "en": "sixteen",
+       "ascii": "ikumi na sita"
+      },
+      {
+       "cm": "ikumi na keendra",
+       "en": "nineteen",
+       "ascii": "ikumi na keendra"
+      },
+      {
+       "cm": "ikumi na naane",
+       "en": "eighteen",
+       "ascii": "ikumi na naane"
+      }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "Si",
+        "chinakhsula",
+        "ndrimuu",
+        "mbilí",
+        "na",
+        "embe",
+        "sitá"
+       ],
+       "gap": 6,
+       "answer": "sita",
+       "wordAscii": "sita",
+       "en": "We want two oranges and six mangoes.",
+       "hints": [
+        "we; not",
+        "",
+        "",
+        "two",
+        "and",
+        "mango",
+        "six"
+       ]
+      },
+      {
+       "words": [
+        "Ntʰaku",
+        "fiiló",
+        "laakini",
+        "waantʰu",
+        "huziidó",
+        "ikumi",
+        "na",
+        "sita",
+        "iwadirshile",
+        "majahara"
+       ],
+       "gap": 7,
+       "answer": "sita",
+       "wordAscii": "sita",
+       "en": "No one died, but more than sixteen people have been wounded.",
+       "hints": [
+        "there is no",
+        "electric cables, car wires, etc",
+        "but, however",
+        "",
+        "",
+        "ten",
+        "and",
+        "six",
+        "",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "chiti",
+        "chaa",
+        "saba"
+       ],
+       "gap": 2,
+       "answer": "saba",
+       "wordAscii": "saba",
+       "en": "the seventh chair",
+       "hints": [
+        "chair, seat",
+        "",
+        "seven"
+       ]
+      },
+      {
+       "words": [
+        "miya",
+        "naa",
+        "sabá"
+       ],
+       "gap": 2,
+       "answer": "saba",
+       "wordAscii": "saba",
+       "en": "a hundred and seven",
+       "hints": [
+        "hundred",
+        "who?",
+        "seven"
+       ]
+      },
+      {
+       "words": [
+        "miya",
+        "na",
+        "naané"
+       ],
+       "gap": 2,
+       "answer": "naane",
+       "wordAscii": "naane",
+       "en": "a hundred and eight",
+       "hints": [
+        "hundred",
+        "and",
+        "eight"
+       ]
+      },
+      {
+       "words": [
+        "na",
+        "mweezi",
+        "naane",
+        "wachiðana",
+        "keendra"
+       ],
+       "gap": 2,
+       "answer": "naane",
+       "wordAscii": "naane",
+       "en": "and if they think the ninth day of the month is the eighth",
+       "hints": [
+        "and",
+        "month",
+        "eight",
+        "",
+        "nine"
+       ]
+      },
+      {
+       "words": [
+        "miya",
+        "na",
+        "keendrá"
+       ],
+       "gap": 2,
+       "answer": "keendra",
+       "wordAscii": "keendra",
+       "en": "a hundred and nine",
+       "hints": [
+        "hundred",
+        "and",
+        "nine"
+       ]
+      },
+      {
+       "words": [
+        "Aðaanani",
+        "kalima",
+        "ikum",
+        "na",
+        "keendra"
+       ],
+       "gap": 4,
+       "answer": "keendra",
+       "wordAscii": "keendra",
+       "en": "The call to prayer consists of nineteen words.",
+       "hints": [
+        "",
+        "word, words",
+        "",
+        "and",
+        "nine"
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "Teens are ikumi na (ten and) + the number: ikumi na sita = 16.",
+   "teach": [
+    {
+     "text": "Numbers come after the noun they count, like adjectives in Chimini.",
+     "examples": [
+      [
+       "Zinsalile dolarii mbili",
+       "Two dollars remained to me."
+      ],
+      [
+       "Letelela bortii mbili",
+       "He was brought two poles."
+      ]
+     ]
+    },
+    {
+     "text": "11 to 19 are 'ten and …': ikumi na + the number.",
+     "examples": [
+      [
+       "ikumi na sita",
+       "sixteen"
+      ],
+      [
+       "ikumi na naane",
+       "eighteen"
+      ],
+      [
+       "ikumi na keendra",
+       "nineteen"
+      ]
+     ]
+    },
+    {
+     "text": "Counting people, 1–5 take wa- like other words for people: wawili (two people), watatu (three people).",
+     "examples": [
+      [
+       "wenza wawili",
+       "two friends"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "title": "People: one and many",
+   "tip": "Words for people are in noun class 1/2. The singular starts with m-, mu- or mw- and the plural with wa- or w-: muuntʰu (person), waantʰu (people). Kisseberth writes ʰ after a breathy t, k, p or ch; the community spelling writes muntru instead.",
+   "lessons": [
+    {
+     "id": "people-1",
+     "title": "Person, child, woman",
+     "words": [
+      {
+       "cm": "muuntʰu",
+       "en": "person",
+       "pl": "waantʰu",
+       "cls": "1/2",
+       "comm": "Muntru",
+       "commPl": "Waantru",
+       "kw": [
+        "person",
+        "man",
+        "someone",
+        "people",
+        "human"
+       ],
+       "page": 978,
+       "ascii": "muuntu",
+       "plAscii": "waantu"
+      },
+      {
+       "cm": "mwaana",
+       "en": "child, boy",
+       "pl": "waana",
+       "cls": "1/2",
+       "comm": "Maana",
+       "kw": [
+        "child",
+        "boy",
+        "son",
+        "children",
+        "daughter"
+       ],
+       "page": 66,
+       "ascii": "mwaana",
+       "plAscii": "waana"
+      },
+      {
+       "cm": "muke",
+       "en": "woman, wife",
+       "pl": "wake",
+       "cls": "1/2",
+       "comm": "Muke",
+       "kw": [
+        "woman",
+        "wife",
+        "women",
+        "wives"
+       ],
+       "page": 658,
+       "ascii": "muke",
+       "plAscii": "wake"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Chiwilowa",
+        "na",
+        "waantʰu"
+       ],
+       "gap": 2,
+       "answer": "waantʰu",
+       "wordAscii": "muuntu",
+       "en": "He owed people.",
+       "hints": [
+        "",
+        "and",
+        "person"
+       ]
+      },
+      {
+       "words": [
+        "Waantʰu",
+        "wabusilizenye",
+        "waana"
+       ],
+       "gap": 0,
+       "answer": "waantʰu",
+       "wordAscii": "muuntu",
+       "en": "People kissed the children for one another.",
+       "hints": [
+        "person",
+        "",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "muuntʰu",
+        "na",
+        "baaye"
+       ],
+       "gap": 0,
+       "answer": "muuntʰu",
+       "wordAscii": "muuntu",
+       "en": "and person and her older sister",
+       "hints": [
+        "person",
+        "and",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Mposhelee",
+        "muke",
+        "mwaana"
+       ],
+       "gap": 2,
+       "answer": "mwaana",
+       "wordAscii": "mwaana",
+       "en": "He took the children from the woman.",
+       "hints": [
+        "",
+        "woman, wife",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "Muke",
+        "poshela",
+        "waana"
+       ],
+       "gap": 2,
+       "answer": "waana",
+       "wordAscii": "mwaana",
+       "en": "The woman had the children snatched from her.",
+       "hints": [
+        "woman, wife",
+        "",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "Waana",
+        "wapatene",
+        "keendra"
+       ],
+       "gap": 0,
+       "answer": "waana",
+       "wordAscii": "mwaana",
+       "en": "The children agreed to go.",
+       "hints": [
+        "child, boy",
+        "",
+        "nine"
+       ]
+      },
+      {
+       "words": [
+        "Muke",
+        "tindililaa",
+        "nama",
+        "na",
+        "muuntʰu"
+       ],
+       "gap": 0,
+       "answer": "muke",
+       "wordAscii": "muke",
+       "en": "The woman had the meat cut for her by the man.",
+       "hints": [
+        "woman, wife",
+        "",
+        "meat, flesh",
+        "and",
+        "person"
+       ]
+      },
+      {
+       "words": [
+        "muke",
+        "tindililaa",
+        "namá",
+        "na",
+        "muuntʰú"
+       ],
+       "gap": 0,
+       "answer": "muke",
+       "wordAscii": "muke",
+       "en": "the woman who had the meat cut for her by the man",
+       "hints": [
+        "woman, wife",
+        "",
+        "meat, flesh",
+        "and",
+        "person"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "people-2",
+     "title": "Man, friend, guest",
+     "words": [
+      {
+       "cm": "mubli",
+       "en": "man, husband",
+       "pl": "wabli",
+       "cls": "1/2",
+       "comm": "Muwvli",
+       "commPl": "Wavli",
+       "kw": [
+        "man",
+        "husband",
+        "men",
+        "male"
+       ],
+       "page": 172,
+       "ascii": "mubli",
+       "plAscii": "wabli"
+      },
+      {
+       "cm": "mweenza",
+       "en": "friend",
+       "pl": "weenza",
+       "cls": "1/2",
+       "comm": "Menzá",
+       "commPl": "Weenza",
+       "kw": [
+        "friend",
+        "companion"
+       ],
+       "page": 295,
+       "ascii": "mweenza",
+       "plAscii": "weenza"
+      },
+      {
+       "cm": "mgeeni",
+       "en": "guest",
+       "pl": "wageeni",
+       "cls": "1/2",
+       "comm": "Marti",
+       "kw": [
+        "guest",
+        "stranger",
+        "visitor"
+       ],
+       "page": 395,
+       "ascii": "mgeeni",
+       "plAscii": "wageeni"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "mwaana na weenzá",
+       "en": "a boy and friends",
+       "ascii": "mwaana na weenza"
+      },
+      {
+       "cm": "mwaana na mweenzá",
+       "en": "a boy and a friend",
+       "ascii": "mwaana na mweenza"
+      }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "muke",
+        "na",
+        "mubli",
+        "hantʰi",
+        "na",
+        "mlungaana"
+       ],
+       "gap": 2,
+       "answer": "mubli",
+       "wordAscii": "mubli",
+       "en": "for a woman and a man, for a slave and a free person",
+       "hints": [
+        "woman, wife",
+        "and",
+        "man, husband",
+        "slave",
+        "and",
+        "a free born person"
+       ]
+      },
+      {
+       "words": [
+        "Mlawanganyize",
+        "mubli",
+        "na",
+        "mukeewé"
+       ],
+       "gap": 1,
+       "answer": "mubli",
+       "wordAscii": "mubli",
+       "en": "He caused the wife to separate from her husband.",
+       "hints": [
+        "",
+        "man, husband",
+        "and",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Muke",
+        "chidirkamana",
+        "na",
+        "mubli",
+        "hupata",
+        "miimba"
+       ],
+       "gap": 3,
+       "answer": "mubli",
+       "wordAscii": "mubli",
+       "en": "If a woman meets with a man, she gets pregnant.",
+       "hints": [
+        "woman, wife",
+        "",
+        "and",
+        "man, husband",
+        "",
+        "stomach"
+       ]
+      },
+      {
+       "words": [
+        "Weenza",
+        "kana",
+        "muuntʰu",
+        "na",
+        "shaatiyé"
+       ],
+       "gap": 0,
+       "answer": "weenza",
+       "wordAscii": "mweenza",
+       "en": "They are friends, like a man and his shirt.",
+       "hints": [
+        "friend",
+        "like, as if, better",
+        "person",
+        "and",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "kh-fanya",
+        "weenza"
+       ],
+       "gap": 1,
+       "answer": "weenza",
+       "wordAscii": "mweenza",
+       "en": "to make friends",
+       "hints": [
+        "",
+        "friend"
+       ]
+      },
+      {
+       "words": [
+        "Muuntʰu",
+        "mwovu",
+        "hafanyoowi",
+        "mweenza"
+       ],
+       "gap": 3,
+       "answer": "mweenza",
+       "wordAscii": "mweenza",
+       "en": "A bad person is not made a friend.",
+       "hints": [
+        "person",
+        "",
+        "",
+        "friend"
+       ]
+      },
+      {
+       "words": [
+        "Chaayi",
+        "chilesela",
+        "na",
+        "mgeeni"
+       ],
+       "gap": 3,
+       "answer": "mgeeni",
+       "wordAscii": "mgeeni",
+       "en": "Tea was brought by the guest.",
+       "hints": [
+        "tea",
+        "",
+        "and",
+        "guest"
+       ]
+      },
+      {
+       "words": [
+        "Safari",
+        "itakendrowa",
+        "na",
+        "mgeeni"
+       ],
+       "gap": 3,
+       "answer": "mgeeni",
+       "wordAscii": "mgeeni",
+       "en": "A trip will be gone on by the guest.",
+       "hints": [
+        "trip, journey, traveling",
+        "",
+        "and",
+        "guest"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "people-3",
+     "title": "Teacher and sultan",
+     "words": [
+      {
+       "cm": "mwaalimu",
+       "en": "teacher",
+       "pl": "waalimu",
+       "cls": "1/2",
+       "comm": "Maalimu",
+       "kw": [
+        "teacher"
+       ],
+       "page": 42,
+       "ascii": "mwaalimu",
+       "plAscii": "waalimu"
+      },
+      {
+       "cm": "sultaani",
+       "en": "sultan, king",
+       "comm": "Surtaani",
+       "kw": [
+        "sultan",
+        "king"
+       ],
+       "page": 1316,
+       "ascii": "sultaani"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Mwaalimu",
+        "mwajibile",
+        "mwaana",
+        "keendra"
+       ],
+       "gap": 0,
+       "answer": "mwaalimu",
+       "wordAscii": "mwaalimu",
+       "en": "The teacher compelled the child to go.",
+       "hints": [
+        "teacher",
+        "",
+        "child, boy",
+        "nine"
+       ]
+      },
+      {
+       "words": [
+        "Mwaalimu",
+        "mwajibishize",
+        "mwaana",
+        "keendra"
+       ],
+       "gap": 0,
+       "answer": "mwaalimu",
+       "wordAscii": "mwaalimu",
+       "en": "The teacher compelled the child to go.",
+       "hints": [
+        "teacher",
+        "",
+        "child, boy",
+        "nine"
+       ]
+      },
+      {
+       "words": [
+        "Mwaalimu",
+        "na",
+        "mwaaná",
+        "wa’oloshele"
+       ],
+       "gap": 0,
+       "answer": "mwaalimu",
+       "wordAscii": "mwaalimu",
+       "en": "The teacher and the child left.",
+       "hints": [
+        "teacher",
+        "and",
+        "child, boy",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Mwaana",
+        "bishila",
+        "na",
+        "mwaalimu"
+       ],
+       "gap": 3,
+       "answer": "mwaalimu",
+       "wordAscii": "mwaalimu",
+       "en": "The child was hit by the teacher.",
+       "hints": [
+        "child, boy",
+        "",
+        "and",
+        "teacher"
+       ]
+      },
+      {
+       "words": [
+        "Mwaalimu",
+        "mfanyishize",
+        "mwaana"
+       ],
+       "gap": 0,
+       "answer": "mwaalimu",
+       "wordAscii": "mwaalimu",
+       "en": "The teacher praised the boy.",
+       "hints": [
+        "teacher",
+        "",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "Chiletelowa",
+        "sultaani",
+        "khabari"
+       ],
+       "gap": 1,
+       "answer": "sultaani",
+       "wordAscii": "sultaani",
+       "en": "News was brought to the sultan.",
+       "hints": [
+        "",
+        "sultan, king",
+        "what's the news?"
+       ]
+      },
+      {
+       "words": [
+        "Waqubalila",
+        "na",
+        "sultaani"
+       ],
+       "gap": 2,
+       "answer": "sultaani",
+       "wordAscii": "sultaani",
+       "en": "They were accepted by the sultan.",
+       "hints": [
+        "",
+        "and",
+        "sultan, king"
+       ]
+      },
+      {
+       "words": [
+        "Sultaani",
+        "na",
+        "waantʰú",
+        "wotte",
+        "wachimtaambula"
+       ],
+       "gap": 0,
+       "answer": "sultaani",
+       "wordAscii": "sultaani",
+       "en": "The sultan and all the people recognized him.",
+       "hints": [
+        "sultan, king",
+        "and",
+        "person",
+        "",
+        ""
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "People words: m-/mu-/mw- for one, wa-/w- for many (muuntʰu → waantʰu).",
+   "teach": [
+    {
+     "text": "Chimini sorts nouns into classes, like Swahili. People are class 1/2: the singular starts m-, mu- or mw-, the plural wa- or w-.",
+     "examples": [
+      [
+       "Ni waantʰu duufu",
+       "They are tall people."
+      ]
+     ]
+    },
+    {
+     "text": "muuntʰu → waantʰu (person → people), mwaana → waana (child → children), muke → wake (woman → women), mweenza → weenza (friend → friends).",
+     "examples": [
+      [
+       "Waana wapatene keendra",
+       "The children agreed to go."
+      ],
+      [
+       "Waantʰu wabusilizenye waana",
+       "People kissed the children for one another."
+      ]
+     ]
+    },
+    {
+     "text": "Na after a verb can mean 'by': Chaayi chilesela na mgeeni, 'the tea was brought by the guest'.",
+     "examples": [
+      [
+       "Chaayi chilesela na mgeeni",
+       "Tea was brought by the guest."
+      ],
+      [
+       "Mwaana bishila na mwaalimu",
+       "The child was hit by the teacher."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "things",
+   "title": "Things: one and many",
+   "tip": "Many everyday things are in class 7/8: chi- in the singular, zi- in the plural, as in chiintʰu (thing), ziintʰu (things). Class 3/4 has m- or mu- in the singular and mi- in the plural: muti (tree), miti (trees).",
+   "lessons": [
+    {
+     "id": "things-1",
+     "title": "Thing, book, chair",
+     "words": [
+      {
+       "cm": "chiintʰu",
+       "en": "thing",
+       "pl": "ziintʰu",
+       "cls": "7/8",
+       "comm": "Chintru",
+       "kw": [
+        "thing",
+        "anything",
+        "something",
+        "nothing"
+       ],
+       "page": 977,
+       "ascii": "chiintu",
+       "plAscii": "ziintu"
+      },
+      {
+       "cm": "chibuuku",
+       "en": "book",
+       "pl": "zibuuku",
+       "cls": "7/8",
+       "comm": "Buuku",
+       "kw": [
+        "book"
+       ],
+       "page": null,
+       "ascii": "chibuuku",
+       "plAscii": "zibuuku"
+      },
+      {
+       "cm": "chiti",
+       "en": "chair",
+       "pl": "ziti",
+       "cls": "7/8",
+       "comm": "Chitri",
+       "kw": [
+        "chair",
+        "seat"
+       ],
+       "page": 1467,
+       "ascii": "chiti",
+       "plAscii": "ziti"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Mubli",
+        "hatorati",
+        "chiintʰu",
+        "siwo",
+        "mubli"
+       ],
+       "gap": 2,
+       "answer": "chiintʰu",
+       "wordAscii": "chiintu",
+       "en": "A man who is not capble of anything is not a man.",
+       "hints": [
+        "man, husband",
+        "",
+        "thing",
+        "is not",
+        "man, husband"
+       ]
+      },
+      {
+       "words": [
+        "kana",
+        "muuntʰu",
+        "nakusho",
+        "chiintʰú"
+       ],
+       "gap": 3,
+       "answer": "chiintʰu",
+       "wordAscii": "chiintu",
+       "en": "like someone hiding something",
+       "hints": [
+        "like, as if, better",
+        "person",
+        "",
+        "thing"
+       ]
+      },
+      {
+       "words": [
+        "Humpo",
+        "muuntʰú",
+        "chiintʰú",
+        "ni",
+        "mojiitu"
+       ],
+       "gap": 2,
+       "answer": "chiintʰu",
+       "wordAscii": "chiintu",
+       "en": "The one who gives a person something is God.",
+       "hints": [
+        "",
+        "person",
+        "thing",
+        "is, it is",
+        "God"
+       ]
+      },
+      {
+       "words": [
+        "Mwaalimu",
+        "mpele",
+        "mwaana",
+        "chibuuku"
+       ],
+       "gap": 3,
+       "answer": "chibuuku",
+       "wordAscii": "chibuuku",
+       "en": "The teacher gave the child a book.",
+       "hints": [
+        "teacher",
+        "",
+        "child, boy",
+        "book"
+       ]
+      },
+      {
+       "words": [
+        "Waana",
+        "wambozele",
+        "mwaalimu",
+        "chibuuku"
+       ],
+       "gap": 3,
+       "answer": "chibuuku",
+       "wordAscii": "chibuuku",
+       "en": "The children stole a book from the teacher.",
+       "hints": [
+        "child, boy",
+        "",
+        "teacher",
+        "book"
+       ]
+      },
+      {
+       "words": [
+        "Waana",
+        "wambozele",
+        "mwaalimu",
+        "zibuuku"
+       ],
+       "gap": 3,
+       "answer": "zibuuku",
+       "wordAscii": "chibuuku",
+       "en": "The children stole books from the teacher.",
+       "hints": [
+        "child, boy",
+        "",
+        "teacher",
+        "book"
+       ]
+      },
+      {
+       "words": [
+        "Weshele",
+        "zibuuku",
+        "ilu",
+        "yaa",
+        "chiti"
+       ],
+       "gap": 4,
+       "answer": "chiti",
+       "wordAscii": "chiti",
+       "en": "He put books on the chair.",
+       "hints": [
+        "",
+        "book",
+        "above, up, on",
+        "oh!",
+        "chair"
+       ]
+      },
+      {
+       "words": [
+        "Chiti",
+        "ichi",
+        "chivundishile"
+       ],
+       "gap": 0,
+       "answer": "chiti",
+       "wordAscii": "chiti",
+       "en": "This chair is broken.",
+       "hints": [
+        "chair",
+        "this",
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "id": "things-2",
+     "title": "Tree, door, house",
+     "words": [
+      {
+       "cm": "muti",
+       "en": "tree",
+       "pl": "miti",
+       "cls": "3/4",
+       "comm": "Ishaka",
+       "kw": [
+        "tree",
+        "wood",
+        "stick"
+       ],
+       "page": 1467,
+       "ascii": "muti",
+       "plAscii": "miti"
+      },
+      {
+       "cm": "mlaango",
+       "en": "door",
+       "pl": "milaango",
+       "cls": "3/4",
+       "comm": "Mnaango",
+       "kw": [
+        "door",
+        "gate"
+       ],
+       "page": 794,
+       "ascii": "mlaango",
+       "plAscii": "milaango"
+      },
+      {
+       "cm": "nuumba",
+       "en": "house",
+       "cls": "9/10",
+       "comm": "Nuumbah",
+       "kw": [
+        "house",
+        "home"
+       ],
+       "note": "Class 9/10 nouns look the same in the singular and plural.",
+       "page": 979,
+       "ascii": "nuumba"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Muti",
+        "uburbukilile",
+        "nuumba"
+       ],
+       "gap": 0,
+       "answer": "muti",
+       "wordAscii": "muti",
+       "en": "The tree fell on the house.",
+       "hints": [
+        "tree",
+        "",
+        "house"
+       ]
+      },
+      {
+       "words": [
+        "Muti",
+        "upotelele",
+        "nuumba"
+       ],
+       "gap": 0,
+       "answer": "muti",
+       "wordAscii": "muti",
+       "en": "A tree fell on the house.",
+       "hints": [
+        "tree",
+        "",
+        "house"
+       ]
+      },
+      {
+       "words": [
+        "Shpoteleze",
+        "nuumba",
+        "muti"
+       ],
+       "gap": 2,
+       "answer": "muti",
+       "wordAscii": "muti",
+       "en": "We caused the tree to fall on the house.",
+       "hints": [
+        "",
+        "house",
+        "tree"
+       ]
+      },
+      {
+       "words": [
+        "Mfungishize",
+        "mwaana",
+        "mlaango"
+       ],
+       "gap": 2,
+       "answer": "mlaango",
+       "wordAscii": "mlaango",
+       "en": "He made the child shut the door.",
+       "hints": [
+        "",
+        "child, boy",
+        "door"
+       ]
+      },
+      {
+       "words": [
+        "Nuumba",
+        "ntʰayna",
+        "mlaangó"
+       ],
+       "gap": 2,
+       "answer": "mlaango",
+       "wordAscii": "mlaango",
+       "en": "A house which has no doors.",
+       "hints": [
+        "house",
+        "",
+        "door"
+       ]
+      },
+      {
+       "words": [
+        "Waana",
+        "wakomelelene",
+        "milaango"
+       ],
+       "gap": 2,
+       "answer": "milaango",
+       "wordAscii": "mlaango",
+       "en": "The children locked doors for one another.",
+       "hints": [
+        "child, boy",
+        "",
+        "door"
+       ]
+      },
+      {
+       "words": [
+        "Nuumba",
+        "iyela",
+        "na",
+        "waantʰu"
+       ],
+       "gap": 0,
+       "answer": "nuumba",
+       "wordAscii": "nuumba",
+       "en": "The house was filled with people.",
+       "hints": [
+        "house",
+        "",
+        "and",
+        "person"
+       ]
+      },
+      {
+       "words": [
+        "Nuumba",
+        "yingila",
+        "na",
+        "waantʰu"
+       ],
+       "gap": 0,
+       "answer": "nuumba",
+       "wordAscii": "nuumba",
+       "en": "The house was entered by people.",
+       "hints": [
+        "house",
+        "",
+        "and",
+        "person"
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "Things: chi- → zi- (chiintʰu → ziintʰu); m-/mu- → mi- (muti → miti).",
+   "teach": [
+    {
+     "text": "Class 7/8 has chi- for one and zi- for many: chiintʰu → ziintʰu (thing → things), chibuuku → zibuuku (book → books).",
+     "examples": [
+      [
+       "Sizí zibuukú",
+       "Here are the books."
+      ],
+      [
+       "Zamaani ziintʰu ziwaliko rakhiisi",
+       "In olden times things were cheap."
+      ]
+     ]
+    },
+    {
+     "text": "Class 3/4 has m- or mu- for one and mi- for many: muti → miti (tree → trees), mlaango → milaango (door → doors).",
+     "examples": [
+      [
+       "Miti yaakopi",
+       "Where are the trees?"
+      ],
+      [
+       "Waana wakomelelene milaango",
+       "The children locked doors for one another."
+      ]
+     ]
+    },
+    {
+     "text": "Nuumba (house) is class 9/10: the same word for one house or many.",
+     "examples": [
+      [
+       "kama nuumba izivundoowa",
+       "if the houses are destroyed"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "this-is",
+   "title": "This is…",
+   "tip": "Ni means 'is' or 'are' and links two words: Nuumba ni nuumbaye (the house is her house). 'This' comes after the noun and agrees with it: nuumba iyi (this house), chiti ichi (this chair), muuntʰu uyu (this person).",
+   "lessons": [
+    {
+     "id": "this-1",
+     "title": "Is, this",
+     "words": [
+      {
+       "cm": "ni",
+       "en": "is, are",
+       "kw": [
+        "is",
+        "are",
+        "am",
+        "it's"
+       ],
+       "page": 965,
+       "ascii": "ni"
+      },
+      {
+       "cm": "iyi",
+       "en": "this (house, goat…)",
+       "comm": "Iyi",
+       "kw": [
+        "this"
+       ],
+       "page": 549,
+       "ascii": "iyi"
+      },
+      {
+       "cm": "ichi",
+       "en": "this (chi- things)",
+       "kw": [
+        "this"
+       ],
+       "page": 492,
+       "ascii": "ichi"
+      },
+      {
+       "cm": "uyu",
+       "en": "this (person, tree…)",
+       "comm": "Uyu",
+       "kw": [
+        "this"
+       ],
+       "page": 1526,
+       "ascii": "uyu"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Muke",
+        "uyu",
+        "ni",
+        "mweema"
+       ],
+       "gap": 2,
+       "answer": "ni",
+       "wordAscii": "ni",
+       "en": "This woman is good.",
+       "hints": [
+        "woman, wife",
+        "this (person, tree…)",
+        "is, are",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "nuumba",
+        "iyi",
+        "ni",
+        "kharaabu"
+       ],
+       "gap": 2,
+       "answer": "ni",
+       "wordAscii": "ni",
+       "en": "this house is in ruins, is dilapidated",
+       "hints": [
+        "house",
+        "this (house, goat…)",
+        "is, are",
+        "ruins, destruction"
+       ]
+      },
+      {
+       "words": [
+        "Chibuukucha",
+        "ni",
+        "ichi"
+       ],
+       "gap": 1,
+       "answer": "ni",
+       "wordAscii": "ni",
+       "en": "My book is this one.",
+       "hints": [
+        "",
+        "is, are",
+        "this (chi- things)"
+       ]
+      },
+      {
+       "words": [
+        "Ikhalamu",
+        "gani",
+        "iyi"
+       ],
+       "gap": 2,
+       "answer": "iyi",
+       "wordAscii": "iyi",
+       "en": "What kind of a pen is this?",
+       "hints": [
+        "",
+        "what's the news?",
+        "this (house, goat…)"
+       ]
+      },
+      {
+       "words": [
+        "Iyi",
+        "ni",
+        "kaaziyo"
+       ],
+       "gap": 0,
+       "answer": "iyi",
+       "wordAscii": "iyi",
+       "en": "This is your job.",
+       "hints": [
+        "this (house, goat…)",
+        "is, are",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Iyi",
+        "ni",
+        "ta’adi"
+       ],
+       "gap": 0,
+       "answer": "iyi",
+       "wordAscii": "iyi",
+       "en": "This is a provocation.",
+       "hints": [
+        "this (house, goat…)",
+        "is, are",
+        "provocation"
+       ]
+      },
+      {
+       "words": [
+        "Chiti",
+        "ichi",
+        "husongesheka"
+       ],
+       "gap": 1,
+       "answer": "ichi",
+       "wordAscii": "ichi",
+       "en": "This chair is able to be moved.",
+       "hints": [
+        "chair",
+        "this (chi- things)",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Shkalamu",
+        "gani",
+        "ichi"
+       ],
+       "gap": 2,
+       "answer": "ichi",
+       "wordAscii": "ichi",
+       "en": "What kind of a pen is this thing?",
+       "hints": [
+        "",
+        "what's the news?",
+        "this (chi- things)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "this-2",
+     "title": "Here and there",
+     "words": [
+      {
+       "cm": "apa",
+       "en": "here",
+       "comm": "Apa",
+       "kw": [
+        "here"
+       ],
+       "page": 84,
+       "ascii": "apa"
+      },
+      {
+       "cm": "apo",
+       "en": "there, then",
+       "kw": [
+        "there",
+        "then"
+       ],
+       "page": 85,
+       "ascii": "apo"
+      },
+      {
+       "cm": "ije",
+       "en": "that",
+       "comm": "Ije",
+       "kw": [
+        "that"
+       ],
+       "page": 498,
+       "ascii": "ije"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "Ni apa",
+       "en": "It is here.",
+       "ascii": "ni apa"
+      }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "Apa",
+        "miti",
+        "hayaakuli"
+       ],
+       "gap": 0,
+       "answer": "apa",
+       "wordAscii": "apa",
+       "en": "Here, trees do not grow.",
+       "hints": [
+        "here",
+        "tree",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Apa",
+        "ni",
+        "suura"
+       ],
+       "gap": 0,
+       "answer": "apa",
+       "wordAscii": "apa",
+       "en": "It is good here.",
+       "hints": [
+        "here",
+        "is, are",
+        "a chapter of the Quran"
+       ]
+      },
+      {
+       "words": [
+        "Mtokomeze",
+        "mwaana",
+        "apa"
+       ],
+       "gap": 2,
+       "answer": "apa",
+       "wordAscii": "apa",
+       "en": "He left the child here.",
+       "hints": [
+        "",
+        "child, boy",
+        "here"
+       ]
+      },
+      {
+       "words": [
+        "Waana",
+        "wanakurafaadika",
+        "apo"
+       ],
+       "gap": 2,
+       "answer": "apo",
+       "wordAscii": "apo",
+       "en": "Children are suffering there.",
+       "hints": [
+        "child, boy",
+        "",
+        "there, then"
+       ]
+      },
+      {
+       "words": [
+        "Mwaana",
+        "chiwa",
+        "muuntʰu",
+        "mkulu",
+        "apo"
+       ],
+       "gap": 4,
+       "answer": "apo",
+       "wordAscii": "apo",
+       "en": "The boy became a great man there.",
+       "hints": [
+        "child, boy",
+        "",
+        "person",
+        "chief",
+        "there, then"
+       ]
+      },
+      {
+       "words": [
+        "Apo",
+        "zamaani",
+        "waliko",
+        "sultaani",
+        "mooyi",
+        "na",
+        "waziiriwé"
+       ],
+       "gap": 0,
+       "answer": "apo",
+       "wordAscii": "apo",
+       "en": "Once upon a time there was a sultan and his minister.",
+       "hints": [
+        "there, then",
+        "olden times, long ago, old days",
+        "",
+        "sultan, king",
+        "one",
+        "and",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Ijambi",
+        "ije",
+        "ni",
+        "itaka"
+       ],
+       "gap": 1,
+       "answer": "ije",
+       "wordAscii": "ije",
+       "en": "That mat is dirty.",
+       "hints": [
+        "",
+        "that",
+        "is, are",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Ikopa",
+        "ije",
+        "ni",
+        "ikulu"
+       ],
+       "gap": 1,
+       "answer": "ije",
+       "wordAscii": "ije",
+       "en": "That cup is large.",
+       "hints": [
+        "",
+        "that",
+        "is, are",
+        ""
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "'This' comes after the noun and matches its class: nuumba iyi, chiti ichi, muuntʰu uyu.",
+   "teach": [
+    {
+     "text": "Ni links two things, like 'is' or 'are'. There's no word for 'a' or 'the'.",
+     "examples": [
+      [
+       "Apa ni suura",
+       "It is good here."
+      ],
+      [
+       "Muke uyu ni mweema",
+       "This woman is good."
+      ]
+     ]
+    },
+    {
+     "text": "'This' goes after the noun and matches its class: iyi for nuumba-type nouns, ichi for chi- nouns, uyu for people and m- nouns.",
+     "examples": [
+      [
+       "nuumba iyi ni kharaabu",
+       "this house is in ruins, is dilapidated"
+      ],
+      [
+       "Chiti ichi chivundishile",
+       "This chair is broken."
+      ],
+      [
+       "Muuntʰu uyu waliko chigulu",
+       "This man was without one leg."
+      ]
+     ]
+    },
+    {
+     "text": "Apa is 'here', apo is 'there' (or 'then'), ije is 'that'.",
+     "examples": [
+      [
+       "Ikopa ije ni ikulu",
+       "That cup is large."
+      ]
+     ]
     }
    ]
   },
   {
    "id": "family",
    "title": "Family",
-   "tip": "Words for people belong to noun class 1/2. The singular usually starts with m- or mu- and the plural with w- or wa-: muke (woman), wake (women); maana (child), waana (children). Some family words already mean 'my': baaba is 'my father' and daada is 'my grandmother'.",
+   "tip": "Some family words already mean 'my': baaba is 'my father' and daada is 'my grandmother'. The words for brothers and sisters depend on who is speaking.",
    "lessons": [
     {
      "id": "family-1",
-     "title": "Parents and children",
+     "title": "Parents",
      "words": [
       {
        "cm": "maama",
        "en": "mother",
-       "page": 746,
+       "comm": "Maama",
+       "kw": [
+        "mother",
+        "mom"
+       ],
+       "page": 855,
        "ascii": "maama"
       },
       {
        "cm": "baaba",
        "en": "(my) father",
-       "page": 122,
-       "ascii": "baaba"
-      },
-      {
-       "cm": "maana",
-       "pl": "waana",
-       "en": "child, boy",
-       "cls": "1/2",
+       "comm": "Baaba",
        "kw": [
-        "child",
-        "son",
-        "daughter",
-        "boy",
-        "girl"
+        "father",
+        "dad"
        ],
-       "page": 76,
-       "ascii": "maana",
-       "plAscii": "waana"
+       "page": 119,
+       "ascii": "baaba"
       },
       {
        "cm": "daada",
        "en": "(my) grandmother",
-       "page": 197,
+       "comm": "Daadah",
+       "kw": [
+        "grandmother"
+       ],
+       "page": 210,
        "ascii": "daada"
       }
      ],
      "sentences": [
       {
-       "cm": "Haye maama.",
+       "cm": "Haye maama",
        "en": "Yes, mother.",
-       "ascii": "haye maama",
-       "page": 410
+       "ascii": "haye maama"
+      }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "Ulazo",
+        "wa",
+        "mwaana",
+        "hiiwó",
+        "ni",
+        "maama"
+       ],
+       "gap": 5,
+       "answer": "maama",
+       "wordAscii": "maama",
+       "en": "The pain of the child, the one who knows it is the mother.",
+       "hints": [
+        "",
+        "Hamadi",
+        "child, boy",
+        "",
+        "is, are",
+        "mother"
+       ]
+      },
+      {
+       "words": [
+        "Maama",
+        "chimwambila",
+        "mubliwe",
+        "waana",
+        "ni",
+        "waanawo",
+        "siwachiimbizé"
+       ],
+       "gap": 0,
+       "answer": "maama",
+       "wordAscii": "maama",
+       "en": "Mother said to her husband: the children are your children, do not send them away.",
+       "hints": [
+        "mother",
+        "",
+        "",
+        "child, boy",
+        "is, are",
+        "",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Maama",
+        "chimwambila",
+        "mwaana",
+        "kulata",
+        "upuluziwe"
+       ],
+       "gap": 0,
+       "answer": "maama",
+       "wordAscii": "maama",
+       "en": "Mother told the boy to stop his foolish actions.",
+       "hints": [
+        "mother",
+        "",
+        "child, boy",
+        "let go, leave off",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Baaba",
+        "chimwuza",
+        "mwaana"
+       ],
+       "gap": 0,
+       "answer": "baaba",
+       "wordAscii": "baaba",
+       "en": "Father answered his son.",
+       "hints": [
+        "(my) father",
+        "",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "Chimaliza",
+        "baaba",
+        "na",
+        "mwaaná",
+        "washpanana",
+        "waraadi"
+       ],
+       "gap": 1,
+       "answer": "baaba",
+       "wordAscii": "baaba",
+       "en": "After that, father and son bid oneanother farewell.",
+       "hints": [
+        "then, afterwards",
+        "(my) father",
+        "and",
+        "child, boy",
+        "",
+        "goodbye"
+       ]
+      },
+      {
+       "words": [
+        "Baaba",
+        "chimshika",
+        "mwaana",
+        "mkono"
+       ],
+       "gap": 0,
+       "answer": "baaba",
+       "wordAscii": "baaba",
+       "en": "Father held the child by the hand.",
+       "hints": [
+        "(my) father",
+        "",
+        "child, boy",
+        "hand, arm, sleeve"
+       ]
+      },
+      {
+       "words": [
+        "daadá",
+        "ka",
+        "baaba"
+       ],
+       "gap": 0,
+       "answer": "daada",
+       "wordAscii": "daada",
+       "en": "paternal grandmother",
+       "hints": [
+        "(my) grandmother",
+        "with, by",
+        "(my) father"
+       ]
+      },
+      {
+       "words": [
+        "Daadá",
+        "tumbile",
+        "mashkilo"
+       ],
+       "gap": 0,
+       "answer": "daada",
+       "wordAscii": "daada",
+       "en": "My grandmother pierced her ears.",
+       "hints": [
+        "(my) grandmother",
+        "",
+        ""
+       ]
       }
      ]
     },
     {
      "id": "family-2",
-     "title": "Women, men, friends",
-     "words": [
-      {
-       "cm": "muke",
-       "pl": "wake",
-       "en": "woman, wife",
-       "cls": "1/2",
-       "kw": [
-        "woman",
-        "wife",
-        "women",
-        "wives",
-        "widow"
-       ],
-       "page": 575,
-       "ascii": "muke",
-       "plAscii": "wake"
-      },
-      {
-       "cm": "mubli",
-       "pl": "wabli",
-       "en": "husband, man",
-       "cls": "1/2",
-       "kw": [
-        "husband",
-        "man",
-        "men"
-       ],
-       "page": 165,
-       "ascii": "mubli",
-       "plAscii": "wabli"
-      },
-      {
-       "cm": "meenza",
-       "pl": "weenza",
-       "en": "friend",
-       "cls": "1/2",
-       "kw": [
-        "friend"
-       ],
-       "page": 269,
-       "ascii": "meenza",
-       "plAscii": "weenza"
-      }
-     ],
-     "sentences": []
-    },
-    {
-     "id": "family-3",
      "title": "Brothers and sisters",
      "words": [
       {
@@ -288,17 +2661,18 @@
        "kw": [
         "sister"
        ],
-       "page": 148,
+       "page": 151,
        "ascii": "baaya"
       },
       {
        "cm": "mbuja",
        "en": "sister (of a boy)",
+       "comm": "Mbujá",
        "note": "Said by a boy or man about his sister.",
        "kw": [
         "sister"
        ],
-       "page": 770,
+       "page": 184,
        "ascii": "mbuja"
       },
       {
@@ -308,132 +2682,1080 @@
        "kw": [
         "brother"
        ],
-       "page": 784,
+       "page": 901,
        "ascii": "mkula"
       }
      ],
-     "sentences": []
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Baayá",
+        "tete",
+        "bataata",
+        "jiile"
+       ],
+       "gap": 0,
+       "answer": "baaya",
+       "wordAscii": "baaya",
+       "en": "My older sister took the potato and ate it.",
+       "hints": [
+        "(my) older sister",
+        "",
+        "sweet potato",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Nimulilee",
+        "mbujá",
+        "geresii",
+        "mbilí"
+       ],
+       "gap": 1,
+       "answer": "mbuja",
+       "wordAscii": "mbuja",
+       "en": "I bought two gereesi for my sister.",
+       "hints": [
+        "",
+        "sister (of a boy)",
+        "",
+        "two"
+       ]
+      },
+      {
+       "words": [
+        "Mbujá",
+        "chihaba",
+        "ntʰakuloloowa"
+       ],
+       "gap": 0,
+       "answer": "mbuja",
+       "wordAscii": "mbuja",
+       "en": "My younger sister is not married.",
+       "hints": [
+        "sister (of a boy)",
+        "small, little, young",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Yo",
+        "ndaa",
+        "mbujá"
+       ],
+       "gap": 2,
+       "answer": "mbuja",
+       "wordAscii": "mbuja",
+       "en": "It is my sister’s.",
+       "hints": [
+        "it, that one",
+        "",
+        "sister (of a boy)"
+       ]
+      },
+      {
+       "words": [
+        "Mwaana",
+        "nakujoo",
+        "namá",
+        "ni",
+        "mkulá"
+       ],
+       "gap": 4,
+       "answer": "mkula",
+       "wordAscii": "mkula",
+       "en": "The boy who is eating meat is my older brother.",
+       "hints": [
+        "child, boy",
+        "",
+        "meat, flesh",
+        "is, are",
+        "(my) elder brother"
+       ]
+      },
+      {
+       "words": [
+        "Mi",
+        "nakendra",
+        "postejooní",
+        "leelo",
+        "kumlindra",
+        "mkulá",
+        "nakuuya",
+        "ka",
+        "chitaawo"
+       ],
+       "gap": 5,
+       "answer": "mkula",
+       "wordAscii": "mkula",
+       "en": "I am going to the station today to wait for my brother coming by bus.",
+       "hints": [
+        "I, me",
+        "",
+        "",
+        "today, one day",
+        "",
+        "(my) elder brother",
+        "",
+        "with, by",
+        "bus"
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "baaba, daada, baaya and mkula already mean 'my …'.",
+   "teach": [
+    {
+     "text": "Several family words already include 'my': baaba is 'my father', daada 'my grandmother', baaya 'my older sister'.",
+     "examples": [
+      [
+       "Baaba chimshika mwaana mkono",
+       "Father held the child by the hand."
+      ],
+      [
+       "Daadá tumbile mashkilo",
+       "My grandmother pierced her ears."
+      ]
+     ]
+    },
+    {
+     "text": "Brother and sister words depend on who is speaking: a girl says baaya for her older sister; a boy says mbuja for his sister and mkula for his elder brother.",
+     "examples": [
+      [
+       "Mbujá chihaba ntʰakuloloowa",
+       "My younger sister is not married."
+      ]
+     ]
     }
    ]
   },
   {
-   "id": "numbers",
-   "title": "Numbers",
-   "tip": "The numbers 1 to 10. Some numbers change shape to agree with the noun they count (for example -tatu, three), but these are the forms you will hear most. Teens are built with na (and): ikumi na sita is sixteen.",
+   "id": "linking",
+   "title": "Of, and, in",
+   "tip": "Of agrees with the thing owned: ya for n-class things (nuumba ya sultaani, the sultan's house), wa for people, cha for chi- things, za for plurals. Karka means 'in' and ka means 'with' or 'to'.",
    "lessons": [
     {
-     "id": "numbers-1",
-     "title": "One to five",
+     "id": "linking-1",
+     "title": "Of",
      "words": [
       {
-       "cm": "mooyi",
-       "en": "one",
-       "page": 790,
-       "ascii": "mooyi"
+       "cm": "ya",
+       "en": "of (n-class)",
+       "comm": "Ya",
+       "kw": [
+        "of",
+        "'s"
+       ],
+       "page": null,
+       "ascii": "ya"
       },
       {
-       "cm": "mbili",
-       "en": "two",
-       "page": 161,
-       "ascii": "mbili"
+       "cm": "wa",
+       "en": "of (people)",
+       "kw": [
+        "of",
+        "'s"
+       ],
+       "page": 1547,
+       "ascii": "wa"
       },
       {
-       "cm": "tatu",
-       "en": "three",
-       "page": 1265,
-       "ascii": "tatu"
+       "cm": "cha",
+       "en": "of (chi- things)",
+       "kw": [
+        "of",
+        "'s"
+       ],
+       "page": null,
+       "ascii": "cha"
       },
       {
-       "cm": "nne",
-       "en": "four",
-       "page": 841,
-       "ascii": "nne"
-      },
-      {
-       "cm": "taano",
-       "en": "five",
-       "page": 1180,
-       "ascii": "taano"
+       "cm": "za",
+       "en": "of (plurals)",
+       "kw": [
+        "of",
+        "'s"
+       ],
+       "page": null,
+       "ascii": "za"
       }
      ],
-     "sentences": []
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Chimera",
+        "nuumba",
+        "ya",
+        "sultaani"
+       ],
+       "gap": 2,
+       "answer": "ya",
+       "wordAscii": "ya",
+       "en": "He looked for the house of the sultan.",
+       "hints": [
+        "",
+        "house",
+        "of (n-class)",
+        "sultan, king"
+       ]
+      },
+      {
+       "words": [
+        "gurupo",
+        "ya",
+        "waantʰu"
+       ],
+       "gap": 1,
+       "answer": "ya",
+       "wordAscii": "ya",
+       "en": "a group of people",
+       "hints": [
+        "group",
+        "of (n-class)",
+        "person"
+       ]
+      },
+      {
+       "words": [
+        "jasi",
+        "ya",
+        "nuumba"
+       ],
+       "gap": 1,
+       "answer": "ya",
+       "wordAscii": "ya",
+       "en": "the roof of the house",
+       "hints": [
+        "o etymo found roof",
+        "of (n-class)",
+        "house"
+       ]
+      },
+      {
+       "words": [
+        "Uyu",
+        "ni",
+        "mulku",
+        "wa",
+        "sultaani"
+       ],
+       "gap": 3,
+       "answer": "wa",
+       "wordAscii": "wa",
+       "en": "This is the property of the sultan.",
+       "hints": [
+        "this (person, tree…)",
+        "is, are",
+        "property, possessions",
+        "of (people)",
+        "sultan, king"
+       ]
+      },
+      {
+       "words": [
+        "chilaatu",
+        "cha",
+        "muke",
+        "wa",
+        "sultaani"
+       ],
+       "gap": 3,
+       "answer": "wa",
+       "wordAscii": "wa",
+       "en": "the shoe of the wife of the sultan",
+       "hints": [
+        "shoe",
+        "of (chi- things)",
+        "woman, wife",
+        "of (people)",
+        "sultan, king"
+       ]
+      },
+      {
+       "words": [
+        "uso",
+        "wa",
+        "nuumba"
+       ],
+       "gap": 1,
+       "answer": "wa",
+       "wordAscii": "wa",
+       "en": "the front of the house",
+       "hints": [
+        "face",
+        "of (people)",
+        "house"
+       ]
+      },
+      {
+       "words": [
+        "choloko",
+        "cha",
+        "nuumba"
+       ],
+       "gap": 1,
+       "answer": "cha",
+       "wordAscii": "cha",
+       "en": "window of a house",
+       "hints": [
+        "window",
+        "of (chi- things)",
+        "house"
+       ]
+      },
+      {
+       "words": [
+        "Mgarwa",
+        "shtawala",
+        "chiti",
+        "cha",
+        "sultaani"
+       ],
+       "gap": 3,
+       "answer": "cha",
+       "wordAscii": "cha",
+       "en": "The fisherman took over the throne of the sultan.",
+       "hints": [
+        "member of a clan of fishermen",
+        "",
+        "chair",
+        "of (chi- things)",
+        "sultan, king"
+       ]
+      }
+     ]
     },
     {
-     "id": "numbers-2",
-     "title": "Six to ten",
+     "id": "linking-2",
+     "title": "In, with",
      "words": [
       {
-       "cm": "sita",
-       "en": "six",
-       "page": 1116,
-       "ascii": "sita"
-      },
-      {
-       "cm": "saba",
-       "en": "seven",
-       "page": 1032,
-       "ascii": "saba"
-      },
-      {
-       "cm": "naane",
-       "en": "eight",
-       "page": 823,
-       "ascii": "naane"
-      },
-      {
-       "cm": "keendra",
-       "en": "nine",
-       "page": 577,
-       "ascii": "keendra"
-      },
-      {
-       "cm": "ikumi",
-       "en": "ten",
-       "page": 646,
-       "ascii": "ikumi"
-      },
-      {
-       "cm": "na",
-       "en": "and",
+       "cm": "karka",
+       "en": "in, from, among",
        "kw": [
-        "and",
-        "teen"
+        "in",
+        "from",
+        "among",
+        "inside"
        ],
-       "page": 806,
-       "ascii": "na"
+       "page": 643,
+       "ascii": "karka"
+      },
+      {
+       "cm": "ka",
+       "en": "with, to, by",
+       "kw": [
+        "with",
+        "to",
+        "by",
+        "for"
+       ],
+       "page": 599,
+       "ascii": "ka"
+      },
+      {
+       "cm": "kama",
+       "en": "like, as",
+       "kw": [
+        "like",
+        "as",
+        "if"
+       ],
+       "page": 626,
+       "ascii": "kama"
       }
      ],
      "sentences": [
       {
-       "cm": "ikumi na sita",
-       "en": "sixteen",
-       "ascii": "ikumi na sita",
-       "page": 1116
-      },
-      {
-       "cm": "ikumi na naane",
-       "en": "eighteen",
-       "ascii": "ikumi na naane",
-       "page": 823
-      },
-      {
-       "cm": "ikumi na keendra",
-       "en": "nineteen",
-       "ascii": "ikumi na keendra",
-       "page": 577
-      },
-      {
-       "cm": "maana na weenzá",
-       "en": "a boy and friends",
-       "ascii": "maana na weenza",
-       "page": 269
-      },
-      {
-       "cm": "maana na meenzá",
-       "en": "a boy and a friend",
-       "ascii": "maana na meenza",
-       "page": 269
+       "cm": "karka nuumba",
+       "en": "in the house",
+       "ascii": "karka nuumba"
       }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "kama",
+        "kuwaka",
+        "nuumba",
+        "karka",
+        "bahari"
+       ],
+       "gap": 3,
+       "answer": "karka",
+       "wordAscii": "karka",
+       "en": "like building a house in the sea",
+       "hints": [
+        "like, as",
+        "build",
+        "house",
+        "in, from, among",
+        "sea, ocean"
+       ]
+      },
+      {
+       "words": [
+        "Mooyi",
+        "karka",
+        "jiraanize",
+        "waliko",
+        "ni",
+        "muuntʰu",
+        "maskiini",
+        "ka",
+        "waana",
+        "wiingi"
+       ],
+       "gap": 1,
+       "answer": "karka",
+       "wordAscii": "karka",
+       "en": "One among his neighbors was a poor man with many children.",
+       "hints": [
+        "one",
+        "in, from, among",
+        "",
+        "",
+        "is, are",
+        "person",
+        "poor person",
+        "with, to, by",
+        "child, boy",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Waantʰu",
+        "karka",
+        "muuyi",
+        "wachiwa",
+        "ni",
+        "lamnaa",
+        "mbili"
+       ],
+       "gap": 1,
+       "answer": "karka",
+       "wordAscii": "karka",
+       "en": "People in the town were divided into two groups.",
+       "hints": [
+        "person",
+        "in, from, among",
+        "town",
+        "",
+        "is, are",
+        "",
+        "two"
+       ]
+      },
+      {
+       "words": [
+        "Amaani",
+        "hupatikana",
+        "ka",
+        "amaani"
+       ],
+       "gap": 2,
+       "answer": "ka",
+       "wordAscii": "ka",
+       "en": "Peace is gotten with peace.",
+       "hints": [
+        "peace (reply)",
+        "",
+        "with, to, by",
+        "peace (reply)"
+       ]
+      },
+      {
+       "words": [
+        "Nakhfaanyani",
+        "ka",
+        "mwaana"
+       ],
+       "gap": 1,
+       "answer": "ka",
+       "wordAscii": "ka",
+       "en": "What are you doing with the child.",
+       "hints": [
+        "",
+        "with, to, by",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "Shpelekowa",
+        "ka",
+        "sultaani"
+       ],
+       "gap": 1,
+       "answer": "ka",
+       "wordAscii": "ka",
+       "en": "She was taken to the sultan.",
+       "hints": [
+        "",
+        "with, to, by",
+        "sultan, king"
+       ]
+      },
+      {
+       "words": [
+        "kama",
+        "nuumba",
+        "izivundoowa"
+       ],
+       "gap": 0,
+       "answer": "kama",
+       "wordAscii": "kama",
+       "en": "if the houses are destroyed",
+       "hints": [
+        "like, as",
+        "house",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Kama",
+        "muti",
+        "uyu",
+        "uchiburbuka",
+        "naambila"
+       ],
+       "gap": 0,
+       "answer": "kama",
+       "wordAscii": "kama",
+       "en": "If this tree falls, tell me.",
+       "hints": [
+        "like, as",
+        "tree",
+        "this (person, tree…)",
+        "",
+        ""
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "'Of' matches the thing owned: ya (n-nouns), wa (people, m- nouns), cha (chi- nouns), za (plurals).",
+   "teach": [
+    {
+     "text": "'Of' goes between two nouns, and it agrees with the first one (the thing owned).",
+     "examples": [
+      [
+       "Chimera nuumba ya sultaani",
+       "He looked for the house of the sultan."
+      ],
+      [
+       "Uyu ni mulku wa sultaani",
+       "This is the property of the sultan."
+      ]
+     ]
+    },
+    {
+     "text": "ya after n-class nouns (nuumba ya…), wa after people and m- nouns (mweenza wa…), cha after chi- nouns (chiti cha…), za after plurals (ndruti za…).",
+     "examples": [
+      [
+       "choloko cha nuumba",
+       "window of a house"
+      ],
+      [
+       "ndruti za Ali",
+       "Ali’s sticks"
+      ]
+     ]
+    },
+    {
+     "text": "Karka means 'in' or 'among'; ka means 'with', 'to' or 'by'.",
+     "examples": [
+      [
+       "Waantʰu karka muuyi wachiwa ni lamnaa mbili",
+       "People in the town were divided into two groups."
+      ],
+      [
+       "Shpelekowa ka sultaani",
+       "She was taken to the sultan."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mine",
+   "title": "My, your, his",
+   "tip": "'My' and 'his/her' often fuse onto the noun: mwaanawa (my child), mwaanawe (his or her child), mweenzawa (my friend), mukeewe (his wife), nuumbaye (her house). Before a chi- thing you can also say chaako (yours).",
+   "lessons": [
+    {
+     "id": "mine-1",
+     "title": "My child, my friend",
+     "words": [
+      {
+       "cm": "mwaanawa",
+       "en": "my child",
+       "kw": [
+        "my child",
+        "my son",
+        "my daughter"
+       ],
+       "page": null,
+       "ascii": "mwaanawa"
+      },
+      {
+       "cm": "mwaanawe",
+       "en": "his/her child",
+       "kw": [
+        "his child",
+        "her child",
+        "his son",
+        "her son",
+        "his daughter",
+        "her daughter"
+       ],
+       "page": null,
+       "ascii": "mwaanawe"
+      },
+      {
+       "cm": "mweenzawa",
+       "en": "my friend",
+       "kw": [
+        "my friend"
+       ],
+       "page": null,
+       "ascii": "mweenzawa"
+      },
+      {
+       "cm": "mweenzawe",
+       "en": "his/her friend",
+       "kw": [
+        "his friend",
+        "her friend"
+       ],
+       "page": null,
+       "ascii": "mweenzawe"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "mwaana na mweenzawé",
+       "en": "a boy and his friend",
+       "ascii": "mwaana na mweenzawe"
+      }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "mwenza",
+        "wa",
+        "mwaanawa"
+       ],
+       "gap": 2,
+       "answer": "mwaanawa",
+       "wordAscii": "mwaanawa",
+       "en": "friend of my child",
+       "hints": [
+        "",
+        "of (people)",
+        "my child"
+       ]
+      },
+      {
+       "words": [
+        "Muuntʰu",
+        "mwalimu",
+        "wa",
+        "mwaanawá",
+        "ni",
+        "Nuuru"
+       ],
+       "gap": 3,
+       "answer": "mwaanawa",
+       "wordAscii": "mwaanawa",
+       "en": "The man who is my son’s teacher is Nuuru.",
+       "hints": [
+        "person",
+        "",
+        "of (people)",
+        "my child",
+        "is, are",
+        "light"
+       ]
+      },
+      {
+       "words": [
+        "Kooðizo",
+        "ni",
+        "lila",
+        "laakini",
+        "uyu",
+        "ni",
+        "mwaanawa"
+       ],
+       "gap": 6,
+       "answer": "mwaanawa",
+       "wordAscii": "mwaanawa",
+       "en": "Your words are true, but this is my daughter.",
+       "hints": [
+        "",
+        "is, are",
+        "truth, truthfulness, sincerity",
+        "but, however",
+        "this (person, tree…)",
+        "is, are",
+        "my child"
+       ]
+      },
+      {
+       "words": [
+        "mwenza",
+        "wa",
+        "mwaanawe"
+       ],
+       "gap": 2,
+       "answer": "mwaanawe",
+       "wordAscii": "mwaanawe",
+       "en": "a friend of his child",
+       "hints": [
+        "",
+        "of (people)",
+        "his/her child"
+       ]
+      },
+      {
+       "words": [
+        "Apo",
+        "zamaani",
+        "waliko",
+        "sultaani",
+        "na",
+        "mwaanawé"
+       ],
+       "gap": 5,
+       "answer": "mwaanawe",
+       "wordAscii": "mwaanawe",
+       "en": "Once upon a time there was a sultan and his son.",
+       "hints": [
+        "there, then",
+        "olden times, long ago, old days",
+        "",
+        "sultan, king",
+        "and",
+        "his/her child"
+       ]
+      },
+      {
+       "words": [
+        "Muyi",
+        "wa",
+        "maama",
+        "oloshelo",
+        "na",
+        "mwaanawé",
+        "ni",
+        "Mkhodiisho"
+       ],
+       "gap": 5,
+       "answer": "mwaanawe",
+       "wordAscii": "mwaanawe",
+       "en": "The town that mother went to with her child is Mogadishu.",
+       "hints": [
+        "",
+        "of (people)",
+        "mother",
+        "",
+        "and",
+        "his/her child",
+        "is, are",
+        "Mogadishu"
+       ]
+      },
+      {
+       "words": [
+        "mwenzawe",
+        "mwaanawe",
+        "mweenzawá"
+       ],
+       "gap": 2,
+       "answer": "mweenzawa",
+       "wordAscii": "mweenzawa",
+       "en": "O my friend",
+       "hints": [
+        "",
+        "his/her child",
+        "my friend"
+       ]
+      },
+      {
+       "words": [
+        "Mwana",
+        "wa",
+        "mwaalimu",
+        "namsomeshelezo",
+        "ra’iisí",
+        "ni",
+        "mweenzawa"
+       ],
+       "gap": 6,
+       "answer": "mweenzawa",
+       "wordAscii": "mweenzawa",
+       "en": "The child whom the teacher is teaching for the president is my friend.",
+       "hints": [
+        "",
+        "of (people)",
+        "teacher",
+        "",
+        "president",
+        "is, are",
+        "my friend"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mine-2",
+     "title": "His wife, her house",
+     "words": [
+      {
+       "cm": "mukeewe",
+       "en": "his wife",
+       "kw": [
+        "his wife"
+       ],
+       "page": null,
+       "ascii": "mukeewe"
+      },
+      {
+       "cm": "mukeewa",
+       "en": "my wife",
+       "kw": [
+        "my wife"
+       ],
+       "page": null,
+       "ascii": "mukeewa"
+      },
+      {
+       "cm": "nuumbaye",
+       "en": "his/her house",
+       "kw": [
+        "his house",
+        "her house"
+       ],
+       "page": null,
+       "ascii": "nuumbaye"
+      },
+      {
+       "cm": "chaako",
+       "en": "yours (chi- thing)",
+       "kw": [
+        "your"
+       ],
+       "page": null,
+       "ascii": "chaako"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "Nuumba ni nuumbaye",
+       "en": "The house is her house.",
+       "ascii": "nuumba ni nuumbaye"
+      }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "Kalentʰe",
+        "na",
+        "mukeewe",
+        "apo"
+       ],
+       "gap": 2,
+       "answer": "mukeewe",
+       "wordAscii": "mukeewe",
+       "en": "He stayed with his wife there.",
+       "hints": [
+        "",
+        "and",
+        "his wife",
+        "there, then"
+       ]
+      },
+      {
+       "words": [
+        "Muuntʰu",
+        "na",
+        "mukeewé",
+        "hawatowani"
+       ],
+       "gap": 2,
+       "answer": "mukeewe",
+       "wordAscii": "mukeewe",
+       "en": "A man and his wife do not miss each other.",
+       "hints": [
+        "person",
+        "and",
+        "his wife",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Shkalantʰa",
+        "na",
+        "mukeewe",
+        "apo"
+       ],
+       "gap": 2,
+       "answer": "mukeewe",
+       "wordAscii": "mukeewe",
+       "en": "He stayed with his wife there.",
+       "hints": [
+        "",
+        "and",
+        "his wife",
+        "there, then"
+       ]
+      },
+      {
+       "words": [
+        "Mi",
+        "na",
+        "mukeewá",
+        "chinakulaaná"
+       ],
+       "gap": 2,
+       "answer": "mukeewa",
+       "wordAscii": "mukeewa",
+       "en": "Me and my wife are quarreling.",
+       "hints": [
+        "I, me",
+        "and",
+        "my wife",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Mukeewá",
+        "ni",
+        "lila",
+        "khfanya",
+        "kaazi",
+        "ni",
+        "suura"
+       ],
+       "gap": 0,
+       "answer": "mukeewa",
+       "wordAscii": "mukeewa",
+       "en": "My wife, it is true, to do work is good.",
+       "hints": [
+        "my wife",
+        "is, are",
+        "truth, truthfulness, sincerity",
+        "",
+        "work, job",
+        "is, are",
+        "a chapter of the Quran"
+       ]
+      },
+      {
+       "words": [
+        "Mi",
+        "mpʰeshelo",
+        "spitaalé",
+        "ni",
+        "mukeewa"
+       ],
+       "gap": 4,
+       "answer": "mukeewa",
+       "wordAscii": "mukeewa",
+       "en": "Me, the one who took me to the hospital is my wife.",
+       "hints": [
+        "I, me",
+        "",
+        "hospital",
+        "is, are",
+        "my wife"
+       ]
+      },
+      {
+       "words": [
+        "Na’ingile",
+        "nuumba",
+        "ni",
+        "nuumbaye"
+       ],
+       "gap": 3,
+       "answer": "nuumbaye",
+       "wordAscii": "nuumbaye",
+       "en": "Let him enter the house, it is his house.",
+       "hints": [
+        "",
+        "house",
+        "is, are",
+        "his/her house"
+       ]
+      },
+      {
+       "words": [
+        "Nuumbaye",
+        "iwaliko",
+        "khariibu",
+        "ya",
+        "numba",
+        "ya",
+        "sultaani"
+       ],
+       "gap": 0,
+       "answer": "nuumbaye",
+       "wordAscii": "nuumbaye",
+       "en": "His house was near the house of the sultan.",
+       "hints": [
+        "his/her house",
+        "",
+        "",
+        "of (n-class)",
+        "",
+        "of (n-class)",
+        "sultan, king"
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "'My' fuses onto the noun: -wa/-a (my), -we/-e (his, her).",
+   "teach": [
+    {
+     "text": "'My' and 'his/her' often stick to the end of the noun: mwaana → mwaanawa (my child), mwaanawe (his or her child).",
+     "examples": [
+      [
+       "Nnamnusuha mwaanawá",
+       "I am advising my son."
+      ],
+      [
+       "Apo zamaani waliko sultaani na mwaanawé",
+       "Once upon a time there was a sultan and his son."
+      ]
+     ]
+    },
+    {
+     "text": "It works the same with other people words: mweenzawa (my friend), mukeewe (his wife), mukeewa (my wife).",
+     "examples": [
+      [
+       "Kalentʰe na mukeewe apo",
+       "He stayed with his wife there."
+      ]
+     ]
+    },
+    {
+     "text": "Things take it too: nuumbaye (his/her house).",
+     "examples": [
+      [
+       "Hasani nakuguura nuumbaye",
+       "Hasani is moving from his house."
+      ]
      ]
     }
    ]
@@ -441,7 +3763,7 @@
   {
    "id": "food",
    "title": "Food and drink",
-   "tip": "Verbs are listed with ku- (to): kuja (to eat), kuna (to drink). Nouns in class 7/8 start with ch- in the singular and z- in the plural: chaayi (tea), zaayi (teas).",
+   "tip": "Verbs are listed with ku- (to): kuja (to eat), kuna (to drink). Nama is meat and mpuunga is rice.",
    "lessons": [
     {
      "id": "food-1",
@@ -450,166 +3772,3368 @@
       {
        "cm": "maayi",
        "en": "water",
-       "page": 765,
+       "comm": "Maayi",
+       "kw": [
+        "water"
+       ],
+       "page": 880,
        "ascii": "maayi"
       },
       {
        "cm": "chaayi",
-       "pl": "zaayi",
        "en": "tea",
+       "comm": "Chaayi",
        "cls": "7/8",
-       "page": 115,
-       "ascii": "chaayi",
-       "plAscii": "zaayi"
+       "kw": [
+        "tea"
+       ],
+       "page": 112,
+       "ascii": "chaayi"
       },
       {
        "cm": "kuna",
        "en": "to drink",
        "kw": [
-        "drink",
-        "drank"
+        "drink"
        ],
-       "page": 813,
+       "page": 937,
        "ascii": "kuna"
-      },
-      {
-       "cm": "ni",
-       "en": "is, are",
-       "kw": [
-        "is",
-        "are"
-       ],
-       "page": 837,
-       "ascii": "ni"
       }
      ],
-     "sentences": []
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Wo",
+        "wachimera",
+        "maayi",
+        "ka",
+        "apa",
+        "na",
+        "apá"
+       ],
+       "gap": 2,
+       "answer": "maayi",
+       "wordAscii": "maayi",
+       "en": "They looked for water here and there.",
+       "hints": [
+        "they",
+        "",
+        "water",
+        "with, to, by",
+        "here",
+        "and",
+        "here"
+       ]
+      },
+      {
+       "words": [
+        "Apa",
+        "ntayná",
+        "maayi"
+       ],
+       "gap": 2,
+       "answer": "maayi",
+       "wordAscii": "maayi",
+       "en": "Here there is no water.",
+       "hints": [
+        "here",
+        "",
+        "water"
+       ]
+      },
+      {
+       "words": [
+        "Maayi",
+        "hayaðuri",
+        "chiintʰu"
+       ],
+       "gap": 0,
+       "answer": "maayi",
+       "wordAscii": "maayi",
+       "en": "Water does not harm, affect anything.",
+       "hints": [
+        "water",
+        "",
+        "thing"
+       ]
+      },
+      {
+       "words": [
+        "Chaayi",
+        "leeseló",
+        "ni",
+        "mgeeni"
+       ],
+       "gap": 0,
+       "answer": "chaayi",
+       "wordAscii": "chaayi",
+       "en": "Tea, the one brought it is the guest.",
+       "hints": [
+        "tea",
+        "",
+        "is, are",
+        "guest"
+       ]
+      },
+      {
+       "words": [
+        "Chaayi",
+        "ni",
+        "chimulo"
+       ],
+       "gap": 0,
+       "answer": "chaayi",
+       "wordAscii": "chaayi",
+       "en": "The tea is hot.",
+       "hints": [
+        "tea",
+        "is, are",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Mgeeni",
+        "lesele",
+        "chaayi"
+       ],
+       "gap": 2,
+       "answer": "chaayi",
+       "wordAscii": "chaayi",
+       "en": "The guest brought tea.",
+       "hints": [
+        "guest",
+        "",
+        "tea"
+       ]
+      },
+      {
+       "words": [
+        "Walimo",
+        "karka",
+        "kuna",
+        "khamri"
+       ],
+       "gap": 2,
+       "answer": "kuna",
+       "wordAscii": "kuna",
+       "en": "He was drinking liquor.",
+       "hints": [
+        "",
+        "in, from, among",
+        "to drink",
+        "liquor"
+       ]
+      },
+      {
+       "words": [
+        "kuja",
+        "walá",
+        "kuna",
+        "maayí"
+       ],
+       "gap": 2,
+       "answer": "kuna",
+       "wordAscii": "kuna",
+       "en": "to eat or to drink water",
+       "hints": [
+        "eat",
+        "or, neither",
+        "to drink",
+        "water"
+       ]
+      }
+     ]
     },
     {
      "id": "food-2",
      "title": "Eating",
      "words": [
       {
+       "cm": "kuja",
+       "en": "to eat; food",
+       "comm": "Já",
+       "kw": [
+        "eat",
+        "food"
+       ],
+       "page": 554,
+       "ascii": "kuja"
+      },
+      {
+       "cm": "nama",
+       "en": "meat",
+       "comm": "Nama",
+       "kw": [
+        "meat"
+       ],
+       "page": 947,
+       "ascii": "nama"
+      },
+      {
        "cm": "mkate",
-       "pl": "mikate",
        "en": "bread, cake",
+       "pl": "mikate",
        "cls": "3/4",
        "kw": [
         "bread",
         "cake"
        ],
-       "page": 570,
+       "page": 652,
        "ascii": "mkate",
        "plAscii": "mikate"
       },
       {
-       "cm": "rooti",
-       "en": "wheat bread",
+       "cm": "mpuunga",
+       "en": "rice",
        "kw": [
-        "bread"
+        "rice"
        ],
-       "page": 1023,
-       "ascii": "rooti"
-      },
-      {
-       "cm": "kuja",
-       "en": "to eat",
-       "kw": [
-        "eat",
-        "food",
-        "ate"
-       ],
-       "page": 488,
-       "ascii": "kuja"
-      },
-      {
-       "cm": "chaakuja",
-       "en": "food",
-       "kw": [
-        "food"
-       ],
-       "page": 56,
-       "ascii": "chaakuja"
+       "page": 1123,
+       "ascii": "mpuunga"
       }
      ],
      "sentences": [
       {
-       "cm": "kuja rooti",
-       "en": "to eat bread",
-       "ascii": "kuja rooti",
-       "page": 1023
+       "cm": "mkate wa mpuunga",
+       "en": "a rice cake",
+       "ascii": "mkate wa mpuunga"
       },
       {
-       "cm": "maana na mikaté",
-       "en": "a boy and cakes",
-       "ascii": "maana na mikate",
-       "page": 570
-      },
-      {
-       "cm": "maana na mkaté",
+       "cm": "mwaana na mkaté",
        "en": "a boy and bread",
-       "ascii": "maana na mkate",
-       "page": 570
+       "ascii": "mwaana na mkate"
+      },
+      {
+       "cm": "mwaana na mikaté",
+       "en": "a boy and cakes",
+       "ascii": "mwaana na mikate"
       }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "Muke",
+        "mwankʰize",
+        "mwaana",
+        "kuja"
+       ],
+       "gap": 3,
+       "answer": "kuja",
+       "wordAscii": "kuja",
+       "en": "The woman put food in the child’s mouth.",
+       "hints": [
+        "woman, wife",
+        "",
+        "child, boy",
+        "to eat; food"
+       ]
+      },
+      {
+       "words": [
+        "kuja",
+        "mpuunga",
+        "kaa",
+        "nama"
+       ],
+       "gap": 0,
+       "answer": "kuja",
+       "wordAscii": "kuja",
+       "en": "to eat rice with meat",
+       "hints": [
+        "to eat; food",
+        "rice",
+        "",
+        "meat"
+       ]
+      },
+      {
+       "words": [
+        "Kuja",
+        "iyi",
+        "lada"
+       ],
+       "gap": 0,
+       "answer": "kuja",
+       "wordAscii": "kuja",
+       "en": "This food is tasty.",
+       "hints": [
+        "to eat; food",
+        "this (house, goat…)",
+        "sweetness"
+       ]
+      },
+      {
+       "words": [
+        "Muuntʰu",
+        "mtindililee",
+        "muke",
+        "nama"
+       ],
+       "gap": 3,
+       "answer": "nama",
+       "wordAscii": "nama",
+       "en": "The man cut the meat for the woman.",
+       "hints": [
+        "person",
+        "",
+        "woman, wife",
+        "meat"
+       ]
+      },
+      {
+       "words": [
+        "Nama",
+        "ijila",
+        "na",
+        "waantʰu"
+       ],
+       "gap": 0,
+       "answer": "nama",
+       "wordAscii": "nama",
+       "en": "The meat was eaten by the people.",
+       "hints": [
+        "meat",
+        "",
+        "and",
+        "person"
+       ]
+      },
+      {
+       "words": [
+        "nama",
+        "ya",
+        "nkʰaanga"
+       ],
+       "gap": 0,
+       "answer": "nama",
+       "wordAscii": "nama",
+       "en": "the meat of a guinea fowl",
+       "hints": [
+        "meat",
+        "of (n-class)",
+        "guinea fowl"
+       ]
+      },
+      {
+       "words": [
+        "Ntʰukile",
+        "mikaté",
+        "na",
+        "maayí"
+       ],
+       "gap": 1,
+       "answer": "mikate",
+       "wordAscii": "mkate",
+       "en": "I am carrying cakes and water.",
+       "hints": [
+        "",
+        "bread, cake",
+        "and",
+        "water"
+       ]
+      },
+      {
+       "words": [
+        "Mikate",
+        "yako",
+        "apa?"
+       ],
+       "gap": 0,
+       "answer": "mikate",
+       "wordAscii": "mkate",
+       "en": "Are the cakes here?",
+       "hints": [
+        "bread, cake",
+        "",
+        "here"
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "Verbs start with ku-: kuja (to eat), kuna (to drink).",
+   "teach": [
+    {
+     "text": "The dictionary form of a verb starts with ku- (to): kuja 'to eat', kuna 'to drink'. Kuja is also the word for 'food'.",
+     "examples": [
+      [
+       "kuja rooti",
+       "to eat bread"
+      ]
+     ]
+    },
+    {
+     "text": "Nouns follow the same classes as before: mkate (bread) → mikate (cakes), like muti → miti.",
+     "examples": [
+      [
+       "Omari huja mpuunga",
+       "Omari eats rice."
+      ]
      ]
     }
    ]
   },
   {
-   "id": "home",
-   "title": "At home",
-   "tip": "Most everyday things are class 9/10, where singular and plural look the same: nuumba is 'house' or 'houses'. Place words like karka (in) and ndrani ya (inside) come before the noun.",
+   "id": "places",
+   "title": "At home and in town",
+   "tip": "Add -ni to a place to mean 'at' or 'in': nuumba (house) becomes numbaani (at home), muuyi (town) becomes muyiini (in town). Notice the long vowel moves to the new ending.",
    "lessons": [
     {
-     "id": "home-1",
-     "title": "The house",
+     "id": "places-1",
+     "title": "Home and town",
      "words": [
       {
-       "cm": "nuumba",
-       "en": "house",
-       "cls": "9/10",
-       "page": 850,
-       "ascii": "nuumba"
-      },
-      {
-       "cm": "karka",
-       "en": "in",
+       "cm": "numbaani",
+       "en": "at home, in the house",
        "kw": [
-        "in"
+        "home",
+        "house"
        ],
-       "page": 562,
-       "ascii": "karka"
+       "page": null,
+       "ascii": "numbaani"
       },
       {
-       "cm": "mlaango",
-       "pl": "milaango",
-       "en": "door",
-       "cls": "3/4",
-       "page": 692,
-       "ascii": "mlaango",
-       "plAscii": "milaango"
-      },
-      {
-       "cm": "leelo",
-       "en": "today",
+       "cm": "muuyi",
+       "en": "town",
        "kw": [
-        "today",
-        "now"
+        "town",
+        "city"
        ],
-       "page": 698,
-       "ascii": "leelo"
+       "page": 1624,
+       "ascii": "muuyi"
+      },
+      {
+       "cm": "muyiini",
+       "en": "in town",
+       "kw": [
+        "town",
+        "city"
+       ],
+       "page": null,
+       "ascii": "muyiini"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Wabli",
+        "ni",
+        "kaziini",
+        "wake",
+        "ni",
+        "numbaani"
+       ],
+       "gap": 5,
+       "answer": "numbaani",
+       "wordAscii": "numbaani",
+       "en": "Men are at work, women are at the house.",
+       "hints": [
+        "man, husband",
+        "is, are",
+        "",
+        "woman, wife",
+        "is, are",
+        "at home, in the house"
+       ]
+      },
+      {
+       "words": [
+        "Chiintʰu",
+        "chiweshela",
+        "numbaani"
+       ],
+       "gap": 2,
+       "answer": "numbaani",
+       "wordAscii": "numbaani",
+       "en": "Something was put in the house.",
+       "hints": [
+        "thing",
+        "",
+        "at home, in the house"
+       ]
+      },
+      {
+       "words": [
+        "Ntʰaku",
+        "kuja",
+        "numbaani"
+       ],
+       "gap": 2,
+       "answer": "numbaani",
+       "wordAscii": "numbaani",
+       "en": "There is no food in the house.",
+       "hints": [
+        "there is no",
+        "to eat; food",
+        "at home, in the house"
+       ]
+      },
+      {
+       "words": [
+        "Wakomele",
+        "karka",
+        "muuyi",
+        "mooyi"
+       ],
+       "gap": 2,
+       "answer": "muuyi",
+       "wordAscii": "muuyi",
+       "en": "They reached a town.",
+       "hints": [
+        "",
+        "in, from, among",
+        "town",
+        "one"
+       ]
+      },
+      {
+       "words": [
+        "Muuyi",
+        "uyele",
+        "waantʰu"
+       ],
+       "gap": 0,
+       "answer": "muuyi",
+       "wordAscii": "muuyi",
+       "en": "The town was filled with people.",
+       "hints": [
+        "town",
+        "",
+        "person"
+       ]
+      },
+      {
+       "words": [
+        "Ni",
+        "muuyi",
+        "barwaakhi"
+       ],
+       "gap": 1,
+       "answer": "muuyi",
+       "wordAscii": "muuyi",
+       "en": "It is a prosperous town.",
+       "hints": [
+        "is, are",
+        "town",
+        "abundance"
+       ]
+      },
+      {
+       "words": [
+        "Waantʰu",
+        "wa’oloshele",
+        "muyiini"
+       ],
+       "gap": 2,
+       "answer": "muyiini",
+       "wordAscii": "muyiini",
+       "en": "The people went to town.",
+       "hints": [
+        "person",
+        "",
+        "in town"
+       ]
+      },
+      {
+       "words": [
+        "kulawowa",
+        "ka",
+        "muyiini"
+       ],
+       "gap": 2,
+       "answer": "muyiini",
+       "wordAscii": "muyiini",
+       "en": "to be gone from town",
+       "hints": [
+        "",
+        "with, to, by",
+        "in town"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "places-2",
+     "title": "Around Brava",
+     "words": [
+      {
+       "cm": "skoola",
+       "en": "school",
+       "comm": "Skoola",
+       "kw": [
+        "school"
+       ],
+       "page": 1286,
+       "ascii": "skoola"
+      },
+      {
+       "cm": "bahari",
+       "en": "sea",
+       "comm": "Bahari",
+       "kw": [
+        "sea",
+        "ocean"
+       ],
+       "page": 126,
+       "ascii": "bahari"
+      },
+      {
+       "cm": "wowi",
+       "en": "river",
+       "comm": "Wowi",
+       "kw": [
+        "river"
+       ],
+       "page": 1601,
+       "ascii": "wowi"
       }
      ],
      "sentences": [
       {
-       "cm": "karka nuumba",
-       "en": "in the house",
-       "ascii": "karka nuumba",
-       "page": 562
+       "cm": "bahari iyi",
+       "en": "this ocean",
+       "ascii": "bahari iyi"
       }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "Ni",
+        "skoola",
+        "yiko",
+        "muyiiní"
+       ],
+       "gap": 1,
+       "answer": "skoola",
+       "wordAscii": "skoola",
+       "en": "It is the school that is in town.",
+       "hints": [
+        "is, are",
+        "school",
+        "",
+        "in town"
+       ]
+      },
+      {
+       "words": [
+        "Mi",
+        "ni",
+        "mwaalimú",
+        "wa",
+        "skoolá",
+        "yiko",
+        "muyiiní"
+       ],
+       "gap": 4,
+       "answer": "skoola",
+       "wordAscii": "skoola",
+       "en": "I am a teacher of the school that is in town.",
+       "hints": [
+        "I, me",
+        "is, are",
+        "teacher",
+        "of (people)",
+        "school",
+        "",
+        "in town"
+       ]
+      },
+      {
+       "words": [
+        "Skoola",
+        "yiko",
+        "muyiini"
+       ],
+       "gap": 0,
+       "answer": "skoola",
+       "wordAscii": "skoola",
+       "en": "The school is in town.",
+       "hints": [
+        "school",
+        "",
+        "in town"
+       ]
+      },
+      {
+       "words": [
+        "bahari",
+        "ya",
+        "atlasi"
+       ],
+       "gap": 0,
+       "answer": "bahari",
+       "wordAscii": "bahari",
+       "en": "Atlantic ocean",
+       "hints": [
+        "sea",
+        "of (n-class)",
+        "Atlantic"
+       ]
+      },
+      {
+       "words": [
+        "bahari",
+        "ya",
+        "haadi’i"
+       ],
+       "gap": 0,
+       "answer": "bahari",
+       "wordAscii": "bahari",
+       "en": "Pacific ocean",
+       "hints": [
+        "sea",
+        "of (n-class)",
+        "calm"
+       ]
+      },
+      {
+       "words": [
+        "bahari",
+        "ya",
+        "hiindi"
+       ],
+       "gap": 0,
+       "answer": "bahari",
+       "wordAscii": "bahari",
+       "en": "Indian ocean",
+       "hints": [
+        "sea",
+        "of (n-class)",
+        "India"
+       ]
+      },
+      {
+       "words": [
+        "Mwaana",
+        "tinzilee",
+        "wowi"
+       ],
+       "gap": 2,
+       "answer": "wowi",
+       "wordAscii": "wowi",
+       "en": "The boy crossed the river.",
+       "hints": [
+        "child, boy",
+        "",
+        "river"
+       ]
+      },
+      {
+       "words": [
+        "Nowelele",
+        "karka",
+        "wowí"
+       ],
+       "gap": 2,
+       "answer": "wowi",
+       "wordAscii": "wowi",
+       "en": "I swam in the river.",
+       "hints": [
+        "",
+        "in, from, among",
+        "river"
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "Add -ni for 'at' or 'in': nuumba → numbaani, muuyi → muyiini.",
+   "teach": [
+    {
+     "text": "Add -ni to a place to say 'at' or 'in'. The long vowel moves to the new ending: nuumba → numbaani (at home), muuyi → muyiini (in town).",
+     "examples": [
+      [
+       "Niko numbaaní",
+       "I am at home."
+      ],
+      [
+       "Skoola yiko muyiini",
+       "The school is in town."
+      ]
+     ]
+    },
+    {
+     "text": "Negative: Simo numbaani, 'I am not at home'.",
+     "examples": [
+      [
+       "Simo numbaani",
+       "I am not at home."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "animals",
+   "title": "Animals",
+   "tip": "Most animal names are class 9/10, so the same word means one or many: ngoombe is 'cow' or 'cows'.",
+   "lessons": [
+    {
+     "id": "animals-1",
+     "title": "On the farm",
+     "words": [
+      {
+       "cm": "ngoombe",
+       "en": "cow",
+       "comm": "Ngoombe",
+       "kw": [
+        "cow",
+        "cattle"
+       ],
+       "page": 414,
+       "ascii": "ngoombe"
+      },
+      {
+       "cm": "mbuzi",
+       "en": "goat",
+       "kw": [
+        "goat"
+       ],
+       "page": 196,
+       "ascii": "mbuzi"
+      },
+      {
+       "cm": "mpʰaka",
+       "en": "cat",
+       "comm": "Mpaka",
+       "kw": [
+        "cat"
+       ],
+       "page": 1035,
+       "ascii": "mpaka"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "ishondre",
+        "ya",
+        "ngoombe"
+       ],
+       "gap": 2,
+       "answer": "ngoombe",
+       "wordAscii": "ngoombe",
+       "en": "cow’s dung",
+       "hints": [
+        "",
+        "of (n-class)",
+        "cow"
+       ]
+      },
+      {
+       "words": [
+        "iziwa",
+        "ya",
+        "ngoombe"
+       ],
+       "gap": 2,
+       "answer": "ngoombe",
+       "wordAscii": "ngoombe",
+       "en": "cow’s milk",
+       "hints": [
+        "milk",
+        "of (n-class)",
+        "cow"
+       ]
+      },
+      {
+       "words": [
+        "Nama",
+        "yaa",
+        "mbuzi",
+        "ni",
+        "suura",
+        "zaydi",
+        "ya",
+        "ngoombe"
+       ],
+       "gap": 7,
+       "answer": "ngoombe",
+       "wordAscii": "ngoombe",
+       "en": "The meat of a goat is better than the meat of a cow.",
+       "hints": [
+        "meat",
+        "oh!",
+        "goat",
+        "is, are",
+        "a chapter of the Quran",
+        "",
+        "of (n-class)",
+        "cow"
+       ]
+      },
+      {
+       "words": [
+        "Mpasulishize",
+        "mwaana",
+        "mbuzi"
+       ],
+       "gap": 2,
+       "answer": "mbuzi",
+       "wordAscii": "mbuzi",
+       "en": "He had the child skin the goat.",
+       "hints": [
+        "",
+        "child, boy",
+        "goat"
+       ]
+      },
+      {
+       "words": [
+        "Muti",
+        "umburbukililee",
+        "mbuzi"
+       ],
+       "gap": 2,
+       "answer": "mbuzi",
+       "wordAscii": "mbuzi",
+       "en": "The tree fell on the goat.",
+       "hints": [
+        "tree",
+        "",
+        "goat"
+       ]
+      },
+      {
+       "words": [
+        "mbuzi",
+        "ya",
+        "waarabu"
+       ],
+       "gap": 0,
+       "answer": "mbuzi",
+       "wordAscii": "mbuzi",
+       "en": "àn Arabian goat",
+       "hints": [
+        "goat",
+        "of (n-class)",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Nama",
+        "iyi",
+        "yawanyilizaa",
+        "mpʰaka"
+       ],
+       "gap": 3,
+       "answer": "mpʰaka",
+       "wordAscii": "mpaka",
+       "en": "This meat was given to the cats.",
+       "hints": [
+        "meat",
+        "this (house, goat…)",
+        "",
+        "cat"
+       ]
+      },
+      {
+       "words": [
+        "Hamadi",
+        "mwublele",
+        "mwaana",
+        "mpʰaka"
+       ],
+       "gap": 3,
+       "answer": "mpʰaka",
+       "wordAscii": "mpaka",
+       "en": "Hamadi killed the child’s cat.",
+       "hints": [
+        "",
+        "",
+        "child, boy",
+        "cat"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "animals-2",
+     "title": "In the wild",
+     "words": [
+      {
+       "cm": "siimba",
+       "en": "lion",
+       "comm": "Simbah",
+       "kw": [
+        "lion"
+       ],
+       "page": null,
+       "ascii": "siimba"
+      },
+      {
+       "cm": "nfuye",
+       "en": "monkey",
+       "kw": [
+        "monkey"
+       ],
+       "page": 378,
+       "ascii": "nfuye"
+      },
+      {
+       "cm": "nyunyi",
+       "en": "bird",
+       "kw": [
+        "bird"
+       ],
+       "page": 987,
+       "ascii": "nyunyi"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Siimba",
+        "pisile",
+        "mbele",
+        "ya",
+        "nuumba",
+        "ya",
+        "sultaani"
+       ],
+       "gap": 0,
+       "answer": "siimba",
+       "wordAscii": "siimba",
+       "en": "The lion passed in front of the house of the sultan.",
+       "hints": [
+        "lion",
+        "",
+        "before, front, in front of",
+        "of (n-class)",
+        "house",
+        "of (n-class)",
+        "sultan, king"
+       ]
+      },
+      {
+       "words": [
+        "Siimba",
+        "apa",
+        "walali"
+       ],
+       "gap": 0,
+       "answer": "siimba",
+       "wordAscii": "siimba",
+       "en": "Lions here are fierce.",
+       "hints": [
+        "lion",
+        "here",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Siimba",
+        "mhalashize",
+        "mwaana"
+       ],
+       "gap": 0,
+       "answer": "siimba",
+       "wordAscii": "siimba",
+       "en": "The lion wounded the child.",
+       "hints": [
+        "lion",
+        "",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "Walikoo",
+        "nfuye",
+        "mooyi"
+       ],
+       "gap": 1,
+       "answer": "nfuye",
+       "wordAscii": "nfuye",
+       "en": "There was a monkey.",
+       "hints": [
+        "",
+        "monkey",
+        "one"
+       ]
+      },
+      {
+       "words": [
+        "Nfuye",
+        "lishizaa",
+        "mazu",
+        "ka",
+        "farkeeta",
+        "na",
+        "mwaana"
+       ],
+       "gap": 0,
+       "answer": "nfuye",
+       "wordAscii": "nfuye",
+       "en": "The monkey was fed bananas with a fork by the child.",
+       "hints": [
+        "monkey",
+        "",
+        "banana",
+        "with, to, by",
+        "fork",
+        "and",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "Mwaana",
+        "mlishizee",
+        "nfuye",
+        "mazu",
+        "ka",
+        "farkeeta"
+       ],
+       "gap": 2,
+       "answer": "nfuye",
+       "wordAscii": "nfuye",
+       "en": "The child fed the monkey bananas with a fork.",
+       "hints": [
+        "child, boy",
+        "",
+        "monkey",
+        "banana",
+        "with, to, by",
+        "fork"
+       ]
+      },
+      {
+       "words": [
+        "Ntʰampatapi",
+        "nyunyi",
+        "mwiingine",
+        "kama",
+        "uyu"
+       ],
+       "gap": 1,
+       "answer": "nyunyi",
+       "wordAscii": "nyunyi",
+       "en": "Where will I get another bird like this one?",
+       "hints": [
+        "",
+        "bird",
+        "",
+        "like, as",
+        "this (person, tree…)"
+       ]
+      },
+      {
+       "words": [
+        "Chiza",
+        "kundreetela",
+        "nyunyi",
+        "kama",
+        "uyu",
+        "ntʰakhutiinda"
+       ],
+       "gap": 2,
+       "answer": "nyunyi",
+       "wordAscii": "nyunyi",
+       "en": "If you do not bring me a bird like this one I will slaughter you.",
+       "hints": [
+        "",
+        "",
+        "bird",
+        "like, as",
+        "this (person, tree…)",
+        ""
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "Most animals are class 9/10: one word for one or many.",
+   "teach": [
+    {
+     "text": "Most animal words are the same for one or many: ngoombe is 'cow' or 'cows', mbuzi 'goat' or 'goats'.",
+     "examples": [
+      [
+       "Mpʰisi hujaa mbuzi na ngoombé",
+       "Hyenas eat goats and cows."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "title": "The body",
+   "tip": "Body parts use several classes: chita/zita (head), mkono/mikono (hand), ito/maato (eye).",
+   "lessons": [
+    {
+     "id": "body-1",
+     "title": "Head, hand, eye",
+     "words": [
+      {
+       "cm": "chita",
+       "en": "head",
+       "pl": "zita",
+       "cls": "7/8",
+       "comm": "Chita",
+       "kw": [
+        "head"
+       ],
+       "page": 1326,
+       "ascii": "chita",
+       "plAscii": "zita"
+      },
+      {
+       "cm": "mkono",
+       "en": "hand, arm",
+       "pl": "mikono",
+       "cls": "3/4",
+       "comm": "Mkono",
+       "kw": [
+        "hand",
+        "arm"
+       ],
+       "page": 723,
+       "ascii": "mkono",
+       "plAscii": "mikono"
+      },
+      {
+       "cm": "ito",
+       "en": "eye",
+       "pl": "maato",
+       "cls": "5/6",
+       "comm": "Itoh",
+       "commPl": "Maatoh",
+       "kw": [
+        "eye"
+       ],
+       "page": 1410,
+       "ascii": "ito",
+       "plAscii": "maato"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Chita",
+        "cha",
+        "ngoombe",
+        "chiseele"
+       ],
+       "gap": 0,
+       "answer": "chita",
+       "wordAscii": "chita",
+       "en": "The head of a cow remained.",
+       "hints": [
+        "head",
+        "of (chi- things)",
+        "cow",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Wamtinzilee",
+        "nyunyi",
+        "chita"
+       ],
+       "gap": 2,
+       "answer": "chita",
+       "wordAscii": "chita",
+       "en": "They cut off the bird’s head.",
+       "hints": [
+        "",
+        "bird",
+        "head"
+       ]
+      },
+      {
+       "words": [
+        "Ushiishilá",
+        "ni",
+        "mkono",
+        "wa",
+        "mwaana"
+       ],
+       "gap": 2,
+       "answer": "mkono",
+       "wordAscii": "mkono",
+       "en": "What was held was the child’s arm.",
+       "hints": [
+        "",
+        "is, are",
+        "hand, arm",
+        "of (people)",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "Baaba",
+        "chimshka",
+        "mwaana",
+        "mkono"
+       ],
+       "gap": 3,
+       "answer": "mkono",
+       "wordAscii": "mkono",
+       "en": "Father held the child by the arm.",
+       "hints": [
+        "(my) father",
+        "",
+        "child, boy",
+        "hand, arm"
+       ]
+      },
+      {
+       "words": [
+        "Mkono",
+        "mooyi",
+        "hawkorshi",
+        "mwaana"
+       ],
+       "gap": 0,
+       "answer": "mkono",
+       "wordAscii": "mkono",
+       "en": "One hand cannot raise a child.",
+       "hints": [
+        "hand, arm",
+        "one",
+        "",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "Zita",
+        "ntʰaziná",
+        "maato"
+       ],
+       "gap": 2,
+       "answer": "maato",
+       "wordAscii": "ito",
+       "en": "War does not have eyes.",
+       "hints": [
+        "head",
+        "",
+        "eye"
+       ]
+      },
+      {
+       "words": [
+        "Ito",
+        "ya",
+        "waantʰu",
+        "ni",
+        "khatari",
+        "zaaydi",
+        "ya",
+        "maraði"
+       ],
+       "gap": 0,
+       "answer": "ito",
+       "wordAscii": "ito",
+       "en": "The evil eye is more dangerous than disease.",
+       "hints": [
+        "eye",
+        "of (n-class)",
+        "person",
+        "is, are",
+        "danger, risk",
+        "more, surpassing",
+        "of (n-class)",
+        "disease, illness, sickness"
+       ]
+      },
+      {
+       "words": [
+        "Ito",
+        "ya",
+        "mwaadamu",
+        "hatá",
+        "muti",
+        "ivuunzile"
+       ],
+       "gap": 0,
+       "answer": "ito",
+       "wordAscii": "ito",
+       "en": "The evil eye of a person, even a tree it breaks down.",
+       "hints": [
+        "eye",
+        "of (n-class)",
+        "human being",
+        "even",
+        "tree",
+        ""
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "chita → zita, mkono → mikono, ito → maato.",
+   "teach": [
+    {
+     "text": "Body parts use the classes you know: chita → zita (head, heads), mkono → mikono (hand, hands). Ito (eye) is class 5/6: i- for one, ma- for many (maato).",
+     "examples": [
+      [
+       "Baaba chimshika mwaana mkono",
+       "Father held the child by the hand."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "title": "Days and time",
+   "tip": "Sku means day (a 24-hour day); fijiri is morning and masku is evening or night. Leelo is today.",
+   "lessons": [
+    {
+     "id": "time-1",
+     "title": "Today and tomorrow",
+     "words": [
+      {
+       "cm": "leelo",
+       "en": "today",
+       "comm": "Ŕeeŕo",
+       "kw": [
+        "today",
+        "now"
+       ],
+       "page": 801,
+       "ascii": "leelo"
+      },
+      {
+       "cm": "sku",
+       "en": "day, days",
+       "comm": "Sku",
+       "kw": [
+        "day"
+       ],
+       "page": 1287,
+       "ascii": "sku"
+      },
+      {
+       "cm": "fijiri",
+       "en": "morning",
+       "comm": "Fijiri",
+       "kw": [
+        "morning"
+       ],
+       "page": 337,
+       "ascii": "fijiri"
+      },
+      {
+       "cm": "masku",
+       "en": "evening, night",
+       "comm": "Masku",
+       "kw": [
+        "evening",
+        "night"
+       ],
+       "page": 878,
+       "ascii": "masku"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "sku mooyi",
+       "en": "one day",
+       "ascii": "sku mooyi"
+      },
+      {
+       "cm": "sku ya taano",
+       "en": "the fifth day",
+       "ascii": "sku ya taano"
+      },
+      {
+       "cm": "ya sku gani",
+       "en": "of which days?",
+       "ascii": "ya sku gani"
+      }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "Leelo",
+        "ikumi",
+        "maayi",
+        "yatindishile"
+       ],
+       "gap": 0,
+       "answer": "leelo",
+       "wordAscii": "leelo",
+       "en": "Today is ten days since the water was cut off.",
+       "hints": [
+        "today",
+        "ten",
+        "water",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Leelo",
+        "ni",
+        "jimaa",
+        "nne"
+       ],
+       "gap": 0,
+       "answer": "leelo",
+       "wordAscii": "leelo",
+       "en": "Today is Tuesday.",
+       "hints": [
+        "today",
+        "is, are",
+        "",
+        "four"
+       ]
+      },
+      {
+       "words": [
+        "Leelo",
+        "ni",
+        "hari"
+       ],
+       "gap": 0,
+       "answer": "leelo",
+       "wordAscii": "leelo",
+       "en": "It is hot today.",
+       "hints": [
+        "today",
+        "is, are",
+        "heat"
+       ]
+      },
+      {
+       "words": [
+        "matezo",
+        "ya",
+        "sku",
+        "gani"
+       ],
+       "gap": 2,
+       "answer": "sku",
+       "wordAscii": "sku",
+       "en": "games of which days?",
+       "hints": [
+        "",
+        "of (n-class)",
+        "day, days",
+        "what's the news?"
+       ]
+      },
+      {
+       "words": [
+        "ziyara",
+        "ya",
+        "sku",
+        "gani"
+       ],
+       "gap": 2,
+       "answer": "sku",
+       "wordAscii": "sku",
+       "en": "visit of which days?",
+       "hints": [
+        "",
+        "of (n-class)",
+        "day, days",
+        "what's the news?"
+       ]
+      },
+      {
+       "words": [
+        "Sku",
+        "skujaa",
+        "namá"
+       ],
+       "gap": 0,
+       "answer": "sku",
+       "wordAscii": "sku",
+       "en": "Days I haven’t eaten meat.",
+       "hints": [
+        "day, days",
+        "",
+        "meat"
+       ]
+      },
+      {
+       "words": [
+        "fijiri",
+        "ya",
+        "jimaa",
+        "tatu"
+       ],
+       "gap": 0,
+       "answer": "fijiri",
+       "wordAscii": "fijiri",
+       "en": "Monday morning",
+       "hints": [
+        "morning",
+        "of (n-class)",
+        "",
+        "three"
+       ]
+      },
+      {
+       "words": [
+        "Wachilaala",
+        "mpaka",
+        "fijiri"
+       ],
+       "gap": 2,
+       "answer": "fijiri",
+       "wordAscii": "fijiri",
+       "en": "They slept until morning.",
+       "hints": [
+        "",
+        "cat",
+        "morning"
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "Time words usually come first or last: Leelo …, sku mooyi (one day).",
+   "teach": [
+    {
+     "text": "Sku is a 24-hour day. Fijiri is morning, masku evening or night, leelo today.",
+     "examples": [
+      [
+       "sku mooyi",
+       "one day"
+      ],
+      [
+       "Leelo ni jimaa nne",
+       "Today is Tuesday."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verbs",
+   "title": "Doing things",
+   "tip": "The basic verb form starts with ku- or kh- (to): keendra (to go) is an exception. You'll learn the 'now' and 'past' forms in the next units.",
+   "lessons": [
+    {
+     "id": "verbs-1",
+     "title": "Go, want, know",
+     "words": [
+      {
+       "cm": "keendra",
+       "en": "to go",
+       "comm": "Endra",
+       "kw": [
+        "go",
+        "going"
+       ],
+       "page": 290,
+       "ascii": "keendra"
+      },
+      {
+       "cm": "khsuula",
+       "en": "to want",
+       "comm": "Khsuula",
+       "kw": [
+        "want",
+        "need"
+       ],
+       "page": 1312,
+       "ascii": "khsuula"
+      },
+      {
+       "cm": "kiiwa",
+       "en": "to know",
+       "comm": "Kiiwa",
+       "kw": [
+        "know"
+       ],
+       "page": 545,
+       "ascii": "kiiwa"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Leelo",
+        "fijiri",
+        "ntʰulubila",
+        "na",
+        "Jaamá",
+        "keendra"
+       ],
+       "gap": 5,
+       "answer": "keendra",
+       "wordAscii": "keendra",
+       "en": "Today this morning I was asked by Jaama to go.",
+       "hints": [
+        "today",
+        "morning",
+        "",
+        "and",
+        "",
+        "nine"
+       ]
+      },
+      {
+       "words": [
+        "Sku",
+        "mooyi",
+        "mwaana",
+        "sulile",
+        "keendra",
+        "kumlangala",
+        "maamaye"
+       ],
+       "gap": 4,
+       "answer": "keendra",
+       "wordAscii": "keendra",
+       "en": "One day the boy wanted to go and visit his mother.",
+       "hints": [
+        "day, days",
+        "one",
+        "child, boy",
+        "",
+        "nine",
+        "",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Mi",
+        "hukhadira",
+        "kuluka",
+        "ka",
+        "muti",
+        "mooyi",
+        "keendra",
+        "muti",
+        "mwiingine"
+       ],
+       "gap": 6,
+       "answer": "keendra",
+       "wordAscii": "keendra",
+       "en": "I am able to jump from one tree to go to another tree.",
+       "hints": [
+        "I, me",
+        "",
+        "",
+        "with, to, by",
+        "tree",
+        "one",
+        "nine",
+        "tree",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Lazile",
+        "ka",
+        "numbaani",
+        "pashpo",
+        "kiiwa",
+        "nakeendrapi"
+       ],
+       "gap": 4,
+       "answer": "kiiwa",
+       "wordAscii": "kiiwa",
+       "en": "He left the house without knowing where he was going.",
+       "hints": [
+        "",
+        "with, to, by",
+        "at home, in the house",
+        "without",
+        "to know",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "chisuula",
+        "kiiwa",
+        "nguzo",
+        "za",
+        "imaani"
+       ],
+       "gap": 1,
+       "answer": "kiiwa",
+       "wordAscii": "kiiwa",
+       "en": "if you want to know the pillars of faith",
+       "hints": [
+        "",
+        "to know",
+        "pillar, post",
+        "of (plurals)",
+        "faith, belief"
+       ]
+      },
+      {
+       "words": [
+        "kumbarsha",
+        "za",
+        "mwanaamke",
+        "husulowa",
+        "kiiwá"
+       ],
+       "gap": 4,
+       "answer": "kiiwa",
+       "wordAscii": "kiiwa",
+       "en": "to teach her what a girl is required to know",
+       "hints": [
+        "",
+        "of (plurals)",
+        "girl",
+        "",
+        "to know"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "verbs-2",
+     "title": "Buy, sleep, say",
+     "words": [
+      {
+       "cm": "kuula",
+       "en": "to buy",
+       "comm": "Uŕa",
+       "kw": [
+        "buy"
+       ],
+       "page": 1503,
+       "ascii": "kuula"
+      },
+      {
+       "cm": "kulaala",
+       "en": "to sleep, lie down",
+       "comm": "Ŕaaŕa",
+       "kw": [
+        "sleep",
+        "lie"
+       ],
+       "page": 789,
+       "ascii": "kulaala"
+      },
+      {
+       "cm": "kuhada",
+       "en": "to say",
+       "comm": "Hada",
+       "kw": [
+        "say",
+        "said"
+       ],
+       "page": 431,
+       "ascii": "kuhada"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Nnakendra",
+        "fsukhuuní",
+        "kuula",
+        "mazu"
+       ],
+       "gap": 2,
+       "answer": "kuula",
+       "wordAscii": "kuula",
+       "en": "I went to the market to buy bananas.",
+       "hints": [
+        "",
+        "",
+        "to buy",
+        "banana"
+       ]
+      },
+      {
+       "words": [
+        "Masku",
+        "shpanzile",
+        "ilu",
+        "yaa",
+        "mutí",
+        "kulaala"
+       ],
+       "gap": 5,
+       "answer": "kulaala",
+       "wordAscii": "kulaala",
+       "en": "At night we climbed up a tree to sleep.",
+       "hints": [
+        "evening, night",
+        "",
+        "above, up, on",
+        "oh!",
+        "tree",
+        "to sleep, lie down"
+       ]
+      },
+      {
+       "words": [
+        "Ka",
+        "khisa",
+        "ye",
+        "apo",
+        "tu",
+        "anzize",
+        "kulaala"
+       ],
+       "gap": 6,
+       "answer": "kulaala",
+       "wordAscii": "kulaala",
+       "en": "Because just then he had gone to sleep.",
+       "hints": [
+        "with, to, by",
+        "because",
+        "he, she",
+        "there, then",
+        "only, just",
+        "",
+        "to sleep, lie down"
+       ]
+      },
+      {
+       "words": [
+        "ka",
+        "khisa",
+        "ye",
+        "apo",
+        "tu",
+        "anzizo",
+        "kulaalá"
+       ],
+       "gap": 6,
+       "answer": "kulaala",
+       "wordAscii": "kulaala",
+       "en": "because he had then only just begun to sleep",
+       "hints": [
+        "with, to, by",
+        "because",
+        "he, she",
+        "there, then",
+        "only, just",
+        "",
+        "to sleep, lie down"
+       ]
+      },
+      {
+       "words": [
+        "Kamaa",
+        "we",
+        "chiwona",
+        "chiintʰu",
+        "chiza",
+        "kuhada",
+        "chiintʰu",
+        "haykhupati",
+        "chiintʰu"
+       ],
+       "gap": 5,
+       "answer": "kuhada",
+       "wordAscii": "kuhada",
+       "en": "If you see something but do not say anything, nothing will happen to you.",
+       "hints": [
+        "",
+        "his, her",
+        "",
+        "thing",
+        "",
+        "to say",
+        "thing",
+        "",
+        "thing"
+       ]
+      },
+      {
+       "words": [
+        "Sultaani",
+        "shtowa",
+        "yaa",
+        "ye",
+        "kuhada"
+       ],
+       "gap": 4,
+       "answer": "kuhada",
+       "wordAscii": "kuhada",
+       "en": "The sultan could not find what to say.",
+       "hints": [
+        "sultan, king",
+        "",
+        "oh!",
+        "he, she",
+        "to say"
+       ]
+      },
+      {
+       "words": [
+        "Limi",
+        "hukhaadira",
+        "kuhada",
+        "ma’anaye",
+        "kila",
+        "chiintʰu",
+        "ni",
+        "sahali"
+       ],
+       "gap": 2,
+       "answer": "kuhada",
+       "wordAscii": "kuhada",
+       "en": "The tongue can say anything, it is easy.",
+       "hints": [
+        "tongue",
+        "",
+        "to say",
+        "",
+        "each",
+        "thing",
+        "is, are",
+        "a kind of shore bird that lives"
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "The basic verb form starts with ku- or kh-; keendra (to go) is special.",
+   "teach": [
+    {
+     "text": "Verbs are listed with ku- or kh- (to): khsuula (to want), kiiwa (to know), kuula (to buy), kulaala (to sleep). Keendra (to go) has no ku-.",
+     "examples": [
+      [
+       "kudega muyiini",
+       "to reside, live in town"
+      ]
+     ]
+    },
+    {
+     "text": "Two verbs in a row: the second keeps its 'to' form, as in English.",
+     "examples": [
+      [
+       "Waana wapatene keendra",
+       "The children agreed to go."
+      ],
+      [
+       "Ye nakhsuula kumjaariba",
+       "He wants to test him."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "now",
+   "title": "Happening now",
+   "tip": "na- before a verb means it is happening now: nakuja (he is eating), nakuna (he is drinking), nakhsuula (I want, he wants). hu- means it usually happens: huuza (he sells), hujaa (they eat).",
+   "lessons": [
+    {
+     "id": "now-1",
+     "title": "Is eating, wants",
+     "words": [
+      {
+       "cm": "nakuja",
+       "en": "is eating",
+       "kw": [
+        "eating"
+       ],
+       "page": null,
+       "ascii": "nakuja"
+      },
+      {
+       "cm": "nakuna",
+       "en": "is drinking",
+       "kw": [
+        "drinking"
+       ],
+       "page": null,
+       "ascii": "nakuna"
+      },
+      {
+       "cm": "nakhsuula",
+       "en": "want(s)",
+       "kw": [
+        "want"
+       ],
+       "page": null,
+       "ascii": "nakhsuula"
+      },
+      {
+       "cm": "nakeendra",
+       "en": "is going",
+       "kw": [
+        "going",
+        "go"
+       ],
+       "page": null,
+       "ascii": "nakeendra"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Nakuja",
+        "maandra",
+        "ka",
+        "mtuzi"
+       ],
+       "gap": 0,
+       "answer": "nakuja",
+       "wordAscii": "nakuja",
+       "en": "He is eating bread with soup.",
+       "hints": [
+        "is eating",
+        "a kind of bread made out of maize",
+        "with, to, by",
+        "gravy, sauce, soup"
+       ]
+      },
+      {
+       "words": [
+        "Huseeni",
+        "nakuja",
+        "stata"
+       ],
+       "gap": 1,
+       "answer": "nakuja",
+       "wordAscii": "nakuja",
+       "en": "Huseeni is eating stata.",
+       "hints": [
+        "",
+        "is eating",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Nakuja",
+        "igaandra",
+        "yaa",
+        "mazu"
+       ],
+       "gap": 0,
+       "answer": "nakuja",
+       "wordAscii": "nakuja",
+       "en": "He is eating the banana peel.",
+       "hints": [
+        "is eating",
+        "bark, peel",
+        "oh!",
+        "banana"
+       ]
+      },
+      {
+       "words": [
+        "Hamadi",
+        "nakuna",
+        "mataaza",
+        "fuukh",
+        "fuukh",
+        "yotte",
+        "maliize"
+       ],
+       "gap": 1,
+       "answer": "nakuna",
+       "wordAscii": "nakuna",
+       "en": "Hamadi is drinking the porridge, he finished all of it.",
+       "hints": [
+        "",
+        "is drinking",
+        "a thin gruel made by boiling",
+        "",
+        "",
+        "",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Ye",
+        "nakhsuula",
+        "kuloloowa",
+        "na",
+        "muuntʰu",
+        "humzidoo",
+        "ye",
+        "ka",
+        "akhilí"
+       ],
+       "gap": 1,
+       "answer": "nakhsuula",
+       "wordAscii": "nakhsuula",
+       "en": "She wants to be married by a man who surpasses her in intelligence.",
+       "hints": [
+        "he, she",
+        "want(s)",
+        "",
+        "and",
+        "person",
+        "",
+        "he, she",
+        "with, to, by",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Chimwaambila",
+        "ya",
+        "kuwaa",
+        "ye",
+        "nakhsuula"
+       ],
+       "gap": 4,
+       "answer": "nakhsuula",
+       "wordAscii": "nakhsuula",
+       "en": "He said that he wants...",
+       "hints": [
+        "",
+        "of (n-class)",
+        "",
+        "he, she",
+        "want(s)"
+       ]
+      },
+      {
+       "words": [
+        "Nakhsuulá",
+        "khpasa",
+        "peesá"
+       ],
+       "gap": 0,
+       "answer": "nakhsuula",
+       "wordAscii": "nakhsuula",
+       "en": "I want to borrow money.",
+       "hints": [
+        "want(s)",
+        "borrow, lend",
+        "coin"
+       ]
+      },
+      {
+       "words": [
+        "Nakeendrá",
+        "kubiga",
+        "paasi"
+       ],
+       "gap": 0,
+       "answer": "nakeendra",
+       "wordAscii": "nakeendra",
+       "en": "I am going to iron.",
+       "hints": [
+        "is going",
+        "strike, hit, beat",
+        "iron"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "now-2",
+     "title": "Every day",
+     "words": [
+      {
+       "cm": "hujaa",
+       "en": "(they) eat",
+       "kw": [
+        "eat"
+       ],
+       "page": null,
+       "ascii": "hujaa"
+      },
+      {
+       "cm": "huuza",
+       "en": "(he) sells",
+       "kw": [
+        "sell"
+       ],
+       "page": null,
+       "ascii": "huuza"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Mpʰisi",
+        "hujaa",
+        "mbuzi",
+        "na",
+        "ngoombé"
+       ],
+       "gap": 1,
+       "answer": "hujaa",
+       "wordAscii": "hujaa",
+       "en": "Hyenas eat goats and cows.",
+       "hints": [
+        "hyena",
+        "(they) eat",
+        "goat",
+        "and",
+        "cow"
+       ]
+      },
+      {
+       "words": [
+        "Hutala",
+        "ziintʰu",
+        "ka",
+        "waantʰu",
+        "huuza",
+        "hupata",
+        "peesa"
+       ],
+       "gap": 4,
+       "answer": "huuza",
+       "wordAscii": "huuza",
+       "en": "He takes things from people, sells them, and gets money.",
+       "hints": [
+        "",
+        "thing",
+        "with, to, by",
+        "person",
+        "(he) sells",
+        "",
+        "coin"
+       ]
+      },
+      {
+       "words": [
+        "Duka",
+        "mahalaa",
+        "wé",
+        "takhadiro",
+        "kula",
+        "zibuukú",
+        "na",
+        "magazeetí",
+        "huuza"
+       ],
+       "gap": 8,
+       "answer": "huuza",
+       "wordAscii": "huuza",
+       "en": "The shop where you can buy books also sells newspapers.",
+       "hints": [
+        "shop",
+        "",
+        "his, her",
+        "",
+        "every",
+        "book",
+        "and",
+        "",
+        "(he) sells"
+       ]
+      },
+      {
+       "words": [
+        "Duka",
+        "mahalaa",
+        "wé",
+        "takhadiro",
+        "kula",
+        "zibuukú",
+        "na",
+        "majornaalé",
+        "huuza"
+       ],
+       "gap": 8,
+       "answer": "huuza",
+       "wordAscii": "huuza",
+       "en": "The shop where you can buy books also sells newspapers.",
+       "hints": [
+        "shop",
+        "",
+        "his, her",
+        "",
+        "every",
+        "book",
+        "and",
+        "",
+        "(he) sells"
+       ]
+      },
+      {
+       "words": [
+        "Hukalaantʰa",
+        "chizingitiini",
+        "kaake",
+        "huuza"
+       ],
+       "gap": 3,
+       "answer": "huuza",
+       "wordAscii": "huuza",
+       "en": "He sits on the threshold of his home and sells things.",
+       "hints": [
+        "",
+        "",
+        "",
+        "(he) sells"
+       ]
+      },
+      {
+       "words": [
+        "Hutala",
+        "wiisha",
+        "huuza",
+        "hula",
+        "iziwa"
+       ],
+       "gap": 2,
+       "answer": "huuza",
+       "wordAscii": "huuza",
+       "en": "He takes the husks and sells them and buys milk.",
+       "hints": [
+        "",
+        "",
+        "(he) sells",
+        "",
+        "milk"
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "na- = happening now (nakuja, is eating); hu- = usually (huja, eats).",
+   "teach": [
+    {
+     "text": "na- in front of the verb means it's happening now: nakuja (is eating), nakuna (is drinking).",
+     "examples": [
+      [
+       "Nakuja maduulu",
+       "He is eating maduulu fruit."
+      ],
+      [
+       "Nakuna mtuzi",
+       "He is drinking (=eating) soup."
+      ]
+     ]
+    },
+    {
+     "text": "Nakhsuula (want) uses the same na-: Nakhsuulá khpasa peesá, 'I want to borrow money'.",
+     "examples": [
+      [
+       "Nakhsuulá khpasa peesá",
+       "I want to borrow money."
+      ]
+     ]
+    },
+    {
+     "text": "hu- means something usually or always happens: huja (eats), huuza (sells).",
+     "examples": [
+      [
+       "Omari huja mpuunga",
+       "Omari eats rice."
+      ],
+      [
+       "Huja kana ngeena",
+       "He eats like a crocodile."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "past",
+   "title": "Things that happened",
+   "tip": "The perfect ends in -ile or -eele: jiile (ate), oloshele (went), nuzile (I bought), rudiile (returned). Ntʰ- in front makes it negative: ntʰaakuja (did not eat).",
+   "lessons": [
+    {
+     "id": "past-1",
+     "title": "Ate, went, bought",
+     "words": [
+      {
+       "cm": "jiile",
+       "en": "ate, has eaten",
+       "kw": [
+        "eat",
+        "ate",
+        "eaten"
+       ],
+       "page": null,
+       "ascii": "jiile"
+      },
+      {
+       "cm": "oloshele",
+       "en": "went, has gone",
+       "kw": [
+        "went",
+        "go",
+        "gone"
+       ],
+       "page": null,
+       "ascii": "oloshele"
+      },
+      {
+       "cm": "nuzile",
+       "en": "I bought",
+       "kw": [
+        "bought"
+       ],
+       "page": null,
+       "ascii": "nuzile"
+      },
+      {
+       "cm": "rudiile",
+       "en": "returned",
+       "kw": [
+        "return",
+        "came back"
+       ],
+       "page": null,
+       "ascii": "rudiile"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "Mwaana jiile",
+       "en": "The boy ate.",
+       "ascii": "mwaana jiile"
+      },
+      {
+       "cm": "Baaba rudiile",
+       "en": "Father returned.",
+       "ascii": "baaba rudiile"
+      },
+      {
+       "cm": "Nuzile chibuukú",
+       "en": "I bought a book.",
+       "ascii": "nuzile chibuuku"
+      },
+      {
+       "cm": "Oloshele kulaala",
+       "en": "He went to sleep.",
+       "ascii": "oloshele kulaala"
+      },
+      {
+       "cm": "Muuntʰu oloshele numbaani",
+       "en": "The/a man went home.",
+       "ascii": "muuntu oloshele numbaani"
+      }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "Ye",
+        "jiile",
+        "nama"
+       ],
+       "gap": 1,
+       "answer": "jiile",
+       "wordAscii": "jiile",
+       "en": "He ate meat.",
+       "hints": [
+        "he, she",
+        "ate, has eaten",
+        "meat"
+       ]
+      },
+      {
+       "words": [
+        "Omari",
+        "jiile",
+        "so",
+        "namá"
+       ],
+       "gap": 1,
+       "answer": "jiile",
+       "wordAscii": "jiile",
+       "en": "Omari ate the meat, didn’t he?",
+       "hints": [
+        "",
+        "ate, has eaten",
+        "isn't it?",
+        "meat"
+       ]
+      },
+      {
+       "words": [
+        "Sku",
+        "mooyi",
+        "muke",
+        "uyu",
+        "mubliwe",
+        "oloshele",
+        "miyundraani"
+       ],
+       "gap": 5,
+       "answer": "oloshele",
+       "wordAscii": "oloshele",
+       "en": "One day this woman’s husband went to the farms.",
+       "hints": [
+        "day, days",
+        "one",
+        "woman, wife",
+        "this (person, tree…)",
+        "",
+        "went, has gone",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Oloshele",
+        "jiha",
+        "iyi"
+       ],
+       "gap": 0,
+       "answer": "oloshele",
+       "wordAscii": "oloshele",
+       "en": "He went in this direction.",
+       "hints": [
+        "went, has gone",
+        "direction",
+        "this (house, goat…)"
+       ]
+      },
+      {
+       "words": [
+        "Oloshele",
+        "ka",
+        "siri"
+       ],
+       "gap": 0,
+       "answer": "oloshele",
+       "wordAscii": "oloshele",
+       "en": "She went secretly.",
+       "hints": [
+        "went, has gone",
+        "with, to, by",
+        "secret"
+       ]
+      },
+      {
+       "words": [
+        "Nuzile",
+        "chibuku",
+        "cha",
+        "Hamadí"
+       ],
+       "gap": 0,
+       "answer": "nuzile",
+       "wordAscii": "nuzile",
+       "en": "I bought a book of Hamadi’s.",
+       "hints": [
+        "I bought",
+        "",
+        "of (chi- things)",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Nuzile",
+        "dira’á",
+        "za",
+        "Indyá"
+       ],
+       "gap": 0,
+       "answer": "nuzile",
+       "wordAscii": "nuzile",
+       "en": "I bought Indian dira’a.",
+       "hints": [
+        "I bought",
+        "a kind of light",
+        "of (plurals)",
+        "India"
+       ]
+      },
+      {
+       "words": [
+        "Nuzile",
+        "fatura",
+        "ya",
+        "Aziizí"
+       ],
+       "gap": 0,
+       "answer": "nuzile",
+       "wordAscii": "nuzile",
+       "en": "I bought Aziizi’s car.",
+       "hints": [
+        "I bought",
+        "",
+        "of (n-class)",
+        "dear, precious"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "past-2",
+     "title": "Not and don't",
+     "words": [
+      {
+       "cm": "ntʰaakuja",
+       "en": "did not eat",
+       "kw": [
+        "not eat",
+        "not eaten"
+       ],
+       "page": null,
+       "ascii": "ntaakuja"
+      },
+      {
+       "cm": "siisi",
+       "en": "I don't know",
+       "kw": [
+        "know"
+       ],
+       "page": 547,
+       "ascii": "siisi"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "Siisi chiintʰu",
+       "en": "I do not know anything.",
+       "ascii": "siisi chiintu"
+      }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "Mgeeni",
+        "ntʰaasá",
+        "ntʰaakuja"
+       ],
+       "gap": 2,
+       "answer": "ntʰaakuja",
+       "wordAscii": "ntaakuja",
+       "en": "The guest has not eaten yet.",
+       "hints": [
+        "guest",
+        "",
+        "did not eat"
+       ]
+      },
+      {
+       "words": [
+        "Baazi",
+        "tu",
+        "ntʰaakuja"
+       ],
+       "gap": 2,
+       "answer": "ntʰaakuja",
+       "wordAscii": "ntaakuja",
+       "en": "Only Baazi has not eaten.",
+       "hints": [
+        "??",
+        "only, just",
+        "did not eat"
+       ]
+      },
+      {
+       "words": [
+        "Naani",
+        "ntʰaakujá",
+        "zijo"
+       ],
+       "gap": 1,
+       "answer": "ntʰaakuja",
+       "wordAscii": "ntaakuja",
+       "en": "Who did not eat the zijo?",
+       "hints": [
+        "who?",
+        "did not eat",
+        "crushed maize or millet that is"
+       ]
+      },
+      {
+       "words": [
+        "Omari",
+        "ntʰaakuja",
+        "zijo"
+       ],
+       "gap": 1,
+       "answer": "ntʰaakuja",
+       "wordAscii": "ntaakuja",
+       "en": "Omari did not eat zijo.",
+       "hints": [
+        "",
+        "did not eat",
+        "crushed maize or millet that is"
+       ]
+      },
+      {
+       "words": [
+        "Omari",
+        "jiile",
+        "khuðaari",
+        "laakini",
+        "ntʰaakuja",
+        "ismu",
+        "ya",
+        "chintʰu",
+        "chiingine"
+       ],
+       "gap": 4,
+       "answer": "ntʰaakuja",
+       "wordAscii": "ntaakuja",
+       "en": "Omari ate the vegetables, but he did not eat anything else.",
+       "hints": [
+        "",
+        "ate, has eaten",
+        "egetables",
+        "but, however",
+        "did not eat",
+        "deed, action, thing",
+        "of (n-class)",
+        "",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Apa",
+        "inakuloloowa",
+        "siisi",
+        "ka",
+        "khisani"
+       ],
+       "gap": 2,
+       "answer": "siisi",
+       "wordAscii": "siisi",
+       "en": "People here are becoming frustrated, I do not know why.",
+       "hints": [
+        "here",
+        "",
+        "I don't know",
+        "with, to, by",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Siisi",
+        "gari",
+        "gani",
+        "uziizó"
+       ],
+       "gap": 0,
+       "answer": "siisi",
+       "wordAscii": "siisi",
+       "en": "I do not know which car he sold.",
+       "hints": [
+        "I don't know",
+        "reason",
+        "what's the news?",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Siisi",
+        "ka",
+        "khisani",
+        "uzizo",
+        "gaariyé"
+       ],
+       "gap": 0,
+       "answer": "siisi",
+       "wordAscii": "siisi",
+       "en": "I do not know why he sold his car.",
+       "hints": [
+        "I don't know",
+        "with, to, by",
+        "",
+        "",
+        ""
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "Past ends in -ile/-eele (jiile, nuzile); ntʰ- or si- in front means 'not'.",
+   "teach": [
+    {
+     "text": "The past (perfect) ends in -ile or -eele: jiile (ate), oloshele (went), nuzile (I bought), rudiile (returned).",
+     "examples": [
+      [
+       "Mwaana jiile",
+       "The boy ate."
+      ],
+      [
+       "Nuzile chibuukú",
+       "I bought a book."
+      ]
+     ]
+    },
+    {
+     "text": "ntʰ- in front makes a past verb negative: ntʰaakuja 'did not eat'.",
+     "examples": [
+      [
+       "Ye ntʰaakuja",
+       "He did not eat."
+      ],
+      [
+       "Ntʰaasá skuja",
+       "I haven’t eaten yet."
+      ]
+     ]
+    },
+    {
+     "text": "si- makes 'I don't': siji (I don't eat), sini (I don't drink), siisi (I don't know).",
+     "examples": [
+      [
+       "Siji",
+       "I do not eat."
+      ],
+      [
+       "Siisi chiintʰu",
+       "I do not know anything."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "questions",
+   "title": "Questions",
+   "tip": "Question words usually come after what they ask about: Naani iló? (Who came?), Nama yiikopi? (Where is the meat?), Hadafuyo nini? (What is your goal?).",
+   "lessons": [
+    {
+     "id": "questions-1",
+     "title": "Who, what, where",
+     "words": [
+      {
+       "cm": "naani",
+       "en": "who?",
+       "comm": "Naani",
+       "kw": [
+        "who"
+       ],
+       "page": 948,
+       "ascii": "naani"
+      },
+      {
+       "cm": "nini",
+       "en": "what?",
+       "kw": [
+        "what"
+       ],
+       "page": 966,
+       "ascii": "nini"
+      },
+      {
+       "cm": "yiikopi",
+       "en": "where is it?",
+       "comm": "Yikopi",
+       "kw": [
+        "where"
+       ],
+       "page": null,
+       "ascii": "yiikopi"
+      }
+     ],
+     "sentences": [
+      {
+       "cm": "Nama yiikopi",
+       "en": "Where is the meat?",
+       "ascii": "nama yiikopi"
+      }
+     ],
+     "gaps": [
+      {
+       "words": [
+        "Naani",
+        "pela",
+        "chibuukú",
+        "na",
+        "mwaalimú"
+       ],
+       "gap": 0,
+       "answer": "naani",
+       "wordAscii": "naani",
+       "en": "Who was given a book by the teacher?",
+       "hints": [
+        "who?",
+        "",
+        "book",
+        "and",
+        "teacher"
+       ]
+      },
+      {
+       "words": [
+        "Abdi",
+        "uyu",
+        "ni",
+        "naani"
+       ],
+       "gap": 3,
+       "answer": "naani",
+       "wordAscii": "naani",
+       "en": "Abdi, who is this?",
+       "hints": [
+        "subject of God",
+        "this (person, tree…)",
+        "is, are",
+        "who?"
+       ]
+      },
+      {
+       "words": [
+        "Nini",
+        "mpʰaka",
+        "khufanyiizeni"
+       ],
+       "gap": 0,
+       "answer": "nini",
+       "wordAscii": "nini",
+       "en": "What did the cat do to you?",
+       "hints": [
+        "what?",
+        "cat",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Nini",
+        "sultaani",
+        "khufanyiizeni"
+       ],
+       "gap": 0,
+       "answer": "nini",
+       "wordAscii": "nini",
+       "en": "Why? What has the sultan done to you?",
+       "hints": [
+        "what?",
+        "sultan, king",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Nini",
+        "faayda",
+        "ya",
+        "muuntʰu",
+        "kuwanayo",
+        "waana"
+       ],
+       "gap": 0,
+       "answer": "nini",
+       "wordAscii": "nini",
+       "en": "What is the profit for a man to have children?",
+       "hints": [
+        "what?",
+        "profit",
+        "of (n-class)",
+        "person",
+        "",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "Yiikopi",
+        "sabuni",
+        "ya",
+        "mwaana",
+        "osheleza",
+        "usó"
+       ],
+       "gap": 0,
+       "answer": "yiikopi",
+       "wordAscii": "yiikopi",
+       "en": "Where is the soap that the child was washed the face with?",
+       "hints": [
+        "where is it?",
+        "",
+        "of (n-class)",
+        "child, boy",
+        "",
+        "face"
+       ]
+      },
+      {
+       "words": [
+        "Mweezi",
+        "waa",
+        "tatu",
+        "mubli",
+        "chimwambila",
+        "mukeewe",
+        "yiikopi",
+        "ntʰiiyo"
+       ],
+       "gap": 6,
+       "answer": "yiikopi",
+       "wordAscii": "yiikopi",
+       "en": "The third month, the husband asked his wife, where is your land?",
+       "hints": [
+        "month",
+        "",
+        "three",
+        "man, husband",
+        "",
+        "his wife",
+        "where is it?",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Yiikopi",
+        "burashi",
+        "ya",
+        "Nuuru",
+        "pakililo",
+        "nuumbá",
+        "ranjí"
+       ],
+       "gap": 0,
+       "answer": "yiikopi",
+       "wordAscii": "yiikopi",
+       "en": "Where is the brush that Nuuru used to paint the house?",
+       "hints": [
+        "where is it?",
+        "",
+        "of (n-class)",
+        "light",
+        "",
+        "house",
+        "color"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "questions-2",
+     "title": "Which, how many",
+     "words": [
+      {
+       "cm": "gani",
+       "en": "which?",
+       "kw": [
+        "which",
+        "what"
+       ],
+       "page": 386,
+       "ascii": "gani"
+      },
+      {
+       "cm": "kamu",
+       "en": "how many? how much?",
+       "kw": [
+        "how many",
+        "how much",
+        "what time"
+       ],
+       "page": 631,
+       "ascii": "kamu"
+      }
+     ],
+     "sentences": [],
+     "gaps": [
+      {
+       "words": [
+        "Chibuku",
+        "gani",
+        "mpelo",
+        "mwaaná"
+       ],
+       "gap": 1,
+       "answer": "gani",
+       "wordAscii": "gani",
+       "en": "Which book have you given to the child?",
+       "hints": [
+        "",
+        "what's the news?",
+        "",
+        "child, boy"
+       ]
+      },
+      {
+       "words": [
+        "Hamadi",
+        "ni",
+        "far’a",
+        "gani"
+       ],
+       "gap": 3,
+       "answer": "gani",
+       "wordAscii": "gani",
+       "en": "Hamadi is from which sub-clan?",
+       "hints": [
+        "",
+        "is, are",
+        "sub-clan, ancestors, descendants",
+        "what's the news?"
+       ]
+      },
+      {
+       "words": [
+        "Mwaana",
+        "uko",
+        "numba",
+        "gani"
+       ],
+       "gap": 3,
+       "answer": "gani",
+       "wordAscii": "gani",
+       "en": "At which house is the child?",
+       "hints": [
+        "child, boy",
+        "",
+        "",
+        "what's the news?"
+       ]
+      },
+      {
+       "words": [
+        "Mwana",
+        "gani",
+        "mpelo",
+        "chibuukú"
+       ],
+       "gap": 1,
+       "answer": "gani",
+       "wordAscii": "gani",
+       "en": "Which child did you give a book?",
+       "hints": [
+        "",
+        "what's the news?",
+        "",
+        "book"
+       ]
+      },
+      {
+       "words": [
+        "Ni",
+        "ajabu",
+        "gani",
+        "nkʰulu"
+       ],
+       "gap": 2,
+       "answer": "gani",
+       "wordAscii": "gani",
+       "en": "What a great wonder!",
+       "hints": [
+        "is, are",
+        "surprise, amazement, marvel",
+        "what's the news?",
+        ""
+       ]
+      },
+      {
+       "words": [
+        "Waantʰu",
+        "kamu",
+        "wamo",
+        "numbaaní"
+       ],
+       "gap": 1,
+       "answer": "kamu",
+       "wordAscii": "kamu",
+       "en": "As for the people, how many are in the house?",
+       "hints": [
+        "person",
+        "how many? how much?",
+        "",
+        "at home, in the house"
+       ]
+      },
+      {
+       "words": [
+        "Wantʰuu",
+        "kamu",
+        "wamo",
+        "numbaaní"
+       ],
+       "gap": 1,
+       "answer": "kamu",
+       "wordAscii": "kamu",
+       "en": "How many people are in the house?",
+       "hints": [
+        "",
+        "how many? how much?",
+        "",
+        "at home, in the house"
+       ]
+      },
+      {
+       "words": [
+        "Wa’ile",
+        "wantʰuu",
+        "kamu",
+        "numbaani"
+       ],
+       "gap": 2,
+       "answer": "kamu",
+       "wordAscii": "kamu",
+       "en": "How many people came home?",
+       "hints": [
+        "",
+        "",
+        "how many? how much?",
+        "at home, in the house"
+       ]
+      }
+     ]
+    }
+   ],
+   "hint": "Question words usually come at the end: Naani iló? Hadafuyo nini?",
+   "teach": [
+    {
+     "text": "Question words often come last: Hadafuyo nini? (Your goal is what?), Nama yiikopi? (The meat is where?).",
+     "examples": [
+      [
+       "Hadafuyo nini",
+       "What is your goal?"
+      ],
+      [
+       "Nama yiikopi",
+       "Where is the meat at?"
+      ]
+     ]
+    },
+    {
+     "text": "Naani is 'who', gani is 'which' or 'what kind', kamu is 'how many' or 'how much'.",
+     "examples": [
+      [
+       "Naani iló",
+       "Who came?"
+      ],
+      [
+       "Be’i gani",
+       "What’s the price?"
+      ],
+      [
+       "Wantʰuu kamu wa’iló",
+       "How many people came?"
+      ]
      ]
     }
    ]
   }
+ ],
+ "spelling": [
+  [
+   "Long vowels are written twice",
+   "nuumba (house), mooyi (one). Say the doubled vowel longer."
+  ],
+  [
+   "ʰ marks a breathy sound",
+   "muuntʰu (person), mpʰaka (cat). The community spelling writes muntru and mpaka instead."
+  ],
+  [
+   "ch, sh, kh, dh",
+   "ch as in church, sh as in ship, kh like a soft k in the throat (khabari), dh or ð like th in this."
+  ],
+  [
+   "Accents show pitch",
+   "Kisseberth marks a high pitch on some vowels: nakhsuulá. You can ignore accents when typing."
+  ],
+  [
+   "Two spellings",
+   "Word cards show Kisseberth's dictionary spelling first and the community spelling underneath. You can type either one."
+  ]
  ]
 }

@@ -2,20 +2,19 @@
   "course": {
     "id": "chimini-en",
     "title": "Chimini for English speakers",
-    "source": "Kisseberth et al., Chimiini Lexicon and Chrestomathy (2016), via the bravanese-translator dataset"
+    "source": "Kisseberth et al., Chimiini Lexicon and Chrestomathy (2019 edition), and the community word list"
   },
   "units": [
     {
       "id": "greetings",
       "title": "Greetings",
-      "tip": "Chimini greetings come in pairs: each greeting has a fixed reply. Someone says bariida in the morning and you answer barsama. To khabari gani (what's the news?) the reply is amaani (peace). Ashkali (how are you?) is answered with ashkali.",
+      "tip": "Chimini greetings come in pairs, and each greeting has a fixed reply. Someone says bariida in the morning and you answer barsama. To khabari gani (what's the news?) the reply is amaani (peace). Ashkali (how are you?) is answered with ashkali.",
       "lessons": [
         {
           "id": "greetings-1",
           "title": "Hello",
           "words": [
             {
-              "hw": "ahlan",
               "cm": "ahlan",
               "en": "hello",
               "kw": [
@@ -24,7 +23,6 @@
               ]
             },
             {
-              "hw": "assalaamu aleekum",
               "cm": "assalaamu aleekum",
               "en": "peace be on you",
               "kw": [
@@ -32,7 +30,6 @@
               ]
             },
             {
-              "hw": "bariida",
               "cm": "bariida",
               "en": "good morning",
               "kw": [
@@ -40,7 +37,6 @@
               ]
             },
             {
-              "hw": "barsama",
               "cm": "barsama",
               "en": "good morning (reply)",
               "kw": [
@@ -60,37 +56,35 @@
           "title": "How are you?",
           "words": [
             {
-              "hw": "khabari gani",
               "cm": "khabari gani",
               "en": "what's the news?",
+              "comm": "Khabari Gani",
               "kw": [
                 "news",
                 "how are you"
               ]
             },
             {
-              "hw": "amaani",
               "cm": "amaani",
               "en": "peace (reply)",
+              "comm": "Amaani",
               "kw": [
                 "peace",
                 "safe"
               ]
             },
             {
-              "hw": "ashkali",
               "cm": "ashkali",
               "en": "how are you? / fine",
               "kw": [
                 "how are you",
-                "better",
-                "fine"
+                "better"
               ]
             },
             {
-              "hw": "waraadi",
               "cm": "waraadi",
               "en": "goodbye",
+              "comm": "Waradi",
               "kw": [
                 "goodbye",
                 "farewell"
@@ -121,25 +115,25 @@
           "title": "Yes, no, thanks",
           "words": [
             {
-              "hw": "ee",
               "cm": "ee",
               "en": "yes",
+              "comm": "Eeh",
               "kw": [
                 "yes"
               ]
             },
             {
-              "hw": "a’a",
-              "cm": "a'a",
+              "cm": "a’a",
               "en": "no",
+              "comm": "Ha'A",
               "kw": [
                 "no"
               ]
             },
             {
-              "hw": "haye",
               "cm": "haye",
               "en": "OK, well",
+              "comm": "Haye",
               "kw": [
                 "ok",
                 "yes",
@@ -149,130 +143,42 @@
               ]
             },
             {
-              "hw": "ahsanta",
               "cm": "ahsanta",
               "en": "thank you",
+              "comm": "As-Hanta",
               "kw": [
                 "thank"
               ]
             }
           ]
         }
-      ]
-    },
-    {
-      "id": "family",
-      "title": "Family",
-      "tip": "Words for people belong to noun class 1/2. The singular usually starts with m- or mu- and the plural with w- or wa-: muke (woman), wake (women); maana (child), waana (children). Some family words already mean 'my': baaba is 'my father' and daada is 'my grandmother'.",
-      "lessons": [
+      ],
+      "hint": "Greetings come in pairs: bariida → barsama, khabari gani → amaani, ashkali → ashkali, waraadi → waraadi.",
+      "teach": [
         {
-          "id": "family-1",
-          "title": "Parents and children",
-          "words": [
-            {
-              "hw": "maama",
-              "cm": "maama",
-              "en": "mother"
-            },
-            {
-              "hw": "baaba",
-              "cm": "baaba",
-              "en": "(my) father"
-            },
-            {
-              "hw": "m-aana (w-)",
-              "cm": "maana",
-              "pl": "waana",
-              "en": "child, boy",
-              "cls": "1/2",
-              "kw": [
-                "child",
-                "son",
-                "daughter",
-                "boy",
-                "girl"
-              ]
-            },
-            {
-              "hw": "daada",
-              "cm": "daada",
-              "en": "(my) grandmother"
-            }
+          "text": "Every greeting has a fixed reply. You don't answer 'good morning' with your own words: bariida is always answered with barsama.",
+          "examples": []
+        },
+        {
+          "text": "Khabari gani (literally 'which news?') works any time of day. The reply is amaani, 'peace', even if your day went badly.",
+          "examples": [
+            [
+              "Mi ntʰakhpata amaani",
+              "I will find peace."
+            ]
           ]
         },
         {
-          "id": "family-2",
-          "title": "Women, men, friends",
-          "words": [
-            {
-              "hw": "mu-ke (wa-)",
-              "cm": "muke",
-              "pl": "wake",
-              "en": "woman, wife",
-              "cls": "1/2",
-              "kw": [
-                "woman",
-                "wife",
-                "women",
-                "wives",
-                "widow"
-              ]
-            },
-            {
-              "hw": "mu-bli (wa-)",
-              "cm": "mubli",
-              "pl": "wabli",
-              "en": "husband, man",
-              "cls": "1/2",
-              "kw": [
-                "husband",
-                "man",
-                "men"
-              ]
-            },
-            {
-              "hw": "m-eenza (w-)",
-              "cm": "meenza",
-              "pl": "weenza",
-              "en": "friend",
-              "cls": "1/2",
-              "kw": [
-                "friend"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "family-3",
-          "title": "Brothers and sisters",
-          "words": [
-            {
-              "hw": "baaya",
-              "cm": "baaya",
-              "en": "(my) older sister",
-              "note": "Said by a girl or woman about her older sister.",
-              "kw": [
-                "sister"
-              ]
-            },
-            {
-              "hw": "mbuja",
-              "cm": "mbuja",
-              "en": "sister (of a boy)",
-              "note": "Said by a boy or man about his sister.",
-              "kw": [
-                "sister"
-              ]
-            },
-            {
-              "hw": "mkula",
-              "cm": "mkula",
-              "en": "(my) elder brother",
-              "note": "Said by a boy or man about his elder brother.",
-              "kw": [
-                "brother"
-              ]
-            }
+          "text": "Waraadi is both 'goodbye' and its reply. Ee is 'yes', a’a is 'no', haye is 'OK' or 'well'.",
+          "examples": [
+            [
+              "Ee nnayo mtanaani",
+              "Yes, it is in the room."
+            ],
+            [
+              "Haye chilaweni wowiini",
+              "Well, let us go to the river."
+            ]
           ]
         }
       ]
@@ -280,36 +186,36 @@
     {
       "id": "numbers",
       "title": "Numbers",
-      "tip": "The numbers 1 to 10. Some numbers change shape to agree with the noun they count (for example -tatu, three), but these are the forms you will hear most. Teens are built with na (and): ikumi na sita is sixteen.",
+      "tip": "Numbers 1 to 5 are Bantu words and 6 to 9 come from Arabic. Some numbers change shape to agree with what they count (watatu, three people), but these are the counting forms. The teens are 'ten and ...': ikumi na sita is sixteen.",
       "lessons": [
         {
           "id": "numbers-1",
           "title": "One to five",
           "words": [
             {
-              "hw": "-mo(oyi)",
               "cm": "mooyi",
-              "en": "one"
+              "en": "one",
+              "comm": "Musi"
             },
             {
-              "hw": "m-bili",
               "cm": "mbili",
-              "en": "two"
+              "en": "two",
+              "comm": "Mbiŕi"
             },
             {
-              "hw": "-tatu",
               "cm": "tatu",
-              "en": "three"
+              "en": "three",
+              "comm": "Ntratru"
             },
             {
-              "hw": "-nne",
               "cm": "nne",
-              "en": "four"
+              "en": "four",
+              "comm": "Neh"
             },
             {
-              "hw": "-taano",
               "cm": "taano",
-              "en": "five"
+              "en": "five",
+              "comm": "Ntaano"
             }
           ]
         },
@@ -318,34 +224,34 @@
           "title": "Six to ten",
           "words": [
             {
-              "hw": "sita",
               "cm": "sita",
-              "en": "six"
+              "en": "six",
+              "comm": "Sita"
             },
             {
-              "hw": "saba",
               "cm": "saba",
-              "en": "seven"
+              "en": "seven",
+              "comm": "Saba"
             },
             {
-              "hw": "naane",
               "cm": "naane",
-              "en": "eight"
+              "en": "eight",
+              "comm": "Naane"
             },
             {
-              "hw": "keendra",
               "cm": "keendra",
-              "en": "nine"
+              "en": "nine",
+              "comm": "Kendra"
             },
             {
-              "hw": "i-kumi",
               "cm": "ikumi",
-              "en": "ten"
+              "en": "ten",
+              "comm": "Ikumi"
             },
             {
-              "hw": "na",
               "cm": "na",
               "en": "and",
+              "comm": "Na",
               "kw": [
                 "and",
                 "teen"
@@ -357,45 +263,824 @@
             "ikumi na naane"
           ]
         }
+      ],
+      "hint": "Teens are ikumi na (ten and) + the number: ikumi na sita = 16.",
+      "teach": [
+        {
+          "text": "Numbers come after the noun they count, like adjectives in Chimini.",
+          "examples": [
+            [
+              "Zinsalile dolarii mbili",
+              "Two dollars remained to me."
+            ],
+            [
+              "Letelela bortii mbili",
+              "He was brought two poles."
+            ]
+          ]
+        },
+        {
+          "text": "11 to 19 are 'ten and …': ikumi na + the number.",
+          "examples": [
+            [
+              "ikumi na sita",
+              "sixteen"
+            ],
+            [
+              "ikumi na naane",
+              "eighteen"
+            ],
+            [
+              "ikumi na keendra",
+              "nineteen"
+            ]
+          ]
+        },
+        {
+          "text": "Counting people, 1–5 take wa- like other words for people: wawili (two people), watatu (three people).",
+          "examples": [
+            [
+              "wenza wawili",
+              "two friends"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "title": "People: one and many",
+      "tip": "Words for people are in noun class 1/2. The singular starts with m-, mu- or mw- and the plural with wa- or w-: muuntʰu (person), waantʰu (people). Kisseberth writes ʰ after a breathy t, k, p or ch; the community spelling writes muntru instead.",
+      "lessons": [
+        {
+          "id": "people-1",
+          "title": "Person, child, woman",
+          "words": [
+            {
+              "cm": "muuntʰu",
+              "en": "person",
+              "pl": "waantʰu",
+              "cls": "1/2",
+              "comm": "Muntru",
+              "commPl": "Waantru",
+              "kw": [
+                "person",
+                "man",
+                "someone",
+                "people",
+                "human"
+              ]
+            },
+            {
+              "cm": "mwaana",
+              "en": "child, boy",
+              "pl": "waana",
+              "cls": "1/2",
+              "comm": "Maana",
+              "kw": [
+                "child",
+                "boy",
+                "son",
+                "children",
+                "daughter"
+              ]
+            },
+            {
+              "cm": "muke",
+              "en": "woman, wife",
+              "pl": "wake",
+              "cls": "1/2",
+              "comm": "Muke",
+              "kw": [
+                "woman",
+                "wife",
+                "women",
+                "wives"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "people-2",
+          "title": "Man, friend, guest",
+          "words": [
+            {
+              "cm": "mubli",
+              "en": "man, husband",
+              "pl": "wabli",
+              "cls": "1/2",
+              "comm": "Muwvli",
+              "commPl": "Wavli",
+              "kw": [
+                "man",
+                "husband",
+                "men",
+                "male"
+              ]
+            },
+            {
+              "cm": "mweenza",
+              "en": "friend",
+              "pl": "weenza",
+              "cls": "1/2",
+              "comm": "Menzá",
+              "commPl": "Weenza",
+              "kw": [
+                "friend",
+                "companion"
+              ]
+            },
+            {
+              "cm": "mgeeni",
+              "en": "guest",
+              "pl": "wageeni",
+              "cls": "1/2",
+              "comm": "Marti",
+              "kw": [
+                "guest",
+                "stranger",
+                "visitor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "people-3",
+          "title": "Teacher and sultan",
+          "words": [
+            {
+              "cm": "mwaalimu",
+              "en": "teacher",
+              "pl": "waalimu",
+              "cls": "1/2",
+              "comm": "Maalimu",
+              "kw": [
+                "teacher"
+              ]
+            },
+            {
+              "cm": "sultaani",
+              "en": "sultan, king",
+              "comm": "Surtaani",
+              "kw": [
+                "sultan",
+                "king"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "People words: m-/mu-/mw- for one, wa-/w- for many (muuntʰu → waantʰu).",
+      "teach": [
+        {
+          "text": "Chimini sorts nouns into classes, like Swahili. People are class 1/2: the singular starts m-, mu- or mw-, the plural wa- or w-.",
+          "examples": [
+            [
+              "Ni waantʰu duufu",
+              "They are tall people."
+            ]
+          ]
+        },
+        {
+          "text": "muuntʰu → waantʰu (person → people), mwaana → waana (child → children), muke → wake (woman → women), mweenza → weenza (friend → friends).",
+          "examples": [
+            [
+              "Waana wapatene keendra",
+              "The children agreed to go."
+            ],
+            [
+              "Waantʰu wabusilizenye waana",
+              "People kissed the children for one another."
+            ]
+          ]
+        },
+        {
+          "text": "Na after a verb can mean 'by': Chaayi chilesela na mgeeni, 'the tea was brought by the guest'.",
+          "examples": [
+            [
+              "Chaayi chilesela na mgeeni",
+              "Tea was brought by the guest."
+            ],
+            [
+              "Mwaana bishila na mwaalimu",
+              "The child was hit by the teacher."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "things",
+      "title": "Things: one and many",
+      "tip": "Many everyday things are in class 7/8: chi- in the singular, zi- in the plural, as in chiintʰu (thing), ziintʰu (things). Class 3/4 has m- or mu- in the singular and mi- in the plural: muti (tree), miti (trees).",
+      "lessons": [
+        {
+          "id": "things-1",
+          "title": "Thing, book, chair",
+          "words": [
+            {
+              "cm": "chiintʰu",
+              "en": "thing",
+              "pl": "ziintʰu",
+              "cls": "7/8",
+              "comm": "Chintru",
+              "kw": [
+                "thing",
+                "anything",
+                "something",
+                "nothing"
+              ]
+            },
+            {
+              "cm": "chibuuku",
+              "en": "book",
+              "pl": "zibuuku",
+              "cls": "7/8",
+              "comm": "Buuku",
+              "kw": [
+                "book"
+              ]
+            },
+            {
+              "cm": "chiti",
+              "en": "chair",
+              "pl": "ziti",
+              "cls": "7/8",
+              "comm": "Chitri",
+              "kw": [
+                "chair",
+                "seat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "things-2",
+          "title": "Tree, door, house",
+          "words": [
+            {
+              "cm": "muti",
+              "en": "tree",
+              "pl": "miti",
+              "cls": "3/4",
+              "comm": "Ishaka",
+              "kw": [
+                "tree",
+                "wood",
+                "stick"
+              ]
+            },
+            {
+              "cm": "mlaango",
+              "en": "door",
+              "pl": "milaango",
+              "cls": "3/4",
+              "comm": "Mnaango",
+              "kw": [
+                "door",
+                "gate"
+              ]
+            },
+            {
+              "cm": "nuumba",
+              "en": "house",
+              "cls": "9/10",
+              "comm": "Nuumbah",
+              "kw": [
+                "house",
+                "home"
+              ],
+              "note": "Class 9/10 nouns look the same in the singular and plural."
+            }
+          ]
+        }
+      ],
+      "hint": "Things: chi- → zi- (chiintʰu → ziintʰu); m-/mu- → mi- (muti → miti).",
+      "teach": [
+        {
+          "text": "Class 7/8 has chi- for one and zi- for many: chiintʰu → ziintʰu (thing → things), chibuuku → zibuuku (book → books).",
+          "examples": [
+            [
+              "Sizí zibuukú",
+              "Here are the books."
+            ],
+            [
+              "Zamaani ziintʰu ziwaliko rakhiisi",
+              "In olden times things were cheap."
+            ]
+          ]
+        },
+        {
+          "text": "Class 3/4 has m- or mu- for one and mi- for many: muti → miti (tree → trees), mlaango → milaango (door → doors).",
+          "examples": [
+            [
+              "Miti yaakopi",
+              "Where are the trees?"
+            ],
+            [
+              "Waana wakomelelene milaango",
+              "The children locked doors for one another."
+            ]
+          ]
+        },
+        {
+          "text": "Nuumba (house) is class 9/10: the same word for one house or many.",
+          "examples": [
+            [
+              "kama nuumba izivundoowa",
+              "if the houses are destroyed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "this-is",
+      "title": "This is…",
+      "tip": "Ni means 'is' or 'are' and links two words: Nuumba ni nuumbaye (the house is her house). 'This' comes after the noun and agrees with it: nuumba iyi (this house), chiti ichi (this chair), muuntʰu uyu (this person).",
+      "lessons": [
+        {
+          "id": "this-1",
+          "title": "Is, this",
+          "words": [
+            {
+              "cm": "ni",
+              "en": "is, are",
+              "kw": [
+                "is",
+                "are",
+                "am",
+                "it's"
+              ],
+              "page": 965
+            },
+            {
+              "cm": "iyi",
+              "en": "this (house, goat…)",
+              "comm": "Iyi",
+              "kw": [
+                "this"
+              ]
+            },
+            {
+              "cm": "ichi",
+              "en": "this (chi- things)",
+              "kw": [
+                "this"
+              ]
+            },
+            {
+              "cm": "uyu",
+              "en": "this (person, tree…)",
+              "comm": "Uyu",
+              "kw": [
+                "this"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "this-2",
+          "title": "Here and there",
+          "words": [
+            {
+              "cm": "apa",
+              "en": "here",
+              "comm": "Apa",
+              "kw": [
+                "here"
+              ]
+            },
+            {
+              "cm": "apo",
+              "en": "there, then",
+              "kw": [
+                "there",
+                "then"
+              ]
+            },
+            {
+              "cm": "ije",
+              "en": "that",
+              "comm": "Ije",
+              "kw": [
+                "that"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "'This' comes after the noun and matches its class: nuumba iyi, chiti ichi, muuntʰu uyu.",
+      "teach": [
+        {
+          "text": "Ni links two things, like 'is' or 'are'. There's no word for 'a' or 'the'.",
+          "examples": [
+            [
+              "Apa ni suura",
+              "It is good here."
+            ],
+            [
+              "Muke uyu ni mweema",
+              "This woman is good."
+            ]
+          ]
+        },
+        {
+          "text": "'This' goes after the noun and matches its class: iyi for nuumba-type nouns, ichi for chi- nouns, uyu for people and m- nouns.",
+          "examples": [
+            [
+              "nuumba iyi ni kharaabu",
+              "this house is in ruins, is dilapidated"
+            ],
+            [
+              "Chiti ichi chivundishile",
+              "This chair is broken."
+            ],
+            [
+              "Muuntʰu uyu waliko chigulu",
+              "This man was without one leg."
+            ]
+          ]
+        },
+        {
+          "text": "Apa is 'here', apo is 'there' (or 'then'), ije is 'that'.",
+          "examples": [
+            [
+              "Ikopa ije ni ikulu",
+              "That cup is large."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Family",
+      "tip": "Some family words already mean 'my': baaba is 'my father' and daada is 'my grandmother'. The words for brothers and sisters depend on who is speaking.",
+      "lessons": [
+        {
+          "id": "family-1",
+          "title": "Parents",
+          "words": [
+            {
+              "cm": "maama",
+              "en": "mother",
+              "comm": "Maama",
+              "kw": [
+                "mother",
+                "mom"
+              ]
+            },
+            {
+              "cm": "baaba",
+              "en": "(my) father",
+              "comm": "Baaba",
+              "kw": [
+                "father",
+                "dad"
+              ]
+            },
+            {
+              "cm": "daada",
+              "en": "(my) grandmother",
+              "comm": "Daadah",
+              "kw": [
+                "grandmother"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "family-2",
+          "title": "Brothers and sisters",
+          "words": [
+            {
+              "cm": "baaya",
+              "en": "(my) older sister",
+              "note": "Said by a girl or woman about her older sister.",
+              "kw": [
+                "sister"
+              ]
+            },
+            {
+              "cm": "mbuja",
+              "en": "sister (of a boy)",
+              "comm": "Mbujá",
+              "note": "Said by a boy or man about his sister.",
+              "kw": [
+                "sister"
+              ]
+            },
+            {
+              "cm": "mkula",
+              "en": "(my) elder brother",
+              "note": "Said by a boy or man about his elder brother.",
+              "kw": [
+                "brother"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "baaba, daada, baaya and mkula already mean 'my …'.",
+      "teach": [
+        {
+          "text": "Several family words already include 'my': baaba is 'my father', daada 'my grandmother', baaya 'my older sister'.",
+          "examples": [
+            [
+              "Baaba chimshika mwaana mkono",
+              "Father held the child by the hand."
+            ],
+            [
+              "Daadá tumbile mashkilo",
+              "My grandmother pierced her ears."
+            ]
+          ]
+        },
+        {
+          "text": "Brother and sister words depend on who is speaking: a girl says baaya for her older sister; a boy says mbuja for his sister and mkula for his elder brother.",
+          "examples": [
+            [
+              "Mbujá chihaba ntʰakuloloowa",
+              "My younger sister is not married."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linking",
+      "title": "Of, and, in",
+      "tip": "Of agrees with the thing owned: ya for n-class things (nuumba ya sultaani, the sultan's house), wa for people, cha for chi- things, za for plurals. Karka means 'in' and ka means 'with' or 'to'.",
+      "lessons": [
+        {
+          "id": "linking-1",
+          "title": "Of",
+          "words": [
+            {
+              "cm": "ya",
+              "en": "of (n-class)",
+              "comm": "Ya",
+              "kw": [
+                "of",
+                "'s"
+              ]
+            },
+            {
+              "cm": "wa",
+              "en": "of (people)",
+              "kw": [
+                "of",
+                "'s"
+              ],
+              "page": 1547
+            },
+            {
+              "cm": "cha",
+              "en": "of (chi- things)",
+              "kw": [
+                "of",
+                "'s"
+              ]
+            },
+            {
+              "cm": "za",
+              "en": "of (plurals)",
+              "kw": [
+                "of",
+                "'s"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "linking-2",
+          "title": "In, with",
+          "words": [
+            {
+              "cm": "karka",
+              "en": "in, from, among",
+              "kw": [
+                "in",
+                "from",
+                "among",
+                "inside"
+              ]
+            },
+            {
+              "cm": "ka",
+              "en": "with, to, by",
+              "kw": [
+                "with",
+                "to",
+                "by",
+                "for"
+              ]
+            },
+            {
+              "cm": "kama",
+              "en": "like, as",
+              "kw": [
+                "like",
+                "as",
+                "if"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "'Of' matches the thing owned: ya (n-nouns), wa (people, m- nouns), cha (chi- nouns), za (plurals).",
+      "teach": [
+        {
+          "text": "'Of' goes between two nouns, and it agrees with the first one (the thing owned).",
+          "examples": [
+            [
+              "Chimera nuumba ya sultaani",
+              "He looked for the house of the sultan."
+            ],
+            [
+              "Uyu ni mulku wa sultaani",
+              "This is the property of the sultan."
+            ]
+          ]
+        },
+        {
+          "text": "ya after n-class nouns (nuumba ya…), wa after people and m- nouns (mweenza wa…), cha after chi- nouns (chiti cha…), za after plurals (ndruti za…).",
+          "examples": [
+            [
+              "choloko cha nuumba",
+              "window of a house"
+            ],
+            [
+              "ndruti za Ali",
+              "Ali’s sticks"
+            ]
+          ]
+        },
+        {
+          "text": "Karka means 'in' or 'among'; ka means 'with', 'to' or 'by'.",
+          "examples": [
+            [
+              "Waantʰu karka muuyi wachiwa ni lamnaa mbili",
+              "People in the town were divided into two groups."
+            ],
+            [
+              "Shpelekowa ka sultaani",
+              "She was taken to the sultan."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "title": "My, your, his",
+      "tip": "'My' and 'his/her' often fuse onto the noun: mwaanawa (my child), mwaanawe (his or her child), mweenzawa (my friend), mukeewe (his wife), nuumbaye (her house). Before a chi- thing you can also say chaako (yours).",
+      "lessons": [
+        {
+          "id": "mine-1",
+          "title": "My child, my friend",
+          "words": [
+            {
+              "cm": "mwaanawa",
+              "en": "my child",
+              "kw": [
+                "my child",
+                "my son",
+                "my daughter"
+              ]
+            },
+            {
+              "cm": "mwaanawe",
+              "en": "his/her child",
+              "kw": [
+                "his child",
+                "her child",
+                "his son",
+                "her son",
+                "his daughter",
+                "her daughter"
+              ]
+            },
+            {
+              "cm": "mweenzawa",
+              "en": "my friend",
+              "kw": [
+                "my friend"
+              ]
+            },
+            {
+              "cm": "mweenzawe",
+              "en": "his/her friend",
+              "kw": [
+                "his friend",
+                "her friend"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mine-2",
+          "title": "His wife, her house",
+          "words": [
+            {
+              "cm": "mukeewe",
+              "en": "his wife",
+              "kw": [
+                "his wife"
+              ]
+            },
+            {
+              "cm": "mukeewa",
+              "en": "my wife",
+              "kw": [
+                "my wife"
+              ]
+            },
+            {
+              "cm": "nuumbaye",
+              "en": "his/her house",
+              "kw": [
+                "his house",
+                "her house"
+              ]
+            },
+            {
+              "cm": "chaako",
+              "en": "yours (chi- thing)",
+              "kw": [
+                "your"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "'My' fuses onto the noun: -wa/-a (my), -we/-e (his, her).",
+      "teach": [
+        {
+          "text": "'My' and 'his/her' often stick to the end of the noun: mwaana → mwaanawa (my child), mwaanawe (his or her child).",
+          "examples": [
+            [
+              "Nnamnusuha mwaanawá",
+              "I am advising my son."
+            ],
+            [
+              "Apo zamaani waliko sultaani na mwaanawé",
+              "Once upon a time there was a sultan and his son."
+            ]
+          ]
+        },
+        {
+          "text": "It works the same with other people words: mweenzawa (my friend), mukeewe (his wife), mukeewa (my wife).",
+          "examples": [
+            [
+              "Kalentʰe na mukeewe apo",
+              "He stayed with his wife there."
+            ]
+          ]
+        },
+        {
+          "text": "Things take it too: nuumbaye (his/her house).",
+          "examples": [
+            [
+              "Hasani nakuguura nuumbaye",
+              "Hasani is moving from his house."
+            ]
+          ]
+        }
       ]
     },
     {
       "id": "food",
       "title": "Food and drink",
-      "tip": "Verbs are listed with ku- (to): kuja (to eat), kuna (to drink). Nouns in class 7/8 start with ch- in the singular and z- in the plural: chaayi (tea), zaayi (teas).",
+      "tip": "Verbs are listed with ku- (to): kuja (to eat), kuna (to drink). Nama is meat and mpuunga is rice.",
       "lessons": [
         {
           "id": "food-1",
           "title": "Drinks",
           "words": [
             {
-              "hw": "maayi",
               "cm": "maayi",
-              "en": "water"
-            },
-            {
-              "hw": "ch-aayi (z-)",
-              "cm": "chaayi",
-              "pl": "zaayi",
-              "en": "tea",
-              "cls": "7/8"
-            },
-            {
-              "hw": "ku-na",
-              "cm": "kuna",
-              "en": "to drink",
+              "en": "water",
+              "comm": "Maayi",
               "kw": [
-                "drink",
-                "drank"
+                "water"
               ]
             },
             {
-              "hw": "ni",
-              "cm": "ni",
-              "en": "is, are",
+              "cm": "chaayi",
+              "en": "tea",
+              "comm": "Chaayi",
+              "cls": "7/8",
               "kw": [
-                "is",
-                "are"
+                "tea"
+              ]
+            },
+            {
+              "cm": "kuna",
+              "en": "to drink",
+              "kw": [
+                "drink"
               ]
             }
           ]
@@ -405,10 +1090,26 @@
           "title": "Eating",
           "words": [
             {
-              "hw": "m-kate (mi-)",
+              "cm": "kuja",
+              "en": "to eat; food",
+              "comm": "Já",
+              "kw": [
+                "eat",
+                "food"
+              ]
+            },
+            {
+              "cm": "nama",
+              "en": "meat",
+              "comm": "Nama",
+              "kw": [
+                "meat"
+              ]
+            },
+            {
               "cm": "mkate",
-              "pl": "mikate",
               "en": "bread, cake",
+              "pl": "mikate",
               "cls": "3/4",
               "kw": [
                 "bread",
@@ -416,83 +1117,745 @@
               ]
             },
             {
-              "hw": "rooti",
-              "cm": "rooti",
-              "en": "wheat bread",
+              "cm": "mpuunga",
+              "en": "rice",
               "kw": [
-                "bread"
-              ]
-            },
-            {
-              "hw": "ku-ja",
-              "cm": "kuja",
-              "en": "to eat",
-              "kw": [
-                "eat",
-                "food",
-                "ate"
-              ]
-            },
-            {
-              "hw": "ch-aakuja (z-)",
-              "cm": "chaakuja",
-              "en": "food",
-              "kw": [
-                "food"
+                "rice"
               ]
             }
-          ],
-          "pin": [
-            "kuja rooti"
+          ]
+        }
+      ],
+      "hint": "Verbs start with ku-: kuja (to eat), kuna (to drink).",
+      "teach": [
+        {
+          "text": "The dictionary form of a verb starts with ku- (to): kuja 'to eat', kuna 'to drink'. Kuja is also the word for 'food'.",
+          "examples": [
+            [
+              "kuja rooti",
+              "to eat bread"
+            ]
+          ]
+        },
+        {
+          "text": "Nouns follow the same classes as before: mkate (bread) → mikate (cakes), like muti → miti.",
+          "examples": [
+            [
+              "Omari huja mpuunga",
+              "Omari eats rice."
+            ]
           ]
         }
       ]
     },
     {
-      "id": "home",
-      "title": "At home",
-      "tip": "Most everyday things are class 9/10, where singular and plural look the same: nuumba is 'house' or 'houses'. Place words like karka (in) and ndrani ya (inside) come before the noun.",
+      "id": "places",
+      "title": "At home and in town",
+      "tip": "Add -ni to a place to mean 'at' or 'in': nuumba (house) becomes numbaani (at home), muuyi (town) becomes muyiini (in town). Notice the long vowel moves to the new ending.",
       "lessons": [
         {
-          "id": "home-1",
-          "title": "The house",
+          "id": "places-1",
+          "title": "Home and town",
           "words": [
             {
-              "hw": "nuumba",
-              "cm": "nuumba",
-              "en": "house",
-              "cls": "9/10"
-            },
-            {
-              "hw": "karka",
-              "cm": "karka",
-              "en": "in",
+              "cm": "numbaani",
+              "en": "at home, in the house",
               "kw": [
-                "in"
+                "home",
+                "house"
               ]
             },
             {
-              "hw": "m-laango (mi-)",
-              "cm": "mlaango",
-              "pl": "milaango",
-              "en": "door",
-              "cls": "3/4"
+              "cm": "muuyi",
+              "en": "town",
+              "kw": [
+                "town",
+                "city"
+              ]
             },
             {
-              "hw": "leelo",
+              "cm": "muyiini",
+              "en": "in town",
+              "kw": [
+                "town",
+                "city"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "places-2",
+          "title": "Around Brava",
+          "words": [
+            {
+              "cm": "skoola",
+              "en": "school",
+              "comm": "Skoola",
+              "kw": [
+                "school"
+              ]
+            },
+            {
+              "cm": "bahari",
+              "en": "sea",
+              "comm": "Bahari",
+              "kw": [
+                "sea",
+                "ocean"
+              ]
+            },
+            {
+              "cm": "wowi",
+              "en": "river",
+              "comm": "Wowi",
+              "kw": [
+                "river"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "Add -ni for 'at' or 'in': nuumba → numbaani, muuyi → muyiini.",
+      "teach": [
+        {
+          "text": "Add -ni to a place to say 'at' or 'in'. The long vowel moves to the new ending: nuumba → numbaani (at home), muuyi → muyiini (in town).",
+          "examples": [
+            [
+              "Niko numbaaní",
+              "I am at home."
+            ],
+            [
+              "Skoola yiko muyiini",
+              "The school is in town."
+            ]
+          ]
+        },
+        {
+          "text": "Negative: Simo numbaani, 'I am not at home'.",
+          "examples": [
+            [
+              "Simo numbaani",
+              "I am not at home."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "title": "Animals",
+      "tip": "Most animal names are class 9/10, so the same word means one or many: ngoombe is 'cow' or 'cows'.",
+      "lessons": [
+        {
+          "id": "animals-1",
+          "title": "On the farm",
+          "words": [
+            {
+              "cm": "ngoombe",
+              "en": "cow",
+              "comm": "Ngoombe",
+              "kw": [
+                "cow",
+                "cattle"
+              ]
+            },
+            {
+              "cm": "mbuzi",
+              "en": "goat",
+              "kw": [
+                "goat"
+              ]
+            },
+            {
+              "cm": "mpʰaka",
+              "en": "cat",
+              "comm": "Mpaka",
+              "kw": [
+                "cat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "animals-2",
+          "title": "In the wild",
+          "words": [
+            {
+              "cm": "siimba",
+              "en": "lion",
+              "comm": "Simbah",
+              "kw": [
+                "lion"
+              ]
+            },
+            {
+              "cm": "nfuye",
+              "en": "monkey",
+              "kw": [
+                "monkey"
+              ]
+            },
+            {
+              "cm": "nyunyi",
+              "en": "bird",
+              "kw": [
+                "bird"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "Most animals are class 9/10: one word for one or many.",
+      "teach": [
+        {
+          "text": "Most animal words are the same for one or many: ngoombe is 'cow' or 'cows', mbuzi 'goat' or 'goats'.",
+          "examples": [
+            [
+              "Mpʰisi hujaa mbuzi na ngoombé",
+              "Hyenas eat goats and cows."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "The body",
+      "tip": "Body parts use several classes: chita/zita (head), mkono/mikono (hand), ito/maato (eye).",
+      "lessons": [
+        {
+          "id": "body-1",
+          "title": "Head, hand, eye",
+          "words": [
+            {
+              "cm": "chita",
+              "en": "head",
+              "pl": "zita",
+              "cls": "7/8",
+              "comm": "Chita",
+              "kw": [
+                "head"
+              ]
+            },
+            {
+              "cm": "mkono",
+              "en": "hand, arm",
+              "pl": "mikono",
+              "cls": "3/4",
+              "comm": "Mkono",
+              "kw": [
+                "hand",
+                "arm"
+              ]
+            },
+            {
+              "cm": "ito",
+              "en": "eye",
+              "pl": "maato",
+              "cls": "5/6",
+              "comm": "Itoh",
+              "commPl": "Maatoh",
+              "kw": [
+                "eye"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "chita → zita, mkono → mikono, ito → maato.",
+      "teach": [
+        {
+          "text": "Body parts use the classes you know: chita → zita (head, heads), mkono → mikono (hand, hands). Ito (eye) is class 5/6: i- for one, ma- for many (maato).",
+          "examples": [
+            [
+              "Baaba chimshika mwaana mkono",
+              "Father held the child by the hand."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "Days and time",
+      "tip": "Sku means day (a 24-hour day); fijiri is morning and masku is evening or night. Leelo is today.",
+      "lessons": [
+        {
+          "id": "time-1",
+          "title": "Today and tomorrow",
+          "words": [
+            {
               "cm": "leelo",
               "en": "today",
+              "comm": "Ŕeeŕo",
               "kw": [
                 "today",
                 "now"
               ]
+            },
+            {
+              "cm": "sku",
+              "en": "day, days",
+              "comm": "Sku",
+              "kw": [
+                "day"
+              ]
+            },
+            {
+              "cm": "fijiri",
+              "en": "morning",
+              "comm": "Fijiri",
+              "kw": [
+                "morning"
+              ]
+            },
+            {
+              "cm": "masku",
+              "en": "evening, night",
+              "comm": "Masku",
+              "kw": [
+                "evening",
+                "night"
+              ]
             }
-          ],
-          "pin": [
-            "karka nuumba"
+          ]
+        }
+      ],
+      "hint": "Time words usually come first or last: Leelo …, sku mooyi (one day).",
+      "teach": [
+        {
+          "text": "Sku is a 24-hour day. Fijiri is morning, masku evening or night, leelo today.",
+          "examples": [
+            [
+              "sku mooyi",
+              "one day"
+            ],
+            [
+              "Leelo ni jimaa nne",
+              "Today is Tuesday."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "title": "Doing things",
+      "tip": "The basic verb form starts with ku- or kh- (to): keendra (to go) is an exception. You'll learn the 'now' and 'past' forms in the next units.",
+      "lessons": [
+        {
+          "id": "verbs-1",
+          "title": "Go, want, know",
+          "words": [
+            {
+              "cm": "keendra",
+              "en": "to go",
+              "comm": "Endra",
+              "kw": [
+                "go",
+                "going"
+              ]
+            },
+            {
+              "cm": "khsuula",
+              "en": "to want",
+              "comm": "Khsuula",
+              "kw": [
+                "want",
+                "need"
+              ]
+            },
+            {
+              "cm": "kiiwa",
+              "en": "to know",
+              "comm": "Kiiwa",
+              "kw": [
+                "know"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "verbs-2",
+          "title": "Buy, sleep, say",
+          "words": [
+            {
+              "cm": "kuula",
+              "en": "to buy",
+              "comm": "Uŕa",
+              "kw": [
+                "buy"
+              ]
+            },
+            {
+              "cm": "kulaala",
+              "en": "to sleep, lie down",
+              "comm": "Ŕaaŕa",
+              "kw": [
+                "sleep",
+                "lie"
+              ]
+            },
+            {
+              "cm": "kuhada",
+              "en": "to say",
+              "comm": "Hada",
+              "kw": [
+                "say",
+                "said"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "The basic verb form starts with ku- or kh-; keendra (to go) is special.",
+      "teach": [
+        {
+          "text": "Verbs are listed with ku- or kh- (to): khsuula (to want), kiiwa (to know), kuula (to buy), kulaala (to sleep). Keendra (to go) has no ku-.",
+          "examples": [
+            [
+              "kudega muyiini",
+              "to reside, live in town"
+            ]
+          ]
+        },
+        {
+          "text": "Two verbs in a row: the second keeps its 'to' form, as in English.",
+          "examples": [
+            [
+              "Waana wapatene keendra",
+              "The children agreed to go."
+            ],
+            [
+              "Ye nakhsuula kumjaariba",
+              "He wants to test him."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "now",
+      "title": "Happening now",
+      "tip": "na- before a verb means it is happening now: nakuja (he is eating), nakuna (he is drinking), nakhsuula (I want, he wants). hu- means it usually happens: huuza (he sells), hujaa (they eat).",
+      "lessons": [
+        {
+          "id": "now-1",
+          "title": "Is eating, wants",
+          "words": [
+            {
+              "cm": "nakuja",
+              "en": "is eating",
+              "kw": [
+                "eating"
+              ]
+            },
+            {
+              "cm": "nakuna",
+              "en": "is drinking",
+              "kw": [
+                "drinking"
+              ]
+            },
+            {
+              "cm": "nakhsuula",
+              "en": "want(s)",
+              "kw": [
+                "want"
+              ]
+            },
+            {
+              "cm": "nakeendra",
+              "en": "is going",
+              "kw": [
+                "going",
+                "go"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "now-2",
+          "title": "Every day",
+          "words": [
+            {
+              "cm": "hujaa",
+              "en": "(they) eat",
+              "kw": [
+                "eat"
+              ]
+            },
+            {
+              "cm": "huuza",
+              "en": "(he) sells",
+              "kw": [
+                "sell"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "na- = happening now (nakuja, is eating); hu- = usually (huja, eats).",
+      "teach": [
+        {
+          "text": "na- in front of the verb means it's happening now: nakuja (is eating), nakuna (is drinking).",
+          "examples": [
+            [
+              "Nakuja maduulu",
+              "He is eating maduulu fruit."
+            ],
+            [
+              "Nakuna mtuzi",
+              "He is drinking (=eating) soup."
+            ]
+          ]
+        },
+        {
+          "text": "Nakhsuula (want) uses the same na-: Nakhsuulá khpasa peesá, 'I want to borrow money'.",
+          "examples": [
+            [
+              "Nakhsuulá khpasa peesá",
+              "I want to borrow money."
+            ]
+          ]
+        },
+        {
+          "text": "hu- means something usually or always happens: huja (eats), huuza (sells).",
+          "examples": [
+            [
+              "Omari huja mpuunga",
+              "Omari eats rice."
+            ],
+            [
+              "Huja kana ngeena",
+              "He eats like a crocodile."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past",
+      "title": "Things that happened",
+      "tip": "The perfect ends in -ile or -eele: jiile (ate), oloshele (went), nuzile (I bought), rudiile (returned). Ntʰ- in front makes it negative: ntʰaakuja (did not eat).",
+      "lessons": [
+        {
+          "id": "past-1",
+          "title": "Ate, went, bought",
+          "words": [
+            {
+              "cm": "jiile",
+              "en": "ate, has eaten",
+              "kw": [
+                "eat",
+                "ate",
+                "eaten"
+              ]
+            },
+            {
+              "cm": "oloshele",
+              "en": "went, has gone",
+              "kw": [
+                "went",
+                "go",
+                "gone"
+              ]
+            },
+            {
+              "cm": "nuzile",
+              "en": "I bought",
+              "kw": [
+                "bought"
+              ]
+            },
+            {
+              "cm": "rudiile",
+              "en": "returned",
+              "kw": [
+                "return",
+                "came back"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "past-2",
+          "title": "Not and don't",
+          "words": [
+            {
+              "cm": "ntʰaakuja",
+              "en": "did not eat",
+              "kw": [
+                "not eat",
+                "not eaten"
+              ]
+            },
+            {
+              "cm": "siisi",
+              "en": "I don't know",
+              "kw": [
+                "know"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "Past ends in -ile/-eele (jiile, nuzile); ntʰ- or si- in front means 'not'.",
+      "teach": [
+        {
+          "text": "The past (perfect) ends in -ile or -eele: jiile (ate), oloshele (went), nuzile (I bought), rudiile (returned).",
+          "examples": [
+            [
+              "Mwaana jiile",
+              "The boy ate."
+            ],
+            [
+              "Nuzile chibuukú",
+              "I bought a book."
+            ]
+          ]
+        },
+        {
+          "text": "ntʰ- in front makes a past verb negative: ntʰaakuja 'did not eat'.",
+          "examples": [
+            [
+              "Ye ntʰaakuja",
+              "He did not eat."
+            ],
+            [
+              "Ntʰaasá skuja",
+              "I haven’t eaten yet."
+            ]
+          ]
+        },
+        {
+          "text": "si- makes 'I don't': siji (I don't eat), sini (I don't drink), siisi (I don't know).",
+          "examples": [
+            [
+              "Siji",
+              "I do not eat."
+            ],
+            [
+              "Siisi chiintʰu",
+              "I do not know anything."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions",
+      "tip": "Question words usually come after what they ask about: Naani iló? (Who came?), Nama yiikopi? (Where is the meat?), Hadafuyo nini? (What is your goal?).",
+      "lessons": [
+        {
+          "id": "questions-1",
+          "title": "Who, what, where",
+          "words": [
+            {
+              "cm": "naani",
+              "en": "who?",
+              "comm": "Naani",
+              "kw": [
+                "who"
+              ]
+            },
+            {
+              "cm": "nini",
+              "en": "what?",
+              "kw": [
+                "what"
+              ]
+            },
+            {
+              "cm": "yiikopi",
+              "en": "where is it?",
+              "comm": "Yikopi",
+              "kw": [
+                "where"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "questions-2",
+          "title": "Which, how many",
+          "words": [
+            {
+              "cm": "gani",
+              "en": "which?",
+              "kw": [
+                "which",
+                "what"
+              ]
+            },
+            {
+              "cm": "kamu",
+              "en": "how many? how much?",
+              "kw": [
+                "how many",
+                "how much",
+                "what time"
+              ]
+            }
+          ]
+        }
+      ],
+      "hint": "Question words usually come at the end: Naani iló? Hadafuyo nini?",
+      "teach": [
+        {
+          "text": "Question words often come last: Hadafuyo nini? (Your goal is what?), Nama yiikopi? (The meat is where?).",
+          "examples": [
+            [
+              "Hadafuyo nini",
+              "What is your goal?"
+            ],
+            [
+              "Nama yiikopi",
+              "Where is the meat at?"
+            ]
+          ]
+        },
+        {
+          "text": "Naani is 'who', gani is 'which' or 'what kind', kamu is 'how many' or 'how much'.",
+          "examples": [
+            [
+              "Naani iló",
+              "Who came?"
+            ],
+            [
+              "Be’i gani",
+              "What’s the price?"
+            ],
+            [
+              "Wantʰuu kamu wa’iló",
+              "How many people came?"
+            ]
           ]
         }
       ]
     }
+  ],
+  "spelling": [
+    [
+      "Long vowels are written twice",
+      "nuumba (house), mooyi (one). Say the doubled vowel longer."
+    ],
+    [
+      "ʰ marks a breathy sound",
+      "muuntʰu (person), mpʰaka (cat). The community spelling writes muntru and mpaka instead."
+    ],
+    [
+      "ch, sh, kh, dh",
+      "ch as in church, sh as in ship, kh like a soft k in the throat (khabari), dh or ð like th in this."
+    ],
+    [
+      "Accents show pitch",
+      "Kisseberth marks a high pitch on some vowels: nakhsuulá. You can ignore accents when typing."
+    ],
+    [
+      "Two spellings",
+      "Word cards show Kisseberth's dictionary spelling first and the community spelling underneath. You can type either one."
+    ]
   ]
 }

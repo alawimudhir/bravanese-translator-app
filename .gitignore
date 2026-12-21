@@ -39,3 +39,4 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+lexicon-2019.txt

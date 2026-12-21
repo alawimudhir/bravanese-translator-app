@@ -11,6 +11,7 @@ import { colors, radius } from '../lib/theme';
 export default function Home() {
   const { progress, ready } = useProgress();
   const [tipFor, setTipFor] = useState<string | null>(null);
+  const [showSpelling, setShowSpelling] = useState(false);
   const done = (id: string) => (progress.completed[id] ?? 0) > 0;
   const firstOpen = allLessons.findIndex((l) => !done(l.id));
   const practiceReady = Object.keys(progress.words).length >= 4;
@@ -30,6 +31,23 @@ export default function Home() {
         </View>
       </View>
       <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 48 }}>
+        <Button label="Translator" tone="plain" onPress={() => router.push('/translate')} style={{ marginBottom: 12 }} />
+        {course.spelling?.length ? (
+          <Card style={{ marginBottom: 16 }}>
+            <Pressable accessibilityRole="button" onPress={() => setShowSpelling(!showSpelling)} style={styles.spellHead}>
+              <Text style={styles.spellTitle}>How Chimini is written</Text>
+              <Text style={styles.spellToggle}>{showSpelling ? 'Hide' : 'Read first'}</Text>
+            </Pressable>
+            {showSpelling
+              ? course.spelling.map(([title, body]) => (
+                  <View key={title} style={{ marginTop: 12 }}>
+                    <Text style={styles.spellRule}>{title}</Text>
+                    <Text style={styles.tip}>{body}</Text>
+                  </View>
+                ))
+              : null}
+          </Card>
+        ) : null}
         {practiceReady ? (
           <Button label="Practise weak words" tone="sand" onPress={() => router.push('/lesson/practice')} style={{ marginBottom: 20 }} />
         ) : null}
@@ -47,6 +65,16 @@ export default function Home() {
             {tipFor === unit.id ? (
               <Card style={{ marginBottom: 12 }}>
                 <Text style={styles.tip}>{unit.tip}</Text>
+                {(unit.teach ?? []).map((p, i) => (
+                  <View key={i} style={{ marginTop: 12 }}>
+                    <Text style={styles.tip}>{p.text}</Text>
+                    {p.examples.map(([cm, en]) => (
+                      <Text key={cm} style={styles.tipExample}>
+                        <Text style={{ fontWeight: '800', color: colors.seaDark }}>{cm}</Text> · {en}
+                      </Text>
+                    ))}
+                  </View>
+                ))}
               </Card>
             ) : null}
             {unit.lessons.map((lesson) => {
@@ -109,6 +137,11 @@ const styles = StyleSheet.create({
   tipBtn: { borderWidth: 2, borderColor: '#CDEBEE', borderRadius: 12, paddingVertical: 6, paddingHorizontal: 12 },
   tipBtnText: { color: '#fff', fontWeight: '800' },
   tip: { fontSize: 16, lineHeight: 23, color: colors.ink },
+  tipExample: { fontSize: 15, color: colors.muted, marginTop: 4, paddingLeft: 10 },
+  spellHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  spellTitle: { fontSize: 18, fontWeight: '800', color: colors.ink },
+  spellToggle: { fontSize: 15, fontWeight: '800', color: colors.sea },
+  spellRule: { fontSize: 16, fontWeight: '800', color: colors.seaDark, marginBottom: 2 },
   lesson: {
     flexDirection: 'row',
     alignItems: 'center',

@@ -6,6 +6,8 @@ export type Word = {
   ascii: string;
   pl?: string;
   plAscii?: string;
+  comm?: string; // community spelling, where the community word list has the word
+  commPl?: string;
   cls?: string;
   note?: string;
   kw?: string[];
@@ -20,12 +22,26 @@ export type Lesson = {
   words: Word[];
   sentences: Sentence[];
   replies?: [string, string][];
+  gaps?: Gap[];
 };
 
-export type Unit = { id: string; title: string; tip: string; lessons: Lesson[] };
+/** A sentence from the dictionary with one just-learned word blanked out. */
+export type Gap = {
+  words: string[];
+  gap: number; // index of the blanked word
+  answer: string;
+  wordAscii: string;
+  en: string;
+  hints: string[]; // meaning of each word, '' when unknown
+};
+
+export type TeachPoint = { text: string; examples: [string, string][] };
+
+export type Unit = { id: string; title: string; tip: string; hint?: string; teach?: TeachPoint[]; lessons: Lesson[] };
 
 export type Course = {
   course: { id: string; title: string; source: string };
+  spelling?: [string, string][];
   units: Unit[];
 };
 
