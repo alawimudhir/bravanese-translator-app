@@ -1,0 +1,26 @@
+{
+  "fine-tuned": {
+    "chrF++": 46.1,
+    "BLEU": 27.23,
+    "label": "fine-tuned",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 338
+  },
+  "swahili-base": {
+    "chrF++": 10.58,
+    "BLEU": 0.31,
+    "label": "swahili-base",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 463
+  },
+  "int8-onnx": {
+    "chrF++": 46.38,
+    "BLEU": 27.65,
+    "label": "int8-onnx",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 500
+  }
+}
