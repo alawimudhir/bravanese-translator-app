@@ -15,7 +15,7 @@
   ("Mi hupeenda chaakuja" -> "Mi hupeenda chakulaata").
 
 The dictionary is read from dictionary.json and nouns.json in the model folder
-(export.py puts them there).
+(export.py puts them there). Other scripts can use the Translator class.
 """
 import argparse
 import json
@@ -145,53 +145,74 @@ def with_stand_ins(text, best, direction, nouns, translate_one):
     return best
 
 
+class Translator:
+    """Dictionary-backed translation with an exported model folder."""
+
+    def __init__(self, folder, direction=None, use_dictionary=True, candidates=8):
+        self.folder = Path(folder)
+        self.direction = direction or ("en-cm" if self.folder.name.startswith("en-cm") else "cm-en")
+        dict_path = self.folder / "dictionary.json"
+        self.dic = Dictionary(dict_path, self.direction) if use_dictionary and dict_path.exists() else None
+        nouns_path = self.folder / "nouns.json"
+        self.nouns = (json.loads(nouns_path.read_text(encoding="utf-8"))
+                      if use_dictionary and nouns_path.exists() else None)
+        self.n = max(1, candidates)
+        self.model = None
+
+    def _load(self):
+        from optimum.onnxruntime import ORTModelForSeq2SeqLM
+        from transformers import AutoTokenizer
+
+        self.tok = AutoTokenizer.from_pretrained(self.folder)
+        self.model = ORTModelForSeq2SeqLM.from_pretrained(self.folder)
+        self.extra = {}
+        if self.model.config.model_type == "m2m_100":  # NLLB: language codes pick the direction
+            codes = {"cm": "swh_Latn", "en": "eng_Latn"}
+            src, tgt = self.direction.split("-")
+            self.tok.src_lang = codes[src]
+            self.extra["forced_bos_token_id"] = self.tok.convert_tokens_to_ids(codes[tgt])
+
+    def generate(self, src, k):
+        if self.model is None:
+            self._load()
+        out = self.model.generate(**self.tok([src], return_tensors="pt"), num_beams=k,
+                                  num_return_sequences=k, max_new_tokens=128, **self.extra)
+        return self.tok.batch_decode(out, skip_special_tokens=True)  # best model score first
+
+    def __call__(self, text):
+        """Returns (translation, dictionary hints, whether it came straight from the dictionary)."""
+        if self.dic and len(words(text)) <= 3:
+            found = self.dic.lookup(text)
+            if found:
+                return " / ".join(found), {}, True
+        candidates = self.generate(text, self.n)
+        hints = self.dic.word_hints(text) if self.dic else {}
+        best = candidates[0]
+        if hints:
+            coverage = [sum(uses(c, opts) for opts in hints.values()) for c in candidates]
+            best = candidates[max(range(len(candidates)), key=lambda i: (coverage[i], -i))]
+            if self.nouns:
+                best = with_stand_ins(text, best, self.direction, self.nouns,
+                                      lambda src: self.generate(src, 4)[0])
+        return best, hints, False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("model", help="model folder, e.g. en-cm-onnx")
     ap.add_argument("text", nargs="+")
     ap.add_argument("--direction", choices=["cm-en", "en-cm"],
-                    help="defaults to the folder name (cm-en... or en-cm...)")
-    ap.add_argument("--dictionary", help="defaults to <model>/dictionary.json")
+                    help="defaults to the folder name (cm-en... or en-cm...); required for the "
+                         "two-way NLLB model")
     ap.add_argument("--candidates", type=int, default=8)
     ap.add_argument("--no-dictionary", action="store_true")
     args = ap.parse_args()
 
-    folder = Path(args.model)
-    text = " ".join(args.text)
-    direction = args.direction or ("en-cm" if folder.name.startswith("en-cm") else "cm-en")
-    dict_path = Path(args.dictionary) if args.dictionary else folder / "dictionary.json"
-    dic = None if args.no_dictionary or not dict_path.exists() else Dictionary(dict_path, direction)
-
-    if dic and len(words(text)) <= 3:
-        found = dic.lookup(text)
-        if found:
-            print(" / ".join(found))
-            print("(from the dictionary)")
-            return
-
-    from optimum.onnxruntime import ORTModelForSeq2SeqLM
-    from transformers import AutoTokenizer
-
-    tok = AutoTokenizer.from_pretrained(folder)
-    model = ORTModelForSeq2SeqLM.from_pretrained(folder)
-    n = max(1, args.candidates)
-    def generate(src, k):
-        out = model.generate(**tok([src], return_tensors="pt"), num_beams=k, num_return_sequences=k,
-                             max_new_tokens=128)
-        return tok.batch_decode(out, skip_special_tokens=True)  # best model score first
-
-    candidates = generate(text, n)
-
-    hints = dic.word_hints(text) if dic else {}
-    best = candidates[0]
-    if hints:
-        coverage = [sum(uses(c, opts) for opts in hints.values()) for c in candidates]
-        best = candidates[max(range(n), key=lambda i: (coverage[i], -i))]
-        nouns_path = dict_path.parent / "nouns.json"
-        if nouns_path.exists():
-            nouns = json.loads(nouns_path.read_text(encoding="utf-8"))
-            best = with_stand_ins(text, best, direction, nouns, lambda src: generate(src, 4)[0])
+    translator = Translator(args.model, args.direction, not args.no_dictionary, args.candidates)
+    best, hints, from_dictionary = translator(" ".join(args.text))
     print(best)
+    if from_dictionary:
+        print("(from the dictionary)")
     for w, opts in hints.items():
         print(f"  {w}: {' / '.join(opts[:4])}")
 
