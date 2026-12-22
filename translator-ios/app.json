@@ -16,6 +16,7 @@
       }
     },
     "plugins": [
+      "./plugins/withOnnxRuntime",
       "expo-asset",
       "expo-status-bar",
       [
