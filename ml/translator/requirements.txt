@@ -6,3 +6,4 @@ sacrebleu
 optimum-onnx[onnxruntime]
 onnx
 onnxruntime
+nltk

@@ -51,6 +51,8 @@ def main():
     # optimum's loader also looks for the non-merged decoders; point it at the merged one.
     shutil.rmtree(fp32)
     write_dictionary(out / "dictionary.json")
+    if (HERE / "data" / "nouns.json").exists():
+        shutil.copy(HERE / "data" / "nouns.json", out / "nouns.json")
     total = sum(f.stat().st_size for f in out.iterdir()) / 1e6
     print(f"wrote {out} ({total:.0f} MB)")
 

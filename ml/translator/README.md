@@ -23,14 +23,20 @@ inflected words; BLEU counts matching words.
 |---|---|---|
 | Swahili model, before training | chrF++ 10.6, BLEU 0.3 | chrF++ 17.2, BLEU 0.2 |
 | Fine-tuned (v1) | chrF++ 46.1, BLEU 27.2 | chrF++ 46.8, BLEU 16.6 |
-| **+ dictionary top-up (v2, shipped)** | **chrF++ 46.0, BLEU 27.5** | **chrF++ 47.0, BLEU 16.5** |
+| + dictionary top-up (v2) | chrF++ 46.0, BLEU 27.5 | chrF++ 47.0, BLEU 16.5 |
+| **+ nouns in context, 2 more epochs (v3, shipped)** | **chrF++ 47.2, BLEU 28.5** | **chrF++ 47.5, BLEU 16.8** |
 
 Dictionary words the model alone translates exactly as the dictionary does (500 sampled
-headwords): Chimini → English 26.8% → 31.0% (glosses must match word for word, e.g.
-"kindness, generosity, pity"); English → Chimini 30.0% → 43.8%.
+headwords), v1 → v2 → v3: Chimini → English 26.8% → 31.0% → 39.8% (glosses must match
+word for word, e.g. "kindness, generosity, pity"); English → Chimini 30.0% → 43.8% → 52.2%.
 v2 continues v1 for one epoch with every dictionary word repeated twice in two letter
 cases (`--word-repeat 2`), so the model sees each word far more often without losing
-sentence quality. `translate.py` covers the rest with a dictionary lookup (below).
+sentence quality. v3 continues v2 for two epochs on all sentences plus
+`data/synthetic.tsv` from `augment.py`: 3,834 copies of real training sentences with one
+noun swapped for another dictionary noun of the same Chimini class (e.g. "Mi hupenda
+chaakuja / I like food" → "Mi hupenda chakulaata / I like chocolate"), so ~2,000 nouns
+that never appeared in a sentence get a context. `translate.py` covers the rest with a
+dictionary lookup (below).
 
 Speed with int8 ONNX on one desktop CPU core, beam search of 4: about 0.3–0.5 s per sentence.
 
@@ -72,9 +78,12 @@ python evaluate.py --direction cm-en
 python evaluate.py --direction en-cm
 python export.py --direction cm-en   # -> models/cm-en-onnx/
 python export.py --direction en-cm   # -> models/en-cm-onnx/
-# optional dictionary top-up (v2): continue from the v1 model
+# dictionary top-up (v2) and nouns in context (v3), continuing from v1
+python augment.py                    # -> data/synthetic.tsv, data/nouns.json
 python train.py --direction en-cm --base models/en-cm --out models/en-cm-v2 \
     --epochs 1 --lr 1e-4 --word-repeat 2 --save-last
+python train.py --direction en-cm --base models/en-cm-v2 --out models/en-cm-v3 \
+    --epochs 2 --lr 1e-4 --extra data/synthetic.tsv
 ```
 
 `train.py --base facebook/nllb-200-distilled-600M` trains a larger, likely better model
@@ -91,13 +100,16 @@ python translate.py models/cm-en-onnx "Mbwa mnumiiló"    # The dog bit him.
 dictionary when it has them, because a 75M-parameter model does not reliably memorize
 10,000 rare words. For sentences it asks the model for 8 candidates, picks the one that
 uses the most dictionary words for the input's words, and lists those dictionary words
-under the translation. `--no-dictionary` shows the model alone. The app should do the
+under the translation. If a noun's dictionary word is still missing, it swaps the noun for a
+common noun of the same class ("chocolate" → "food"), translates again and puts the
+dictionary word back ("Mi hupenda chaakuja" → "Mi hupenda chakulaata").
+`--no-dictionary` shows the model alone. The app should do the
 same: dictionary first, model for sentences.
 
 ## Running it on iPhone
 
 `export.py` writes an int8-quantized ONNX encoder and decoder plus the SentencePiece
-tokenizer files and the dictionary (`dictionary.json`). They run with [ONNX Runtime](https://onnxruntime.ai/docs/tutorials/mobile/)
+tokenizer files and the dictionary (`dictionary.json`, `nouns.json`). They run with [ONNX Runtime](https://onnxruntime.ai/docs/tutorials/mobile/)
 (`onnxruntime-react-native` in this Expo app, which needs a development build, or
 `onnxruntime-objc` in a native app). Decoding is a short loop: run the encoder once,
 then the decoder one token at a time, feeding back its past key/values, until `</s>`.

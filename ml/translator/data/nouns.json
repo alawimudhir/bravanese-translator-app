@@ -1,0 +1,7869 @@
+{
+"nouns": {
+"abandon": [
+"Trokomeza"
+],
+"abdomen": [
+"kalaasha"
+],
+"abdominal": [
+"Chinena"
+],
+"ability": [
+"Khadira"
+],
+"ablution": [
+"darawu"
+],
+"about": [
+"abari"
+],
+"above": [
+"Iŕuke"
+],
+"absence": [
+"Tozela",
+"Maghaneete",
+"ghiyaabu"
+],
+"academic": [
+"Masomo"
+],
+"accelerator": [
+"sheelara"
+],
+"access": [
+"Ndiŕa"
+],
+"accident": [
+"Ajaŕa",
+"inchidente"
+],
+"acid": [
+"Aachido"
+],
+"acre": [
+"eekari"
+],
+"active": [
+"Stabeene"
+],
+"actor": [
+"Atoore",
+"aktoore",
+"atoore"
+],
+"actress": [
+"Atiriisha"
+],
+"adam": [
+"Aadamu"
+],
+"add": [
+"Kabiŕa",
+"Ziidisha"
+],
+"address": [
+"Cinwaani"
+],
+"adjustment": [
+"Khtoosisha"
+],
+"adultery": [
+"zina"
+],
+"advertising": [
+"Ce'eLaani",
+"Da'Aaya"
+],
+"affair": [
+"afaari"
+],
+"affect": [
+"Athiri"
+],
+"affection": [
+"Mapeendo"
+],
+"africa": [
+"Aafrika"
+],
+"african": [
+"Afrikaano"
+],
+"afternoon": [
+"Shpindhi"
+],
+"against": [
+"ðiddi"
+],
+"age": [
+"Maaka"
+],
+"agency": [
+"wakaala"
+],
+"agina": [
+"farji"
+],
+"agreement": [
+"heshiisi",
+"mukaataba",
+"muwaafaqa"
+],
+"aid": [
+"Gargaara",
+"Masaaydo"
+],
+"ail": [
+"musmaari"
+],
+"air": [
+"Hawa",
+"aariya"
+],
+"airplane": [
+"Dayura",
+"dayuura",
+"eroplaano"
+],
+"airport": [
+"Aliportá",
+"Matará",
+"eraporto",
+"eraporta",
+"mataari"
+],
+"alarm": [
+"Kambalela"
+],
+"albino": [
+"awaayle"
+],
+"album": [
+"Albumu"
+],
+"alcohol": [
+"Aalkohola",
+"Khamrí",
+"aalkola"
+],
+"allah": [
+"allahu"
+],
+"alphabet": [
+"alfabeeta"
+],
+"alternative": [
+"Badiliye"
+],
+"alve": [
+"vaalvola"
+],
+"ambergris": [
+"ambari",
+"mbaazi"
+],
+"ame": [
+"ina"
+],
+"america": [
+"Ameerika"
+],
+"american": [
+"Americano",
+"Amerikaano"
+],
+"amount": [
+"Adadi",
+"Be'i"
+],
+"anchor": [
+"ngiisha"
+],
+"ancient": [
+"taariqi"
+],
+"and": [
+"pweeke"
+],
+"anger": [
+"Shtánná",
+"ghaðabu",
+"hasiira",
+"shtana"
+],
+"animal": [
+"Xayawaani",
+"daaba",
+"hayawaani"
+],
+"answer": [
+"Jiba",
+"Majibu"
+],
+"answered": [
+"ijaaba"
+],
+"ant": [
+"ntuungu"
+],
+"ants": [
+"Ntungu"
+],
+"anus": [
+"duburi"
+],
+"anxiety": [
+"Murugu",
+"Mashakha"
+],
+"apology": [
+"afisi"
+],
+"apple": [
+"Tufaaxa",
+"tufaaha"
+],
+"application": [
+"domanda"
+],
+"appointment": [
+"Balani"
+],
+"approach": [
+"Kumilila"
+],
+"approval": [
+"riðwaana"
+],
+"april": [
+"Epriile"
+],
+"apron": [
+"garambiyoole"
+],
+"arab": [
+"Maarabu",
+"mwaarabu"
+],
+"arabs": [
+"wamaanga"
+],
+"architect": [
+"Ingiñeeri"
+],
+"are": [
+"i",
+"Ni",
+"Jisiyi"
+],
+"area": [
+"Xaafá",
+"Haafá"
+],
+"arm": [
+"Mkono"
+],
+"arms": [
+"aarmi"
+],
+"army": [
+"Majheeshí",
+"jeeshi"
+],
+"arrogance": [
+"takaburi"
+],
+"arrow": [
+"filaari",
+"gamuuni",
+"ntale"
+],
+"arrowness": [
+"iriiri"
+],
+"ashes": [
+"Ivu",
+"ivu"
+],
+"asset": [
+"Maaŕi"
+],
+"assignment": [
+"Darrsi"
+],
+"astrologer": [
+"munajimu"
+],
+"ation": [
+"uma",
+"watani"
+],
+"atlantic": [
+"Atlasi"
+],
+"atmosphere": [
+"Haaŕi",
+"Haali"
+],
+"attack": [
+"hujuumu"
+],
+"attention": [
+"Ihtimaamu"
+],
+"attitude": [
+"Tabi'A",
+"Tabica"
+],
+"attorney": [
+"Abukaató"
+],
+"aubergine": [
+"Biringhaani"
+],
+"auctioneer": [
+"dalaali"
+],
+"audience": [
+"Hadhiira"
+],
+"aug": [
+"indru"
+],
+"august": [
+"Ogosto",
+"agosto"
+],
+"aunt": [
+"Yaya",
+"yaaya"
+],
+"author": [
+"Maandhishi"
+],
+"authority": [
+"Rukhsa"
+],
+"automatic": [
+"Otomatika"
+],
+"avocado": [
+"Abucadho"
+],
+"axe": [
+"shtoka"
+],
+"baby": [
+"Maana",
+"Chijaana"
+],
+"back": [
+"Numa",
+"Chinumé",
+"Muunguh",
+"Iŕuungo"
+],
+"bad": [
+"Mbovu"
+],
+"badge": [
+"stantiivo"
+],
+"bag": [
+"Borsa",
+"iwovu"
+],
+"bait": [
+"Chaambo"
+],
+"balance": [
+"Xisaabu"
+],
+"balcony": [
+"balkoone"
+],
+"baldness": [
+"biðaari"
+],
+"ball": [
+"Mpiira"
+],
+"banana": [
+"Mazu",
+"mazu"
+],
+"bandage": [
+"faasha"
+],
+"bandit": [
+"shufta"
+],
+"bank": [
+"Bangih",
+"bangi"
+],
+"bar": [
+"Baari"
+],
+"barber": [
+"chinyoozi"
+],
+"barley": [
+"Nganu"
+],
+"barracuda": [
+"sukuma"
+],
+"barrel": [
+"Barmiŕi",
+"barmiili"
+],
+"barrier": [
+"Barsakh",
+"Jidaari"
+],
+"basement": [
+"basmente",
+"besmenti"
+],
+"basic": [
+"Caadhi"
+],
+"basket": [
+"Shkapuh",
+"shkapu",
+"ipakacha"
+],
+"bat": [
+"Shtaltara",
+"Staltara",
+"shtaltala"
+],
+"bath": [
+"Baafu",
+"Ibirka",
+"Birka"
+],
+"bathroom": [
+"Chooŕo"
+],
+"battery": [
+"Batiriya",
+"batiriya"
+],
+"battle": [
+"Zitra"
+],
+"beach": [
+"Tawaŕa"
+],
+"bean": [
+"ntoloko"
+],
+"beans": [
+"Ntoroko"
+],
+"bear": [
+"dubi"
+],
+"beard": [
+"ᴺdhevu",
+"Maᴺdhevu"
+],
+"beauty": [
+"shiibu"
+],
+"bed": [
+"Chili",
+"chili"
+],
+"bedroom": [
+"Mtaaná"
+],
+"bedsheet": [
+"linsoole"
+],
+"bee": [
+"Ñyoki",
+"nyoki"
+],
+"beehive": [
+"mziinga"
+],
+"beer": [
+"Khamri",
+"biira"
+],
+"begging": [
+"chiloombo"
+],
+"begin": [
+"Anza",
+"Kaanza"
+],
+"beginning": [
+"Kaandhra",
+"Birimo"
+],
+"behavior": [
+"saluuku",
+"suluuki"
+],
+"behaviour": [
+"Adabú"
+],
+"behind": [
+"Chinumé",
+"Numa"
+],
+"being": [
+"Kuwa"
+],
+"belief": [
+"Diini"
+],
+"belittling": [
+"Madaraawu"
+],
+"bell": [
+"Gambaleelá",
+"jarsi",
+"kampaneela",
+"nkengele"
+],
+"belt": [
+"Lkaandhra",
+"lkaandra"
+],
+"benadir": [
+"Banaadiri"
+],
+"bench": [
+"Ijitri"
+],
+"bend": [
+"Kiinamá",
+"Inamá"
+],
+"benefit": [
+"Mraadi",
+"Dani"
+],
+"bet": [
+"Masharti"
+],
+"better": [
+"Kheeri",
+"kheeri",
+"owla"
+],
+"bicycle": [
+"Baaskiili",
+"baaskiili"
+],
+"bike": [
+"Baaskiili"
+],
+"bile": [
+"noongo"
+],
+"billion": [
+"Billyoné"
+],
+"bind": [
+"Maashé"
+],
+"bird": [
+"Ndiiwá",
+"nyunyi"
+],
+"birth": [
+"Kusaaŕa"
+],
+"bit": [
+"Shkhadara"
+],
+"bite": [
+"Ŕuma",
+"Kuŕuma"
+],
+"bitter": [
+"Haraarisi"
+],
+"black": [
+"Nuŕusi"
+],
+"blackboard": [
+"sabuura"
+],
+"blacksmith": [
+"mfuzi"
+],
+"bladder": [
+"chine"
+],
+"blade": [
+"Chirenza"
+],
+"blame": [
+"Khshikabowa",
+"eeti",
+"loomu"
+],
+"blanket": [
+"Buraangeeti",
+"buraangeeti",
+"busaati",
+"kopeerto"
+],
+"blessings": [
+"barka",
+"madadi"
+],
+"blink": [
+"Pepeza"
+],
+"blinking": [
+"Nakhpepeza"
+],
+"blister": [
+"itopsi"
+],
+"blood": [
+"Maazi",
+"maazi"
+],
+"blow": [
+"Vuziŕa"
+],
+"blue": [
+"Bulu",
+"bulu"
+],
+"board": [
+"Sabuura"
+],
+"boat": [
+"Jahazi",
+"Bateera",
+"bateera"
+],
+"body": [
+"Maŕuungó",
+"jasadi",
+"jismu",
+"maluungo"
+],
+"boil": [
+"Khtrokotra"
+],
+"bomb": [
+"Bomu"
+],
+"bone": [
+"Mishpá",
+"mwishpa"
+],
+"book": [
+"Buuku"
+],
+"boot": [
+"buuti"
+],
+"booty": [
+"danawa"
+],
+"border": [
+"Xuduudi",
+"huduude"
+],
+"born": [
+"Zaazila"
+],
+"bottle": [
+"Ntupá"
+],
+"bottom": [
+"Ntiini"
+],
+"bow": [
+"khaanso"
+],
+"bowl": [
+"Chisiingá"
+],
+"box": [
+"Kartooné",
+"Boksi",
+"sanduuqu"
+],
+"boy": [
+"Muvjaana",
+"mwiimbili"
+],
+"brain": [
+"Ongo",
+"Akhiŕi",
+"ongo"
+],
+"brakes": [
+"fariina"
+],
+"branch": [
+"Muttri",
+"Mitri",
+"ltaanzi",
+"ltawi"
+],
+"brassiere": [
+"sidiriya"
+],
+"brave": [
+"Hodaari",
+"Khatari"
+],
+"bread": [
+"Roti"
+],
+"break": [
+"Vuundá"
+],
+"breakfast": [
+"Khuraa'Á"
+],
+"breast": [
+"Iweŕe",
+"iwele"
+],
+"breasts": [
+"Maweŕe"
+],
+"breath": [
+"Neefu"
+],
+"breathing": [
+"neefu",
+"tanafusi"
+],
+"breeze": [
+"Ipepo"
+],
+"bribe": [
+"Bakhshiish",
+"laaluushi"
+],
+"brick": [
+"Booti"
+],
+"bridge": [
+"Bonta",
+"bonta"
+],
+"british": [
+"Mgerenzá",
+"Chingerenzá"
+],
+"broom": [
+"peelo"
+],
+"broth": [
+"boroodo"
+],
+"brother": [
+"akhwaani"
+],
+"brown": [
+"Maroné"
+],
+"brush": [
+"Buraashi",
+"buraashi"
+],
+"builder": [
+"Fuundi"
+],
+"building": [
+"Cimaará",
+"qusuuru"
+],
+"bulldozer": [
+"katarbila"
+],
+"bullet": [
+"Xabadi"
+],
+"bunch": [
+"Jimlá"
+],
+"buoy": [
+"booya"
+],
+"burden": [
+"Kurbah",
+"Mashakha"
+],
+"burn": [
+"Khpiya"
+],
+"burp": [
+"Keeŕuka"
+],
+"burundi": [
+"Burundi"
+],
+"bus": [
+"Chitaawo",
+"basi",
+"chitaawo"
+],
+"business": [
+"Biyaanshara"
+],
+"butcher": [
+"jazaari"
+],
+"button": [
+"Shtezo",
+"shtezo"
+],
+"buttons": [
+"Stezo"
+],
+"buy": [
+"Uŕa"
+],
+"buyer": [
+"mushtari"
+],
+"cabbage": [
+"Kabiichi"
+],
+"cabinet": [
+"Kaabati",
+"Shkamadiino"
+],
+"cable": [
+"Korantá",
+"Fiilo"
+],
+"cactus": [
+"Titini"
+],
+"cage": [
+"qafasi"
+],
+"cake": [
+"Mkatré",
+"Dolshi"
+],
+"calamity": [
+"Msiibah",
+"Musiibah"
+],
+"calendar": [
+"kalandaariyo",
+"taqwiimu"
+],
+"call": [
+"Mvilé",
+"naada"
+],
+"camel": [
+"ngamiila"
+],
+"camera": [
+"Kaamirá",
+"kaamera"
+],
+"can": [
+"Chigaangó"
+],
+"canada": [
+"Kanada"
+],
+"canadian": [
+"Mkanadá"
+],
+"canal": [
+"Igoyi",
+"kanaale"
+],
+"cancer": [
+"kaankaro",
+"sarataani"
+],
+"candle": [
+"nta"
+],
+"cane": [
+"Baakoora"
+],
+"canines": [
+"Ntuwi"
+],
+"canoe": [
+"mtuumbi"
+],
+"canopy": [
+"Paziŕa"
+],
+"cans": [
+"Zigango"
+],
+"capital": [
+"Kapitaale",
+"aasima",
+"kapitaale"
+],
+"capsule": [
+"kapsola"
+],
+"captain": [
+"Kaptani",
+"kaptani",
+"naakhuða"
+],
+"car": [
+"Gaari"
+],
+"carbon": [
+"Safiitá"
+],
+"carborator": [
+"karboratoore"
+],
+"carcass": [
+"Bakhti",
+"bakhti"
+],
+"card": [
+"Kaari",
+"Shkaari"
+],
+"cardamom": [
+"Hilki"
+],
+"cards": [
+"Skaari"
+],
+"care": [
+"Masuuŕi"
+],
+"cargo": [
+"kaariko",
+"shehena"
+],
+"carpenter": [
+"Fuunzi",
+"sarmala"
+],
+"carpet": [
+"khatiifa"
+],
+"carrier": [
+"Mtukiiŕo"
+],
+"carrion": [
+"Bakhti"
+],
+"carrots": [
+"Carooto"
+],
+"cart": [
+"mukookoto"
+],
+"case": [
+"Khadhiya"
+],
+"cash": [
+"Pesa",
+"kaashi"
+],
+"cashier": [
+"kasiyeeri"
+],
+"cat": [
+"Mpaká",
+"Mpaka",
+"Mipaka",
+"mpaka"
+],
+"category": [
+"Daraja"
+],
+"catheter": [
+"kateetra"
+],
+"cave": [
+"Bohoŕi",
+"kahafi"
+],
+"ceiling": [
+"Jasi",
+"lkasa",
+"lkaaza"
+],
+"celebration": [
+"Feesta"
+],
+"cell": [
+"Habaasa"
+],
+"cement": [
+"Chimento",
+"chimento"
+],
+"centre": [
+"Katti"
+],
+"ceremony": [
+"Xafla"
+],
+"certainty": [
+"Yaqiini"
+],
+"chain": [
+"Silsiŕa",
+"silsila"
+],
+"chair": [
+"Chitri"
+],
+"chalk": [
+"tabaashiri"
+],
+"challenge": [
+"Mashindramano"
+],
+"chance": [
+"Fursa",
+"shpenene"
+],
+"change": [
+"Badila"
+],
+"channel": [
+"Chanaale"
+],
+"chapter": [
+"Beggi"
+],
+"character": [
+"dahani"
+],
+"charm": [
+"talaasimu"
+],
+"chase": [
+"Kuraasha",
+"Kurashowa"
+],
+"chauffeur": [
+"shufeeri"
+],
+"check": [
+"Kurangala",
+"cheeki"
+],
+"cheek": [
+"Itaaŕa",
+"Mataaŕa",
+"itaaya",
+"itama"
+],
+"cheeks": [
+"Mataaŕa"
+],
+"cheese": [
+"Farmaajo",
+"farmaajo"
+],
+"chef": [
+"Mpiko"
+],
+"chemical": [
+"Dawa"
+],
+"chemistry": [
+"kimistiri"
+],
+"chest": [
+"Hewesi",
+"hewesi",
+"shafu"
+],
+"chew": [
+"Trafuna"
+],
+"chewing": [
+"Khtrafuna"
+],
+"chick": [
+"mwanaankuku"
+],
+"chicken": [
+"Nkuku"
+],
+"chief": [
+"Karani"
+],
+"child": [
+"Maana",
+"mwaana"
+],
+"chin": [
+"Chiᴺdhevu",
+"chidevu"
+],
+"chinese": [
+"Chiineska"
+],
+"chisel": [
+"ntiindo"
+],
+"chocolate": [
+"Chakulaata",
+"Zakulaata"
+],
+"choice": [
+"Dookha",
+"ikhtiyaari",
+"khiyaari"
+],
+"christian": [
+"Masiixi",
+"kristiyaano",
+"masiiha"
+],
+"chrysolite": [
+"zabarjuudi"
+],
+"church": [
+"Kaniisa",
+"kaniisa"
+],
+"cigarette": [
+"Sigareeti",
+"sigareeti"
+],
+"cinnamon": [
+"garfa"
+],
+"circle": [
+"Nviriingeh",
+"Iviriinge"
+],
+"circumstance": [
+"Dhuruufu",
+"ðaruufu"
+],
+"city": [
+"Muyi"
+],
+"civilian": [
+"Shacbi"
+],
+"claim": [
+"Khtuluba"
+],
+"clan": [
+"Khabeeŕa"
+],
+"classroom": [
+"Kalaasi"
+],
+"claw": [
+"igaandro"
+],
+"clay": [
+"Uŕoongo"
+],
+"clean": [
+"Nadhiifa"
+],
+"cleanliness": [
+"unaðaafa",
+"tahaara"
+],
+"clear": [
+"Saafi",
+"Wadhex"
+],
+"clerk": [
+"Karaani",
+"karaani"
+],
+"cleverness": [
+"ushataara"
+],
+"click": [
+"chidhoonko"
+],
+"climb": [
+"Khpandra"
+],
+"clitoris": [
+"Shkindiri",
+"Mpeke",
+"chindooro",
+"mpeke"
+],
+"clock": [
+"Sa'A"
+],
+"close": [
+"Sindrika"
+],
+"closer": [
+"Khariibu"
+],
+"cloth": [
+"shkati"
+],
+"clothes": [
+"Nkguwo",
+"nguwo",
+"libsi"
+],
+"cloud": [
+"Mawiingu",
+"iwiingu"
+],
+"clove": [
+"kharanfuuri"
+],
+"club": [
+"Baari"
+],
+"coach": [
+"Chitaawo"
+],
+"coal": [
+"Makaŕa"
+],
+"coat": [
+"ijuukhu",
+"ikooti"
+],
+"cockroach": [
+"Meendeh",
+"meende"
+],
+"coconut": [
+"Naazi",
+"naazi"
+],
+"coffee": [
+"Kahawa",
+"kafe",
+"kahawa"
+],
+"coin": [
+"Centi"
+],
+"colander": [
+"Baastamiiri"
+],
+"cold": [
+"Bardi",
+"bardi"
+],
+"collar": [
+"kuleeta"
+],
+"collect": [
+"Aruurisha",
+"Zoŕa"
+],
+"college": [
+"Skola"
+],
+"colonel": [
+"korneeli"
+],
+"colonial": [
+"Sticmaari"
+],
+"colour": [
+"Kalora"
+],
+"comb": [
+"Shtana"
+],
+"combination": [
+"Mushakalaat"
+],
+"combine": [
+"Daangańya"
+],
+"come": [
+"Ndó"
+],
+"comedy": [
+"Khtekesha"
+],
+"comfort": [
+"Raaxa",
+"Raaha"
+],
+"command": [
+"Amri",
+"Khtrumisha"
+],
+"commercial": [
+"Ceclaani",
+"Dacaaya",
+"Baarsamento"
+],
+"commitment": [
+"Khfuŕisha"
+],
+"committee": [
+"lujna"
+],
+"community": [
+"Kiilana",
+"Bulsho",
+"Jaaliya"
+],
+"companions": [
+"suhuuba"
+],
+"company": [
+"Wahaŕi",
+"Shirkaani",
+"kumpuni"
+],
+"compare": [
+"Khiyaasisha"
+],
+"comparison": [
+"tashbiihi"
+],
+"competition": [
+"Khshindramana"
+],
+"complaints": [
+"mashtaka"
+],
+"complex": [
+"uqda"
+],
+"computer": [
+"Kambiyutar"
+],
+"concentrate": [
+"Hamu"
+],
+"concept": [
+"Ra'I"
+],
+"concert": [
+"Kuncherto",
+"kuncherto"
+],
+"conclusion": [
+"Dangańiiza"
+],
+"concrete": [
+"shuwu"
+],
+"condition": [
+"Xaali",
+"Haaliye"
+],
+"conditions": [
+"shuruuti"
+],
+"conference": [
+"Shiri",
+"FaᴺDhi"
+],
+"conflict": [
+"Khilaafa"
+],
+"confusion": [
+"Danganishiye"
+],
+"connection": [
+"Khshikamana"
+],
+"conscience": [
+"ðamiiri"
+],
+"consequences": [
+"Cawaaqiba"
+],
+"constant": [
+"Kapaapo"
+],
+"constellation": [
+"manzili"
+],
+"constipation": [
+"yaabisi"
+],
+"construct": [
+"Kuŕeesańya"
+],
+"construction": [
+"Kuwaka"
+],
+"consultant": [
+"Mustashaari",
+"mshoori"
+],
+"contact": [
+"Kuwasila"
+],
+"contraband": [
+"kontorobaanda"
+],
+"contraction": [
+"Utuunguh"
+],
+"control": [
+"Xokoma",
+"kontoroolo"
+],
+"conversation": [
+"Maneeno",
+"muhadathaati"
+],
+"conviction": [
+"Yaqini"
+],
+"cook": [
+"Pika",
+"kooko",
+"mpishi"
+],
+"cooker": [
+"Koshina",
+"Geezi"
+],
+"cookie": [
+"baskuuti"
+],
+"cooking": [
+"Khpika"
+],
+"cool": [
+"Tartiibu"
+],
+"copt": [
+"Qibtiya"
+],
+"coral": [
+"marjaani"
+],
+"coriander": [
+"Daniya"
+],
+"corn": [
+"Geleh",
+"daanku"
+],
+"corner": [
+"Lukhu"
+],
+"corpse": [
+"Mayti"
+],
+"corruption": [
+"Ufisqi",
+"Fasadi"
+],
+"cost": [
+"Be'i"
+],
+"cotton": [
+"Paamba",
+"kotoone",
+"paamba"
+],
+"couch": [
+"Saloota"
+],
+"cough": [
+"ikololo"
+],
+"counsellor": [
+"Dowla"
+],
+"count": [
+"Saabata"
+],
+"country": [
+"Muyi"
+],
+"courage": [
+"Himu"
+],
+"course": [
+"Darsi"
+],
+"court": [
+"Maxkama"
+],
+"cover": [
+"Finiko",
+"Ifiniko",
+"jalaada"
+],
+"coverage": [
+"Khfinika"
+],
+"cow": [
+"Ngombeh",
+"Ngoombe",
+"Migoombe",
+"ngoombe"
+],
+"coward": [
+"biikhi"
+],
+"crack": [
+"Lufa",
+"lufa"
+],
+"crash": [
+"Kubiganika"
+],
+"craving": [
+"hamuumu"
+],
+"crawler": [
+"lsaari"
+],
+"cream": [
+"Kareema",
+"laweeni"
+],
+"creation": [
+"umbo"
+],
+"credit": [
+"Xisaabu"
+],
+"crew": [
+"Jama'A"
+],
+"criminal": [
+"Mujrimu"
+],
+"crisis": [
+"Awaari"
+],
+"criteria": [
+"Daraja"
+],
+"crocodile": [
+"Ngeehnah",
+"ngeena"
+],
+"crop": [
+"Tiinda"
+],
+"cross": [
+"Isalabah",
+"Msalabah",
+"msalaba",
+"salabu"
+],
+"crow": [
+"ghuraabu",
+"karaayle"
+],
+"crowd": [
+"khoowamu"
+],
+"crown": [
+"taaji"
+],
+"cry": [
+"Kula"
+],
+"cucumber": [
+"Ibadiikhi"
+],
+"culture": [
+"Aada"
+],
+"cummin": [
+"kaamuni"
+],
+"cup": [
+"Copá",
+"Pikeri"
+],
+"cupboard": [
+"kaabaati"
+],
+"currency": [
+"Sarafa"
+],
+"curse": [
+"hawaari",
+"inkaari"
+],
+"cushion": [
+"rafrafu"
+],
+"custard": [
+"fayluzi"
+],
+"custom": [
+"dasturi"
+],
+"customer": [
+"Maamiŕi",
+"maamili"
+],
+"cut": [
+"Tiindah"
+],
+"cyst": [
+"itezi"
+],
+"dad": [
+"Baaba"
+],
+"daddy": [
+"baa"
+],
+"dagger": [
+"ableeyi"
+],
+"damage": [
+"Yangamiiŕe"
+],
+"dance": [
+"Tezah",
+"dansa"
+],
+"danger": [
+"Khatari"
+],
+"dare": [
+"Wur"
+],
+"dark": [
+"Miinzah",
+"Chinzah"
+],
+"darkness": [
+"miinza"
+],
+"darling": [
+"Shpeendocha"
+],
+"date": [
+"Taariiqi",
+"nteendre"
+],
+"dates": [
+"Ndreendre"
+],
+"daughter": [
+"binti"
+],
+"david": [
+"Daawuudi"
+],
+"dawn": [
+"Fijiri"
+],
+"dead": [
+"Fiiŕe"
+],
+"dear": [
+"Baariyo"
+],
+"death": [
+"Mowti",
+"Kufa",
+"mamaati",
+"mowti"
+],
+"debate": [
+"Khshindramana"
+],
+"debt": [
+"Deeni",
+"deeni"
+],
+"december": [
+"Decembre"
+],
+"deception": [
+"ghuruuri"
+],
+"decline": [
+"Kiiza"
+],
+"decrease": [
+"Gaawisha",
+"Punguza"
+],
+"deep": [
+"Ndraani"
+],
+"defeat": [
+"Khshindrowa"
+],
+"defensive": [
+"Difaca"
+],
+"deficit": [
+"naqsi"
+],
+"degree": [
+"Shahaada"
+],
+"delay": [
+"ta'khiiri"
+],
+"delegation": [
+"wafdi"
+],
+"demand": [
+"Kulazimisha"
+],
+"denial": [
+"kaðibo"
+],
+"depression": [
+"Murugu"
+],
+"description": [
+"Khfasira"
+],
+"desert": [
+"Bulaati"
+],
+"design": [
+"Noci",
+"Lamna"
+],
+"desire": [
+"Khtamana",
+"raghba"
+],
+"desires": [
+"shahawaati"
+],
+"desk": [
+"Menza"
+],
+"despite": [
+"Inkasto"
+],
+"detail": [
+"Keeŕeza"
+],
+"development": [
+"taqadumu"
+],
+"dialect": [
+"lahja"
+],
+"diamond": [
+"almaasi"
+],
+"diarrhoea": [
+"shubini",
+"shuwini"
+],
+"dictionary": [
+"qaamuusi"
+],
+"die": [
+"Fá"
+],
+"diet": [
+"Khsasa"
+],
+"difference": [
+"firkha"
+],
+"differential": [
+"faransiyaale"
+],
+"difficulty": [
+"sahari"
+],
+"dig": [
+"Khtumbah"
+],
+"dining": [
+"Kuja"
+],
+"dinner": [
+"Casha",
+"asha",
+"asho"
+],
+"direction": [
+"Kumereza",
+"jiha"
+],
+"director": [
+"diritoore"
+],
+"dirt": [
+"Ntraka"
+],
+"disaster": [
+"Baŕa"
+],
+"discipline": [
+"Adabuh"
+],
+"discord": [
+"ikraahi"
+],
+"discount": [
+"Rakhiisi"
+],
+"discrimination": [
+"Madaraawu"
+],
+"discuss": [
+"Khkoodhiya"
+],
+"discussion": [
+"Khkodhililowa"
+],
+"disease": [
+"Maradhi"
+],
+"dishes": [
+"Zombo"
+],
+"display": [
+"Konesha"
+],
+"dispute": [
+"Qilaafa"
+],
+"distance": [
+"masaafa"
+],
+"divide": [
+"Lawaangańya"
+],
+"divider": [
+"qaasimu"
+],
+"divination": [
+"ramli"
+],
+"doctor": [
+"Dakhtari"
+],
+"document": [
+"Khati"
+],
+"dog": [
+"Mbah",
+"Mibah",
+"mbwa"
+],
+"dollar": [
+"doolari"
+],
+"dome": [
+"quba"
+],
+"dominoes": [
+"dumna"
+],
+"donkey": [
+"Mpundra",
+"mpuundra"
+],
+"door": [
+"Mnaango"
+],
+"doubt": [
+"Shaka",
+"shaka"
+],
+"dough": [
+"ajini"
+],
+"down": [
+"Ntiini"
+],
+"downtown": [
+"Muyiini"
+],
+"dozen": [
+"Darzani",
+"darzani"
+],
+"draft": [
+"Ipepoh",
+"Shpepo"
+],
+"drag": [
+"Kokotra"
+],
+"drainpipe": [
+"murzaamu"
+],
+"drama": [
+"Kuncherto"
+],
+"drawer": [
+"tireeta"
+],
+"drawing": [
+"rasmu"
+],
+"dream": [
+"Ruya",
+"ndrooto"
+],
+"dreams": [
+"Ndrootro"
+],
+"dress": [
+"Haanzu"
+],
+"drink": [
+"Casiiri",
+"chaakuna"
+],
+"drinking": [
+"Kuna"
+],
+"drive": [
+"Kineenza",
+"Ineenza"
+],
+"driver": [
+"Shufeeri"
+],
+"drop": [
+"Latiŕa"
+],
+"drug": [
+"Doroogoh"
+],
+"drum": [
+"Ngoma",
+"Igoma",
+"ngoma"
+],
+"drums": [
+"Ngoma"
+],
+"dry": [
+"Nkavu",
+"Ikavu"
+],
+"dubai": [
+"Dubay"
+],
+"duck": [
+"Ibitah"
+],
+"due": [
+"Kakhisa"
+],
+"dugong": [
+"nguva"
+],
+"dust": [
+"Nvumbih",
+"ivuumbi"
+],
+"dwarf": [
+"qazamu"
+],
+"dwelling": [
+"shkalo"
+],
+"dysentery": [
+"dizinteriya",
+"jiiro"
+],
+"eager": [
+"Hamu"
+],
+"ear": [
+"Ishkiŕo",
+"chiski"
+],
+"earnings": [
+"Ijaara"
+],
+"earrings": [
+"Skurubu"
+],
+"ears": [
+"Mashkiŕo"
+],
+"earth": [
+"Duniya"
+],
+"earthquake": [
+"Zilzaali",
+"zilzaali"
+],
+"ease": [
+"Raaha"
+],
+"east": [
+"Mashriqi",
+"Mashrikhi",
+"sharqi"
+],
+"eck": [
+"shiingo"
+],
+"ecklace": [
+"shkooya"
+],
+"eczema": [
+"ambaaro"
+],
+"edge": [
+"Geeska",
+"maso"
+],
+"education": [
+"Masomo"
+],
+"educator": [
+"Maalimu"
+],
+"eed": [
+"ihtiyaaji",
+"mtahaaji"
+],
+"eel": [
+"inoka"
+],
+"effort": [
+"Dadhaaŕi",
+"daðaali",
+"ijtihaadi"
+],
+"egative": [
+"liini"
+],
+"egetables": [
+"khuðaari",
+"khuðra"
+],
+"egg": [
+"Iyaankuku",
+"iyaankuku"
+],
+"eggplant": [
+"biringaani"
+],
+"eggs": [
+"Mayankuku"
+],
+"eggshell": [
+"igugu"
+],
+"egypt": [
+"misra"
+],
+"eighbor": [
+"jiraani"
+],
+"eight": [
+"Naane"
+],
+"eighteen": [
+"thamantaashara"
+],
+"eighty": [
+"thamaaniini"
+],
+"elbow": [
+"Ikongono",
+"ikoongono"
+],
+"elderly": [
+"Mzeeŕe"
+],
+"elect": [
+"Khtaloowa"
+],
+"election": [
+"doorasho"
+],
+"electric": [
+"Koranta"
+],
+"electricity": [
+"koranta"
+],
+"elephant": [
+"Ndovu",
+"ndovu",
+"moroodi"
+],
+"eleven": [
+"idaashara"
+],
+"eloquence": [
+"fasaaha"
+],
+"embassy": [
+"ambashaata",
+"safaara"
+],
+"emergency": [
+"Dharuuri"
+],
+"emotion": [
+"Kuxisiya"
+],
+"employee": [
+"Fuundi"
+],
+"empty": [
+"Ntrupuh"
+],
+"encounter": [
+"Kudirkamana"
+],
+"end": [
+"Aakhiri"
+],
+"enemity": [
+"aduwinimo"
+],
+"enemy": [
+"Aduwi",
+"adaawa"
+],
+"energy": [
+"Tawari",
+"nishaati"
+],
+"enforcement": [
+"Kulazimisha"
+],
+"engine": [
+"Mutoori"
+],
+"engineer": [
+"injinyeeri"
+],
+"england": [
+"Ngereenza"
+],
+"english": [
+"Chińgerenza"
+],
+"enough": [
+"Hutosha",
+"kifaaya"
+],
+"entertainment": [
+"Baashaŕi"
+],
+"enthusiasm": [
+"hamaasa"
+],
+"entry": [
+"Ingiŕa"
+],
+"envelope": [
+"bakhsha",
+"baqsha"
+],
+"envy": [
+"hasdi",
+"husdi"
+],
+"epilepsy": [
+"shfaafa"
+],
+"episode": [
+"Xalkha"
+],
+"equal": [
+"kufu"
+],
+"equipment": [
+"Zomboh",
+"khalabu"
+],
+"eraser": [
+"mimsaha"
+],
+"error": [
+"Magafo",
+"Khaltah"
+],
+"erve": [
+"neervo"
+],
+"essay": [
+"insha",
+"maqaala"
+],
+"essential": [
+"Muhimu"
+],
+"estimate": [
+"Taqriiban"
+],
+"ethics": [
+"Aqlaaq"
+],
+"ethiopia": [
+"Itoopiya"
+],
+"ethiopian": [
+"Amhaara",
+"habashi"
+],
+"ethnic": [
+"Qabiiŕa"
+],
+"europe": [
+"Orupa"
+],
+"european": [
+"Oropa"
+],
+"eve": [
+"Haawa"
+],
+"even": [
+"Hata"
+],
+"evening": [
+"Laakuja"
+],
+"event": [
+"Amri"
+],
+"evidence": [
+"Shaahidi",
+"Daliili",
+"adeeni"
+],
+"evil": [
+"fila"
+],
+"ewspaper": [
+"gazeeti",
+"jariida"
+],
+"examination": [
+"imtihaani"
+],
+"example": [
+"Mathaŕi"
+],
+"exams": [
+"Imtihaani"
+],
+"exchange": [
+"Kubadilana"
+],
+"excrement": [
+"matuzi"
+],
+"exercise": [
+"Rijiimu",
+"janaastika"
+],
+"existence": [
+"Khtruŕuka",
+"wujuudi"
+],
+"expansion": [
+"Khtaagika"
+],
+"expectation": [
+"Khtalagatiya"
+],
+"expense": [
+"Masruufu"
+],
+"expenses": [
+"masruufu"
+],
+"experience": [
+"Paraatika",
+"khibra"
+],
+"expert": [
+"Mutakabira",
+"Mtacalimu",
+"khabiiri"
+],
+"explanation": [
+"Mfasiri",
+"Mfasiro"
+],
+"explosion": [
+"Ixarkhishiye"
+],
+"extension": [
+"Mazaaydi"
+],
+"extent": [
+"Ziidisha"
+],
+"extra": [
+"Mazaaydi"
+],
+"eye": [
+"Itoh",
+"eeni",
+"ito"
+],
+"eyebrow": [
+"lkope"
+],
+"eyebrows": [
+"Nkopeh"
+],
+"eyelashes": [
+"Mpepe"
+],
+"eyes": [
+"Maatoh",
+"ayuuni"
+],
+"fabric": [
+"Chiguwo"
+],
+"face": [
+"Uso",
+"uso"
+],
+"fact": [
+"Haqeekha",
+"Xaqeekha"
+],
+"factory": [
+"faabrika"
+],
+"fade": [
+"Kuzimiya"
+],
+"failure": [
+"Pateeŕe"
+],
+"fair": [
+"Haqi",
+"Xaqi",
+"fiyeera"
+],
+"faith": [
+"Diini"
+],
+"fall": [
+"Pateŕa"
+],
+"fame": [
+"shuhra"
+],
+"familiar": [
+"Khfaanana"
+],
+"family": [
+"Famiiliya",
+"famiilya"
+],
+"fan": [
+"Idura",
+"ventilatoore"
+],
+"fantasy": [
+"Ajabu"
+],
+"far": [
+"Kuŕe"
+],
+"fare": [
+"nawli",
+"nowli"
+],
+"farm": [
+"Maduuri"
+],
+"fart": [
+"ishuzi"
+],
+"fascist": [
+"fashista"
+],
+"fashion": [
+"Jeesto",
+"mooda"
+],
+"fast": [
+"Kahima"
+],
+"fasting": [
+"soomu"
+],
+"fat": [
+"Inené"
+],
+"fate": [
+"Yandishila",
+"Qadar"
+],
+"father": [
+"Baaba",
+"baaba"
+],
+"fatness": [
+"unene"
+],
+"fault": [
+"Illa",
+"Khalta",
+"Makosa",
+"ubaatili"
+],
+"favor": [
+"Ehsaani",
+"Exsaani",
+"ihsaani"
+],
+"favouritism": [
+"Musuqmaasiqi"
+],
+"fear": [
+"Shtriisho",
+"khoofu",
+"shtiisho"
+],
+"feather": [
+"Ibawa",
+"lbawa"
+],
+"feathers": [
+"Mbawa"
+],
+"features": [
+"bina"
+],
+"february": [
+"Febraayo"
+],
+"fee": [
+"Pesa"
+],
+"feed": [
+"Mniisha"
+],
+"feeling": [
+"Exsaasi",
+"dareemu"
+],
+"fell": [
+"Pateeŕe"
+],
+"fellow": [
+"Wenza",
+"Jamaca"
+],
+"female": [
+"Muke",
+"Manaamke",
+"untha"
+],
+"fence": [
+"Shkutra"
+],
+"ferry": [
+"targeeta"
+],
+"few": [
+"Khiyaasi"
+],
+"fiction": [
+"Wanaafakhi",
+"Kumathila"
+],
+"field": [
+"Maduuri"
+],
+"fifteen": [
+"khamustaashara"
+],
+"fifty": [
+"Khamsiini"
+],
+"fig": [
+"Tiini"
+],
+"fight": [
+"Lanaani"
+],
+"fighter": [
+"mshindraani"
+],
+"file": [
+"Mbarakha",
+"tuupa"
+],
+"fill": [
+"Yeza"
+],
+"film": [
+"Filme"
+],
+"final": [
+"Aakhiri"
+],
+"find": [
+"Mera"
+],
+"fine": [
+"ganaaha"
+],
+"finger": [
+"Chaaŕa"
+],
+"finish": [
+"Maŕiize",
+"Imaŕiize",
+"Kumaŕiza"
+],
+"fire": [
+"Mulo",
+"mbeebe"
+],
+"firewood": [
+"shkunyi"
+],
+"firm": [
+"Shirkaani"
+],
+"first": [
+"Birima",
+"Kandra",
+"Maanzo",
+"biriima"
+],
+"fish": [
+"Nsi",
+"nsi"
+],
+"fit": [
+"Khtosha"
+],
+"five": [
+"Ntaano"
+],
+"fix": [
+"Rakibah"
+],
+"flag": [
+"Bandeera",
+"Calamu",
+"bandeera",
+"ibeeramu"
+],
+"flame": [
+"Beebeh",
+"Ibeebeh"
+],
+"flank": [
+"sharabu"
+],
+"flat": [
+"Mpaana"
+],
+"flea": [
+"boodo"
+],
+"flight": [
+"Dayuura"
+],
+"flirting": [
+"Khshukaamisha"
+],
+"float": [
+"Keeŕuka"
+],
+"floor": [
+"Nti"
+],
+"flour": [
+"unga"
+],
+"flower": [
+"Fiyoore",
+"fiyoore",
+"iluwa"
+],
+"fly": [
+"Kuuŕuka",
+"Uŕuka",
+"nzi"
+],
+"foam": [
+"huumbo"
+],
+"fog": [
+"Mooshi"
+],
+"folk": [
+"Waantru"
+],
+"food": [
+"Kuja",
+"chaakuja",
+"kuja",
+"khuuti"
+],
+"foot": [
+"Saanti",
+"iteke"
+],
+"football": [
+"Mpiira"
+],
+"force": [
+"Khasbu"
+],
+"forehead": [
+"Hiira"
+],
+"forest": [
+"Maduuri"
+],
+"forgiveness": [
+"afwu",
+"istifaghaara",
+"maghafira"
+],
+"fork": [
+"Fargeeta",
+"farkeeta"
+],
+"formal": [
+"Rasmi"
+],
+"former": [
+"Awaŕi",
+"Zamaani"
+],
+"fortune": [
+"Nasiibu"
+],
+"forward": [
+"Mbeŕe"
+],
+"found": [
+"Peetra"
+],
+"foundation": [
+"Jidaari"
+],
+"fountain": [
+"fontaana"
+],
+"four": [
+"Neh"
+],
+"free": [
+"Buure"
+],
+"freedom": [
+"Xori"
+],
+"french": [
+"faransa"
+],
+"friday": [
+"Jima"
+],
+"friend": [
+"Menzá",
+"mweenza"
+],
+"friends": [
+"Weenza"
+],
+"friendship": [
+"Menzá",
+"usaadaqa"
+],
+"frog": [
+"Chuuŕa",
+"chuula"
+],
+"fruit": [
+"Matrundra",
+"furuuta",
+"thimaari",
+"ituundra"
+],
+"frustration": [
+"Shtanoole"
+],
+"fuck": [
+"Khtromba"
+],
+"fucking": [
+"Khtrombana"
+],
+"fuel": [
+"Banzina"
+],
+"full": [
+"Kuyeŕa"
+],
+"fun": [
+"Furaha"
+],
+"funeral": [
+"Ta'Aziya",
+"Tacziya"
+],
+"funnel": [
+"dubla"
+],
+"funny": [
+"Shteko",
+"Khtekesha"
+],
+"furniture": [
+"Saloota"
+],
+"future": [
+"Mustaqbali"
+],
+"gabriel": [
+"Jibriili"
+],
+"gain": [
+"Faayda"
+],
+"gallbladder": [
+"Nongo"
+],
+"game": [
+"Matezo",
+"geemu"
+],
+"gang": [
+"Baanda"
+],
+"gap": [
+"Nafasi"
+],
+"garage": [
+"Garaacha",
+"garaacha"
+],
+"garden": [
+"Mooro",
+"bustaani",
+"hadiiqa"
+],
+"garlic": [
+"Tuuni",
+"tuuni",
+"thuumu"
+],
+"gas": [
+"Geezi",
+"riyaahi"
+],
+"gate": [
+"Ganjeela",
+"ganjeela"
+],
+"gather": [
+"Kuŕeesańya"
+],
+"gay": [
+"Mfuga",
+"Ifuga",
+"Mafuga"
+],
+"gaze": [
+"Kuŕangala"
+],
+"gazelle": [
+"eelo"
+],
+"gear": [
+"Zoombo",
+"maarsha"
+],
+"gearbox": [
+"faransiyoone"
+],
+"gem": [
+"chito"
+],
+"general": [
+"Jimla",
+"jeneraale"
+],
+"generation": [
+"Far'A",
+"Farca"
+],
+"geography": [
+"jografiya"
+],
+"geometry": [
+"handasa"
+],
+"german": [
+"Jarmani"
+],
+"germany": [
+"Jarmani"
+],
+"germs": [
+"jeermi"
+],
+"ghost": [
+"Ijini",
+"Ijiniiye"
+],
+"gift": [
+"Hadiya",
+"hadiya",
+"zawaadi"
+],
+"ginger": [
+"tangawiizi"
+],
+"giraffe": [
+"Eeŕo",
+"jiraafu",
+"zuraafa"
+],
+"girl": [
+"Manamke",
+"Hawvle",
+"mwanaamke"
+],
+"girlfriend": [
+"Shpeendoche"
+],
+"give": [
+"Mpeh"
+],
+"given": [
+"Peela"
+],
+"gizzard": [
+"chideemi"
+],
+"glad": [
+"Mabsuuti"
+],
+"glass": [
+"Bikeeri",
+"glaasi"
+],
+"glue": [
+"hawa",
+"koola"
+],
+"goal": [
+"Gooli",
+"ghardhi"
+],
+"goat": [
+"mbuzi"
+],
+"god": [
+"Mujiitru",
+"mwajiitu"
+],
+"gods": [
+"arbabi"
+],
+"gold": [
+"Dhahabu",
+"ðahabu"
+],
+"good": [
+"Suura"
+],
+"goodbye": [
+"Waradi",
+"Waradini"
+],
+"government": [
+"Sarkaaŕi",
+"dobla",
+"hukuuma"
+],
+"governor": [
+"Waziiri"
+],
+"grab": [
+"Gabatah"
+],
+"graduate": [
+"Kikhtimah",
+"Khatimisha"
+],
+"grain": [
+"Wiisha",
+"Geleh"
+],
+"grammar": [
+"nahwi"
+],
+"grand": [
+"Alfu"
+],
+"grandchild": [
+"Miikuŕu",
+"mwiikulu"
+],
+"grandchildren": [
+"Weekuŕu"
+],
+"grandfather": [
+"Waankulah",
+"waankula"
+],
+"grandmother": [
+"Daadah",
+"daada"
+],
+"grant": [
+"Rukhsa"
+],
+"granule": [
+"ntuumbulu"
+],
+"grapefruit": [
+"Bampelmo",
+"pompeelmo"
+],
+"grapes": [
+"Canabu"
+],
+"grass": [
+"Maańi"
+],
+"gratitude": [
+"awaali"
+],
+"grave": [
+"Qabri"
+],
+"gray": [
+"Ivuuni"
+],
+"grease": [
+"garaaso",
+"giriisi"
+],
+"greatness": [
+"aðama"
+],
+"green": [
+"Akhdhari"
+],
+"greeting": [
+"ahlan",
+"salaamu"
+],
+"grey": [
+"Ivu"
+],
+"grief": [
+"shaqa"
+],
+"grocery": [
+"Raashini"
+],
+"groundnut": [
+"ndruugu"
+],
+"group": [
+"Jimla",
+"gurupo"
+],
+"growing": [
+"Nakhkora"
+],
+"growth": [
+"Khkora"
+],
+"guarantee": [
+"Xaqiiqa"
+],
+"guard": [
+"Waardiya",
+"zaamu"
+],
+"guardian": [
+"Waalidi"
+],
+"guava": [
+"Zaytuni"
+],
+"guess": [
+"Qiyaasi",
+"Qiyaasisha"
+],
+"guest": [
+"Marti"
+],
+"guidance": [
+"hidaaya"
+],
+"guide": [
+"Kumtoosisha",
+"mloongofu",
+"chiloongozi"
+],
+"gulp": [
+"Itramá",
+"Mtrama"
+],
+"gum": [
+"Ishizi",
+"Ushizi",
+"Mashizi",
+"ushizi"
+],
+"gun": [
+"Baastoola"
+],
+"guy": [
+"Muwvli"
+],
+"habit": [
+"Aada",
+"Caada",
+"Tabi'A"
+],
+"hair": [
+"Mashuungi"
+],
+"half": [
+"Nusu",
+"nusu"
+],
+"hall": [
+"Holi"
+],
+"hammer": [
+"ndruundro"
+],
+"hand": [
+"Mkono"
+],
+"handful": [
+"chidhoonko"
+],
+"handle": [
+"Amaana",
+"mpinyi"
+],
+"hang": [
+"Ntroondrika"
+],
+"hanger": [
+"takabaana"
+],
+"happiness": [
+"Furaha",
+"furaha"
+],
+"harm": [
+"maðara"
+],
+"harvest": [
+"mavuno"
+],
+"hat": [
+"Ikuoofiya",
+"Koofiya",
+"ikoofiya"
+],
+"hate": [
+"Khkahata",
+"Khkiriha"
+],
+"have": [
+"Kuwanaayo"
+],
+"head": [
+"Chita"
+],
+"health": [
+"Afiya",
+"siha"
+],
+"hearing": [
+"Nakhkasa"
+],
+"heart": [
+"Qalbi",
+"mooyo",
+"qalbi"
+],
+"heartburn": [
+"chunguliya"
+],
+"heat": [
+"Xarri",
+"Xaraara",
+"Harri",
+"haraara",
+"hari"
+],
+"heaven": [
+"Kuzimu"
+],
+"heavy": [
+"Izotro"
+],
+"heel": [
+"chisiindru"
+],
+"height": [
+"chiimo"
+],
+"helicopter": [
+"Halikaptar"
+],
+"hell": [
+"Adhaabu",
+"saqara"
+],
+"hello": [
+"Khabari"
+],
+"help": [
+"Khsaayda",
+"kaalme"
+],
+"hen": [
+"muso"
+],
+"hercules": [
+"erkole"
+],
+"hereafter": [
+"khiyaama",
+"qiyaama"
+],
+"heritage": [
+"ᴺDhahaŕi"
+],
+"hermaphrodite": [
+"khuntha"
+],
+"hero": [
+"Atoore"
+],
+"hiccup": [
+"geefu",
+"hingo"
+],
+"hide": [
+"Zimiŕa"
+],
+"high": [
+"Iŕu"
+],
+"hill": [
+"Ibuuri"
+],
+"hinge": [
+"bawaaba"
+],
+"hippopotamus": [
+"jeeri"
+],
+"hire": [
+"Kaajira"
+],
+"hit": [
+"Biga"
+],
+"hold": [
+"Shiika"
+],
+"hole": [
+"Ntruundru",
+"Ibohoŕi"
+],
+"holiday": [
+"Khtamasha"
+],
+"holy": [
+"Taqwa"
+],
+"home": [
+"Nuumbah"
+],
+"homosexual": [
+"ifuga"
+],
+"honey": [
+"Uki",
+"uki"
+],
+"hood": [
+"koofano"
+],
+"hook": [
+"Chiloho"
+],
+"hope": [
+"Raja",
+"raja"
+],
+"horn": [
+"Mpeembe",
+"hooni"
+],
+"horney": [
+"Handaasa"
+],
+"horror": [
+"Shtiisho"
+],
+"horse": [
+"Farasi"
+],
+"hospital": [
+"Spitaale",
+"hospitaale"
+],
+"hospitality": [
+"takrimu"
+],
+"hotel": [
+"Hoteli",
+"albergo",
+"hoteeli"
+],
+"hour": [
+"Sa'A"
+],
+"house": [
+"Nuumbah",
+"daari",
+"nuumba"
+],
+"human": [
+"Binaadamu"
+],
+"humidity": [
+"uumito"
+],
+"humiliation": [
+"tahqiiri"
+],
+"humour": [
+"Khtekesha"
+],
+"hundred": [
+"Miya",
+"miya"
+],
+"hunger": [
+"ndala"
+],
+"hunter": [
+"Kumeera",
+"mwindaaji"
+],
+"hunting": [
+"Kumeera"
+],
+"hurt": [
+"Kulaaza",
+"Ulaazo"
+],
+"husband": [
+"Muwvliwa",
+"Muwvliwo"
+],
+"hyena": [
+"mpisi"
+],
+"hypocrisy": [
+"nifaaqi"
+],
+"hypocrite": [
+"muðabðabu"
+],
+"hypocrites": [
+"munaafiqiin"
+],
+"hypothesis": [
+"Kuŕekeza"
+],
+"ice": [
+"Barafu",
+"nusuhu",
+"waano"
+],
+"ickname": [
+"ikoli"
+],
+"ictory": [
+"guuli",
+"nasri"
+],
+"idea": [
+"Ra'i"
+],
+"ideal": [
+"Jawaabu"
+],
+"ight": [
+"masku"
+],
+"illage": [
+"buulo",
+"tuulo"
+],
+"image": [
+"Piicha"
+],
+"imagination": [
+"Fikiri",
+"Khfikirila"
+],
+"imam": [
+"Imaamu"
+],
+"immigrant": [
+"Khaxooti"
+],
+"importance": [
+"Muhumu",
+"ahamiya"
+],
+"incense": [
+"lbaani",
+"lbani"
+],
+"incident": [
+"Itruushiye"
+],
+"income": [
+"Masruufu",
+"dakhli"
+],
+"increase": [
+"Mazaaydi"
+],
+"independence": [
+"Uxori",
+"istiqlaali"
+],
+"independent": [
+"Xori"
+],
+"index": [
+"Keeŕeza"
+],
+"india": [
+"Hiindi",
+"Indya"
+],
+"indian": [
+"Mhiindi",
+"mhiindi"
+],
+"individual": [
+"Shaqsi",
+"Yeepeeke"
+],
+"industry": [
+"Shirka"
+],
+"inegar": [
+"siiki"
+],
+"infant": [
+"nuunu"
+],
+"infection": [
+"Ijaraha"
+],
+"influence": [
+"nufuuði"
+],
+"information": [
+"Akhbaari",
+"Infarmasiyoone"
+],
+"ingratitude": [
+"awaaldara"
+],
+"inheritance": [
+"dhahali",
+"miiraathi",
+"warthi",
+"wiraatha"
+],
+"injury": [
+"ᴺDhaawaca"
+],
+"ink": [
+"wiino"
+],
+"innocent": [
+"Maskiini"
+],
+"insect": [
+"chiduudu"
+],
+"inside": [
+"Ndraani"
+],
+"inspector": [
+"spitoore"
+],
+"instance": [
+"Kapaapo"
+],
+"institution": [
+"Chiwo",
+"Madrasa"
+],
+"instruction": [
+"Kurekeza",
+"Kurekezoowa"
+],
+"insult": [
+"itaando"
+],
+"insurance": [
+"Anshuuru"
+],
+"intelligence": [
+"Akhiŕi"
+],
+"intention": [
+"Niya"
+],
+"interest": [
+"Maslaxa",
+"Maslaha",
+"Faaydah"
+],
+"interference": [
+"tadakhuli"
+],
+"internet": [
+"interneti"
+],
+"interpreter": [
+"Tarjumaani"
+],
+"interview": [
+"Wareesi"
+],
+"intestines": [
+"Matruumbo"
+],
+"invasion": [
+"Khpaanguŕa"
+],
+"iraqi": [
+"Mciraaqi"
+],
+"irgin": [
+"bikra"
+],
+"iron": [
+"Paasi",
+"stiira"
+],
+"isit": [
+"viisita"
+],
+"island": [
+"Bahari",
+"jaziira"
+],
+"isor": [
+"mshaawuri"
+],
+"israeli": [
+"Izraiili"
+],
+"issue": [
+"Mawdhuucu",
+"Mushkila"
+],
+"italian": [
+"Mtalyaani",
+"mtalyaani"
+],
+"italy": [
+"Itaalya"
+],
+"itamins": [
+"vitamiini"
+],
+"item": [
+"Chintru"
+],
+"jack": [
+"khulaamu"
+],
+"jacket": [
+"Jaaka"
+],
+"jail": [
+"Habaasa",
+"Steeshini"
+],
+"january": [
+"Janaayo"
+],
+"japanese": [
+"Mjapaani"
+],
+"jealousy": [
+"masiiri"
+],
+"jeddah": [
+"Jidda"
+],
+"jesus": [
+"Iisa"
+],
+"jew": [
+"yahuudi"
+],
+"jilib": [
+"Jilibu"
+],
+"job": [
+"Kaazi"
+],
+"join": [
+"Ingilila",
+"Kabirikana"
+],
+"joint": [
+"Kabiikeene"
+],
+"joke": [
+"Matezo"
+],
+"joking": [
+"kaftani"
+],
+"jonas": [
+"Yuunusu"
+],
+"joseph": [
+"Yuusufu"
+],
+"journal": [
+"Khati",
+"Jornaale"
+],
+"journalist": [
+"Jornalista"
+],
+"journey": [
+"Safari"
+],
+"joy": [
+"Furaha"
+],
+"judge": [
+"qaaði"
+],
+"judgment": [
+"Xokomoowa"
+],
+"juice": [
+"Asiiri",
+"Casiiri"
+],
+"july": [
+"luulyo"
+],
+"jump": [
+"Uŕuka"
+],
+"junior": [
+"Maana"
+],
+"jury": [
+"Maxkama"
+],
+"justice": [
+"Xaqi",
+"Haqi",
+"adaala"
+],
+"justification": [
+"ndaaro"
+],
+"kebab": [
+"chidubi",
+"kabaaba"
+],
+"keep": [
+"Shiika"
+],
+"kenya": [
+"Keenya"
+],
+"kettle": [
+"ibiriiqi"
+],
+"key": [
+"Lfunguŕo",
+"lfuungulo"
+],
+"keyboard": [
+"kiiboodi"
+],
+"khaki": [
+"kaaki"
+],
+"kid": [
+"Maana",
+"Chijaana"
+],
+"kidney": [
+"kili",
+"nso"
+],
+"kidneys": [
+"Killi"
+],
+"kill": [
+"Uvlá"
+],
+"killer": [
+"Khaatiŕi",
+"qaatili"
+],
+"killing": [
+"Kumuwvla"
+],
+"kilometer": [
+"kilomeeteri"
+],
+"king": [
+"Surtaani",
+"bokhori"
+],
+"kingdom": [
+"mamlaka"
+],
+"kiss": [
+"Buusa"
+],
+"kitchen": [
+"Miiko",
+"kuchiina",
+"miiko"
+],
+"kite": [
+"duwaara"
+],
+"knee": [
+"Igonjo",
+"igoonjo",
+"ijilibu"
+],
+"knees": [
+"Magonjo"
+],
+"knife": [
+"Chisu",
+"chisu"
+],
+"knot": [
+"ifuundro"
+],
+"know": [
+"Kiiwa"
+],
+"knowledge": [
+"Ilmu"
+],
+"koran": [
+"furqaani"
+],
+"label": [
+"Champá"
+],
+"labor": [
+"Uzeeŕe",
+"Utuunguh"
+],
+"lace": [
+"laachi"
+],
+"ladder": [
+"ngazi"
+],
+"lake": [
+"Iwowi"
+],
+"lamp": [
+"faanuusi"
+],
+"land": [
+"Ntih"
+],
+"language": [
+"Luqa",
+"lugha"
+],
+"lap": [
+"Chiweŕo",
+"Ziweŕo"
+],
+"large": [
+"Ikuŕu",
+"Nkuŕu"
+],
+"last": [
+"Aakhiri"
+],
+"latin": [
+"Laatin"
+],
+"laugh": [
+"Khteká"
+],
+"launch": [
+"Khtomaŕa",
+"Khfaalisha"
+],
+"law": [
+"Khaanuuni",
+"Sharci"
+],
+"lawfulness": [
+"halaali"
+],
+"lawsuit": [
+"Ganaaha"
+],
+"lawyer": [
+"Abukaato"
+],
+"lay": [
+"Aŕa"
+],
+"laying": [
+"Kaaŕa"
+],
+"laziness": [
+"ukasaala"
+],
+"leader": [
+"Maalimu"
+],
+"leaf": [
+"Chishaka",
+"ikharba"
+],
+"leather": [
+"Igozi"
+],
+"leave": [
+"Lata",
+"Lawa"
+],
+"left": [
+"Laziye",
+"Laziŕe"
+],
+"leg": [
+"Kuuŕu"
+],
+"legacy": [
+"Taariqi"
+],
+"legislation": [
+"Sharica"
+],
+"legs": [
+"Miiŕu",
+"miilu"
+],
+"legumes": [
+"Mtramá",
+"Ntoŕoko"
+],
+"lemon": [
+"Ndriimu",
+"Chindrimu",
+"chindrimu"
+],
+"length": [
+"Adadi"
+],
+"leniency": [
+"tasaahuli"
+],
+"leprosy": [
+"barasi",
+"juðaamu"
+],
+"lesson": [
+"Darsi"
+],
+"let": [
+"Mlaté",
+"Latá"
+],
+"letter": [
+"Khati",
+"khati"
+],
+"level": [
+"Daraja"
+],
+"lever": [
+"leewa"
+],
+"liar": [
+"mwaafaqi"
+],
+"library": [
+"maktaba"
+],
+"license": [
+"Rukhsa"
+],
+"lies": [
+"kiðbu"
+],
+"life": [
+"Xayaati",
+"hayaati"
+],
+"lifestyle": [
+"Maciinsha"
+],
+"lift": [
+"Wiishka"
+],
+"light": [
+"nuuru"
+],
+"lightning": [
+"nkalaambi",
+"lpepe"
+],
+"like": [
+"Kana"
+],
+"limp": [
+"Kuduguŕa"
+],
+"line": [
+"Safa"
+],
+"linguistics": [
+"lughawiyaati"
+],
+"lion": [
+"Simbah",
+"Asadi"
+],
+"lip": [
+"Mnomo"
+],
+"lips": [
+"Miŕomo"
+],
+"liquor": [
+"khamri"
+],
+"list": [
+"Lista"
+],
+"little": [
+"Chihaba"
+],
+"liver": [
+"Ińyi",
+"inyi"
+],
+"lizard": [
+"munzukaafiri"
+],
+"load": [
+"Khpakiza"
+],
+"loan": [
+"Deeni",
+"Khpasa"
+],
+"lobster": [
+"Arogosta",
+"aragosta"
+],
+"local": [
+"Xaafa",
+"Xafaani",
+"Khariibu"
+],
+"lock": [
+"Komeŕa"
+],
+"locksmith": [
+"Tumaaŕi"
+],
+"locust": [
+"Ladaayi"
+],
+"london": [
+"Landrani"
+],
+"longing": [
+"hiloowu"
+],
+"look": [
+"Ŕangalah"
+],
+"loss": [
+"Khasaara"
+],
+"lost": [
+"Ibeeŕe",
+"Bashiize"
+],
+"lot": [
+"Niingih"
+],
+"louse": [
+"ntawa"
+],
+"love": [
+"Maxaba",
+"Mapeendo",
+"mahaba"
+],
+"lovely": [
+"Khpeendeza"
+],
+"lover": [
+"Shpeendo",
+"Shpeendocha"
+],
+"low": [
+"Haba"
+],
+"lower": [
+"Nttiini"
+],
+"luck": [
+"Nasabu",
+"alafu",
+"iqbaali"
+],
+"lunch": [
+"Khadha",
+"khaða"
+],
+"lung": [
+"Saanmbavu",
+"saambavu"
+],
+"macaroni": [
+"Makarone"
+],
+"machine": [
+"Makiina"
+],
+"magazine": [
+"Jornaale"
+],
+"maggot": [
+"Mvuno"
+],
+"magnet": [
+"kalamiita",
+"maghnaatiisi"
+],
+"maid": [
+"Mtrumishi",
+"Boyi",
+"Boyeska"
+],
+"mail": [
+"Khati"
+],
+"main": [
+"Khaasa"
+],
+"maintenance": [
+"Fuundi",
+"dhakhaali",
+"nafaqa"
+],
+"maize": [
+"gele"
+],
+"major": [
+"Nkuŕu",
+"manjoore"
+],
+"majority": [
+"Wakuŕu",
+"akthari"
+],
+"make": [
+"Faańya"
+],
+"makeup": [
+"Mikiyaajo"
+],
+"male": [
+"Muwvli"
+],
+"malindi": [
+"Maliindri"
+],
+"mango": [
+"Embeh",
+"embe"
+],
+"mangrove": [
+"mkooko"
+],
+"manners": [
+"Adabu"
+],
+"map": [
+"Khariida",
+"khariita",
+"maapu",
+"rumaani"
+],
+"mark": [
+"Alaama"
+],
+"market": [
+"Suukhu",
+"suuqu"
+],
+"marriage": [
+"ndroolo"
+],
+"marrow": [
+"dhu"
+],
+"mask": [
+"Maskarata",
+"maaskara"
+],
+"mason": [
+"mwashi"
+],
+"mass": [
+"Nkuŕu"
+],
+"mast": [
+"mloongoti"
+],
+"master": [
+"Maalimuwe"
+],
+"masturbation": [
+"istimnaa",
+"seega"
+],
+"match": [
+"Khpatranisha"
+],
+"matches": [
+"Chibridi"
+],
+"material": [
+"Chiguwo"
+],
+"math": [
+"Hisaabu",
+"Xisaabu"
+],
+"matter": [
+"Mowdhucu"
+],
+"mattress": [
+"godoro"
+],
+"mayor": [
+"Sindriko",
+"sindako"
+],
+"meal": [
+"Kuja"
+],
+"mean": [
+"Xaasidi"
+],
+"meaning": [
+"Ma'Ana",
+"Ma'Anaye"
+],
+"meanwhile": [
+"Kaambeye"
+],
+"measles": [
+"shuruwa"
+],
+"measure": [
+"Piima",
+"Khpiima",
+"abiri"
+],
+"measurement": [
+"Mpiimo"
+],
+"meat": [
+"Nama"
+],
+"mecca": [
+"Maka"
+],
+"mechanic": [
+"Mekaaniko",
+"makaaniko"
+],
+"medal": [
+"medaalya",
+"wisaamu"
+],
+"medical": [
+"Dawa"
+],
+"medicine": [
+"Dawa"
+],
+"meet": [
+"Kudirkamana"
+],
+"meeting": [
+"Kudirkamana",
+"gowoli",
+"jalsa",
+"mkutaano",
+"shiri"
+],
+"melon": [
+"Batiikhi"
+],
+"memorization": [
+"hifði"
+],
+"memory": [
+"Khkuumbuka",
+"Xasuusi"
+],
+"men": [
+"Wavli"
+],
+"mention": [
+"Hada"
+],
+"merciful": [
+"alrahmaani"
+],
+"mercy": [
+"rehma",
+"ruhumu"
+],
+"mere": [
+"Tu"
+],
+"mess": [
+"Khasi",
+"Rapsha"
+],
+"message": [
+"Khabari",
+"Risaala",
+"fariili",
+"risaala"
+],
+"metal": [
+"Chuuma"
+],
+"meter": [
+"Miitiri"
+],
+"middle": [
+"Kati"
+],
+"might": [
+"Hutasawara"
+],
+"mile": [
+"meeli"
+],
+"military": [
+"Majeeshi",
+"militaare"
+],
+"milk": [
+"Iziwa",
+"iziwa"
+],
+"millet": [
+"wiimbi"
+],
+"million": [
+"Malyoone"
+],
+"mind": [
+"Akhiŕi",
+"Ongo"
+],
+"mine": [
+"Ndaaka"
+],
+"minister": [
+"Waziiri"
+],
+"minor": [
+"Chihaba",
+"Haba"
+],
+"minute": [
+"Dakha",
+"dakha",
+"daqiiqa"
+],
+"miracle": [
+"Mocjeza"
+],
+"mirror": [
+"Chiŕoŕo"
+],
+"misfortune": [
+"chizamu"
+],
+"missile": [
+"Saaruukhi"
+],
+"mission": [
+"Kaazi"
+],
+"mistake": [
+"Khalta"
+],
+"mistakes": [
+"makosa"
+],
+"mix": [
+"Daangańyá"
+],
+"mixture": [
+"Dagańyiiza"
+],
+"model": [
+"Modeela"
+],
+"modern": [
+"Ilbahi"
+],
+"mogadishu": [
+"Hamari",
+"Mkhodiisho"
+],
+"mohammad": [
+"Mahmuudi"
+],
+"mold": [
+"baaro"
+],
+"moment": [
+"Daqiikha"
+],
+"monday": [
+"Jimatraatru"
+],
+"money": [
+"Peesa"
+],
+"monitor": [
+"Khsimamiya"
+],
+"monkey": [
+"nfuye"
+],
+"month": [
+"Meezi",
+"mweezi"
+],
+"mood": [
+"Haaŕi"
+],
+"moon": [
+"Meezi"
+],
+"moral": [
+"Tabi'A",
+"Tabica",
+"Akhlaakhi"
+],
+"more": [
+"Zaaydi"
+],
+"morning": [
+"Fijiri"
+],
+"morphology": [
+"sarfu"
+],
+"mortar": [
+"chinu"
+],
+"moscow": [
+"Mosko"
+],
+"mosque": [
+"Miskiti"
+],
+"mosquito": [
+"Mbuh",
+"mbu"
+],
+"mother": [
+"Maama",
+"maama"
+],
+"motor": [
+"Mutoore"
+],
+"motorcar": [
+"baabuuri"
+],
+"motorcycle": [
+"mooto"
+],
+"mount": [
+"Jabaŕi"
+],
+"mountain": [
+"Jabaŕi",
+"ijarbali"
+],
+"mouse": [
+"Mpana"
+],
+"moustache": [
+"Shaaribu",
+"Mashaaribu",
+"shaaribu"
+],
+"mouth": [
+"Kana",
+"kana"
+],
+"move": [
+"Soonga",
+"Ondroka"
+],
+"movement": [
+"Khtaharaka"
+],
+"movie": [
+"Filme"
+],
+"much": [
+"Niingih"
+],
+"mud": [
+"matotoope"
+],
+"mule": [
+"baghali"
+],
+"mum": [
+"Maama"
+],
+"murder": [
+"Kuvla"
+],
+"murderer": [
+"Khaatiŕi"
+],
+"muscle": [
+"Nguvu",
+"Murukhu",
+"murukhu"
+],
+"music": [
+"Muuzika",
+"muuzika"
+],
+"musician": [
+"Fanaani"
+],
+"muslim": [
+"Islaamu"
+],
+"mussels": [
+"mooskolo"
+],
+"must": [
+"Laazima"
+],
+"mystery": [
+"Siri"
+],
+"nairobi": [
+"Nayroobi"
+],
+"name": [
+"Ina"
+],
+"narrative": [
+"Qisa",
+"Sheeko"
+],
+"narrow": [
+"Nambaamba",
+"Chiŕe"
+],
+"nationality": [
+"Jinsi"
+],
+"native": [
+"Asliye",
+"Mahaliye"
+],
+"natural": [
+"Asli",
+"Aadhi",
+"Caadhi"
+],
+"nausea": [
+"Kuŕeewa"
+],
+"necessary": [
+"Laazima"
+],
+"neck": [
+"Shkosi"
+],
+"necklace": [
+"Shtaki"
+],
+"need": [
+"Khtaxaaja",
+"Khtahaaja"
+],
+"negative": [
+"Faalso"
+],
+"negotiation": [
+"Khshoratananoowa"
+],
+"neighbour": [
+"Jiraani",
+"Majiraani"
+],
+"neighbourhood": [
+"Haafa",
+"Xaafa"
+],
+"nerve": [
+"Hinzizi"
+],
+"network": [
+"Faasha",
+"Shawakha"
+],
+"news": [
+"Akhbaari",
+"Khabari"
+],
+"newspaper": [
+"Jornaale"
+],
+"nice": [
+"Suura"
+],
+"night": [
+"Masku"
+],
+"nine": [
+"Keendra"
+],
+"noah": [
+"Nuuhu"
+],
+"noise": [
+"Nkeleh"
+],
+"nomination": [
+"Khtalaba",
+"Talabata"
+],
+"none": [
+"Ntrupu"
+],
+"noon": [
+"Shpindri"
+],
+"normal": [
+"Caadhi"
+],
+"north": [
+"Kuvli"
+],
+"nose": [
+"Mpura"
+],
+"note": [
+"Andikah"
+],
+"notice": [
+"Khtraambuŕa"
+],
+"novel": [
+"Qisa",
+"Sheeko",
+"Riwaaya"
+],
+"november": [
+"Novembre"
+],
+"now": [
+"Issa"
+],
+"nuisance": [
+"Rapsha"
+],
+"number": [
+"Nambari"
+],
+"nut": [
+"Ntruugu"
+],
+"nutmeg": [
+"Jozi"
+],
+"nuts": [
+"Ntruugu"
+],
+"oar": [
+"ikasiya"
+],
+"oath": [
+"yamiini"
+],
+"object": [
+"Chiintru",
+"Zombo"
+],
+"obligation": [
+"Fardhi"
+],
+"occasion": [
+"Munaasaba"
+],
+"occupation": [
+"Kaazi"
+],
+"ocean": [
+"Bahari"
+],
+"ocracy": [
+"dimokhraadi"
+],
+"october": [
+"Octobre"
+],
+"octopus": [
+"nyaambo"
+],
+"odds": [
+"Kissi"
+],
+"offensive": [
+"Makruuhu"
+],
+"office": [
+"Hafiisa"
+],
+"officer": [
+"Sarkaaŕi",
+"ufishaale"
+],
+"official": [
+"Rasmi"
+],
+"oil": [
+"Maftra",
+"mafta",
+"ooliyo"
+],
+"okay": [
+"Barabara"
+],
+"old": [
+"Ishaambi",
+"Zamaani"
+],
+"olives": [
+"Zaytuni"
+],
+"omad": [
+"baduwi"
+],
+"onion": [
+"Struunguŕu",
+"shtuungulu"
+],
+"onsense": [
+"ufuuju"
+],
+"open": [
+"Fuunguŕa",
+"Waazi"
+],
+"opening": [
+"Khfunguloowa"
+],
+"operation": [
+"operasiyoone"
+],
+"opinion": [
+"Ra'i"
+],
+"opium": [
+"afyuuni"
+],
+"opponent": [
+"Mbiinzana"
+],
+"opportunity": [
+"Fursa"
+],
+"option": [
+"Khtala"
+],
+"orange": [
+"orancha",
+"ichuungwa"
+],
+"order": [
+"Khfarama"
+],
+"ordinary": [
+"Caadhi"
+],
+"organisation": [
+"Shirkaani"
+],
+"origin": [
+"Asli",
+"asli"
+],
+"original": [
+"Orjinaale"
+],
+"ornament": [
+"shoobu"
+],
+"orphan": [
+"ogoomu"
+],
+"ose": [
+"mpula"
+],
+"osition": [
+"harfujari"
+],
+"ostrich": [
+"mbuuni"
+],
+"out": [
+"Khtomoŕa",
+"Ibeńya"
+],
+"outcome": [
+"Komeeŕepi"
+],
+"outside": [
+"Ebeńyaani",
+"lpeengele"
+],
+"oven": [
+"Forno"
+],
+"overcoat": [
+"kabooti"
+],
+"owl": [
+"buuma",
+"guumeesi"
+],
+"owner": [
+"Menewe",
+"Milkiye"
+],
+"pack": [
+"Khpakiya"
+],
+"package": [
+"Jimla"
+],
+"padlock": [
+"qufuli"
+],
+"page": [
+"Lbegi"
+],
+"pain": [
+"Ulaazo"
+],
+"paint": [
+"Ranji"
+],
+"painting": [
+"taswiiri"
+],
+"pair": [
+"Walwaawo",
+"joogi"
+],
+"pakistan": [
+"Pakistaani"
+],
+"palate": [
+"dheneghi"
+],
+"pale": [
+"Bafta"
+],
+"palm": [
+"chiseengene"
+],
+"panel": [
+"Chizingitri"
+],
+"pant": [
+"Sarwaani"
+],
+"papaya": [
+"Ipapaayu"
+],
+"paper": [
+"Lwarakha"
+],
+"parent": [
+"Wazaazi",
+"Waalidi",
+"waalidi"
+],
+"parents": [
+"Waalidi"
+],
+"park": [
+"Imooro"
+],
+"parliament": [
+"barlamaani"
+],
+"parrot": [
+"Kasuuku",
+"kasuuku"
+],
+"part": [
+"Ya",
+"Nda"
+],
+"particular": [
+"Khaansa"
+],
+"partnership": [
+"Shirka"
+],
+"party": [
+"Xafla"
+],
+"pass": [
+"Pitra",
+"Khpisa",
+"Khpitra"
+],
+"passage": [
+"Ndiya"
+],
+"passenger": [
+"abiriya"
+],
+"passion": [
+"Hamu",
+"shookhi"
+],
+"passport": [
+"pasaporta"
+],
+"past": [
+"Ipisiŕo",
+"Itruushiŕo",
+"Zamaani"
+],
+"pasta": [
+"Paasta",
+"paasta"
+],
+"patch": [
+"karaaka"
+],
+"path": [
+"Ndiŕa"
+],
+"patience": [
+"sabraani"
+],
+"pattern": [
+"Mfumo"
+],
+"pause": [
+"Reebesha"
+],
+"pay": [
+"Ŕipa"
+],
+"payment": [
+"Kuŕipa",
+"tasliimu"
+],
+"peace": [
+"Amaani",
+"khalaasa"
+],
+"peacock": [
+"taawuusi"
+],
+"pearl": [
+"luulu"
+],
+"pedal": [
+"pedaalya"
+],
+"pen": [
+"Khalamu",
+"biiro"
+],
+"penalty": [
+"Ganaaha"
+],
+"penicillin": [
+"pinichiliina"
+],
+"penis": [
+"Iboŕo",
+"lbolo",
+"dakari"
+],
+"peppermint": [
+"paramendo"
+],
+"perfect": [
+"Barabara"
+],
+"perfume": [
+"parfuuma"
+],
+"permission": [
+"Rukhsa"
+],
+"permit": [
+"Rukhsa"
+],
+"persian": [
+"faarisi"
+],
+"personal": [
+"Shakhsi"
+],
+"personality": [
+"Camaŕi",
+"Amaŕi"
+],
+"pestle": [
+"muunti"
+],
+"petrolmax": [
+"tiriiki"
+],
+"petromax": [
+"bitirmaakis"
+],
+"pharmacy": [
+"farmachiya"
+],
+"phase": [
+"Daraja"
+],
+"phenomenon": [
+"Cajabu"
+],
+"philosophy": [
+"Falsafa"
+],
+"phlegm": [
+"ibalghamu"
+],
+"phone": [
+"Taleefano"
+],
+"photo": [
+"Picha"
+],
+"photograph": [
+"Picha"
+],
+"phrase": [
+"Kilma"
+],
+"physician": [
+"Dakhtari"
+],
+"pick": [
+"Tala"
+],
+"pickle": [
+"Achaari"
+],
+"picnic": [
+"mandari"
+],
+"picture": [
+"Piicha"
+],
+"pig": [
+"khanziiri"
+],
+"pigeon": [
+"ndiiwa"
+],
+"pigeons": [
+"Ndiiwah"
+],
+"pile": [
+"Paanzańya"
+],
+"pillar": [
+"rukni"
+],
+"pillow": [
+"mtaawo"
+],
+"pilot": [
+"Biyilooti"
+],
+"pinch": [
+"shkuta"
+],
+"pineapple": [
+"Cananaasi",
+"ananaasi"
+],
+"pipe": [
+"Bomba",
+"Tuubo",
+"chijiiko"
+],
+"pistol": [
+"bastoola"
+],
+"piston": [
+"bastoone"
+],
+"pitch": [
+"Sawti"
+],
+"place": [
+"Mahala",
+"makaani"
+],
+"plan": [
+"Mpaango",
+"mpaangu"
+],
+"plane": [
+"Dayura"
+],
+"planet": [
+"Duniya"
+],
+"plant": [
+"Awuri"
+],
+"plastic": [
+"Palaastika",
+"laakiri",
+"palastika",
+"plaastika"
+],
+"plate": [
+"chijamu",
+"sahani"
+],
+"play": [
+"Tezah",
+"Matezo"
+],
+"pleasure": [
+"Raaha",
+"Mabsuuti"
+],
+"plenty": [
+"Niingi"
+],
+"plumber": [
+"Fuunzi"
+],
+"plus": [
+"Kabiya",
+"Na"
+],
+"pocket": [
+"Chowovu"
+],
+"point": [
+"Shteté"
+],
+"poison": [
+"sumu"
+],
+"pole": [
+"qutbi"
+],
+"policeman": [
+"Askari"
+],
+"policy": [
+"Siyaasa"
+],
+"polio": [
+"dabeele"
+],
+"politics": [
+"Siyaasa",
+"siyaasa"
+],
+"pollution": [
+"Moshi"
+],
+"pomegranate": [
+"Rumaani",
+"rumaani"
+],
+"poor": [
+"Masakiini"
+],
+"pop": [
+"Khkawlika"
+],
+"porch": [
+"Balakoone"
+],
+"porcupine": [
+"kashiindri"
+],
+"port": [
+"Bandari",
+"foorða",
+"furða"
+],
+"porter": [
+"hamaali"
+],
+"portion": [
+"Khiyaasi",
+"ifuungo"
+],
+"portrait": [
+"Picha"
+],
+"pose": [
+"Koonesha"
+],
+"position": [
+"Poosto"
+],
+"positive": [
+"Xaqiiqa"
+],
+"possibility": [
+"imkaani"
+],
+"possible": [
+"Khtasawara"
+],
+"post": [
+"posta"
+],
+"pot": [
+"Sufuriya"
+],
+"potato": [
+"Bataata"
+],
+"potatoes": [
+"Bataata"
+],
+"pound": [
+"Khpoondra",
+"ratali"
+],
+"poverty": [
+"Masaakiini",
+"faqri",
+"ufaqri"
+],
+"powder": [
+"PooᴺDha"
+],
+"power": [
+"Nguvu",
+"awoodi"
+],
+"practice": [
+"Paraatika",
+"Kubaratiya"
+],
+"praise": [
+"hamdi"
+],
+"preference": [
+"Khpendah"
+],
+"pregnancy": [
+"rimi"
+],
+"president": [
+"Ra'iisi",
+"maðahweena"
+],
+"pressure": [
+"Kumuskuma"
+],
+"pretend": [
+"Khfańya"
+],
+"price": [
+"Be'i"
+],
+"pride": [
+"Kivri",
+"Kibri"
+],
+"priest": [
+"baadiri"
+],
+"primary": [
+"Awaŕi"
+],
+"principle": [
+"Mabda'A"
+],
+"print": [
+"Champa"
+],
+"prior": [
+"Ntasa"
+],
+"priority": [
+"Muhima"
+],
+"prison": [
+"Habaasa",
+"Steeshini",
+"habaasa"
+],
+"prisoner": [
+"habuusi"
+],
+"privacy": [
+"Faraaqa"
+],
+"private": [
+"Sirri"
+],
+"problem": [
+"Mushkila",
+"Problema",
+"porobleema"
+],
+"procedure": [
+"Khfańya"
+],
+"produce": [
+"Khfaańya"
+],
+"product": [
+"Zoombo"
+],
+"profession": [
+"kaazi"
+],
+"professor": [
+"Parafasoone",
+"Ustaadi",
+"Maalimu",
+"profesoore"
+],
+"profit": [
+"Faydá",
+"mapato"
+],
+"program": [
+"Prograama",
+"Barnaamij"
+],
+"progress": [
+"utaqadamu"
+],
+"project": [
+"Mashruuci"
+],
+"promise": [
+"Ahadi",
+"Balani",
+"daaraka"
+],
+"prompt": [
+"Degdegi"
+],
+"proof": [
+"ithbaati"
+],
+"property": [
+"Milkiye",
+"Maaŕi"
+],
+"prophet": [
+"nabiyi",
+"mtume"
+],
+"prostitute": [
+"mnyakazi",
+"sharmuuta",
+"myakazi"
+],
+"protest": [
+"Mudhaaharaat"
+],
+"proverb": [
+"mahmaahi"
+],
+"provisions": [
+"sehe"
+],
+"public": [
+"Ummati",
+"Waantru",
+"aamma"
+],
+"pull": [
+"Giita"
+],
+"pumpkin": [
+"Iboori"
+],
+"pun": [
+"Kajini"
+],
+"punishment": [
+"Adhaabu",
+"iqaabu"
+],
+"purchase": [
+"Kuuŕa"
+],
+"purgative": [
+"burgante"
+],
+"push": [
+"Uskuma"
+],
+"put": [
+"Triya"
+],
+"pyjamas": [
+"pijaama"
+],
+"quality": [
+"Nooci"
+],
+"quarantine": [
+"nkaambi"
+],
+"quarter": [
+"Robo",
+"haafa"
+],
+"queen": [
+"Surtaani",
+"raani"
+],
+"question": [
+"Suaaŕi"
+],
+"quick": [
+"Kahima"
+],
+"quiet": [
+"ᴺDhasi",
+"Dibidhi"
+],
+"rabbit": [
+"Bakayleh",
+"arnabu"
+],
+"raddish": [
+"baqali"
+],
+"radiator": [
+"radiyatoore"
+],
+"radio": [
+"Raadiyo",
+"raadiyo"
+],
+"rain": [
+"Nvuŕa",
+"nvula"
+],
+"rainbow": [
+"ijaanvula"
+],
+"raise": [
+"Khkorsha"
+],
+"raisin": [
+"zabiibu"
+],
+"rank": [
+"Safa",
+"garaada"
+],
+"ransom": [
+"fidya"
+],
+"rapid": [
+"Kahima"
+],
+"rascal": [
+"falqa"
+],
+"rat": [
+"mpana"
+],
+"rate": [
+"Piima"
+],
+"ration": [
+"raashini"
+],
+"raw": [
+"Mbiti"
+],
+"razor": [
+"Chirenza",
+"leembe",
+"chireenza"
+],
+"read": [
+"Soma"
+],
+"reading": [
+"Nakhsoma"
+],
+"ready": [
+"Tayaari"
+],
+"real": [
+"Zalila",
+"Asli"
+],
+"reality": [
+"Xayaati"
+],
+"recall": [
+"Khkuumbuka"
+],
+"receipt": [
+"Hisaabu",
+"rasiidi",
+"resiiti"
+],
+"recent": [
+"Khariibu"
+],
+"recognition": [
+"Kumtraambuŕa"
+],
+"recommendation": [
+"Khpenzeŕezoowa"
+],
+"record": [
+"zuuba"
+],
+"recovery": [
+"Nakhpuŕa"
+],
+"recruit": [
+"Kaajira"
+],
+"red": [
+"Huundru"
+],
+"reduction": [
+"Khpuunguza",
+"Khiyaasisha"
+],
+"referee": [
+"aarbitro"
+],
+"refrigerator": [
+"farachidera",
+"frijideeri"
+],
+"refugee": [
+"Khaxooti",
+"qakhooti"
+],
+"refuse": [
+"Kiiza"
+],
+"regime": [
+"Rigiimu"
+],
+"region": [
+"Muuyi"
+],
+"regret": [
+"shalaayi"
+],
+"regular": [
+"Daaimu"
+],
+"reject": [
+"Kiiza"
+],
+"relation": [
+"Izaŕeena"
+],
+"relationship": [
+"ilaakha"
+],
+"relative": [
+"Wazaazi",
+"ndru"
+],
+"release": [
+"Khtomoŕa"
+],
+"relief": [
+"Khpumuŕa"
+],
+"religion": [
+"Diini",
+"diini"
+],
+"remote": [
+"Rimooti"
+],
+"remove": [
+"Koondrosha"
+],
+"repeat": [
+"Ruudiya"
+],
+"reply": [
+"Jiiba"
+],
+"report": [
+"ripooti"
+],
+"reporter": [
+"Akhbaari"
+],
+"representative": [
+"mumathili",
+"niyaaba"
+],
+"reputation": [
+"Siifa"
+],
+"request": [
+"Khtuluba"
+],
+"requirement": [
+"Mataxaji"
+],
+"resemblance": [
+"shibhi"
+],
+"reservation": [
+"Uxifaadhi",
+"Xifaadhi"
+],
+"resident": [
+"Mkeezi"
+],
+"resolve": [
+"Kumaŕizanya",
+"Khpatranisha"
+],
+"respect": [
+"Xeshma",
+"Ixtiraamu",
+"ihtiraamu"
+],
+"response": [
+"Majiibu"
+],
+"restaurant": [
+"Magahawa"
+],
+"restriction": [
+"Shuruuti"
+],
+"return": [
+"Ruuda"
+],
+"revenge": [
+"qisaasi"
+],
+"rheumatism": [
+"riihi",
+"romatismo"
+],
+"rhinoceros": [
+"faaru",
+"wegeli"
+],
+"rhythm": [
+"Wazaana"
+],
+"rib": [
+"Mbavu"
+],
+"rice": [
+"mpuunga"
+],
+"rich": [
+"Taajiri"
+],
+"riddle": [
+"lughzi",
+"shtandrawili"
+],
+"ride": [
+"Ineenza"
+],
+"ridicule": [
+"ðihaaka"
+],
+"rifle": [
+"Rasaasi"
+],
+"right": [
+"kubli"
+],
+"rim": [
+"lpiingo"
+],
+"ring": [
+"Shpetre",
+"shpete"
+],
+"rip": [
+"Kaatruŕa"
+],
+"rise": [
+"Khfura"
+],
+"risk": [
+"Khatari"
+],
+"river": [
+"Wowi",
+"wowi"
+],
+"road": [
+"Laame",
+"Ndiya"
+],
+"roar": [
+"gorooma"
+],
+"rock": [
+"Ijiwe",
+"mwaamba"
+],
+"rocket": [
+"Saruukhi"
+],
+"romantic": [
+"Mapeendo"
+],
+"roof": [
+"Jasi"
+],
+"room": [
+"Mtaana",
+"ghurfa",
+"mtaana"
+],
+"rooster": [
+"Orri"
+],
+"root": [
+"Hinzizi"
+],
+"rope": [
+"Lkaambaŕa"
+],
+"rosary": [
+"tasbihi"
+],
+"rose": [
+"Fiyoore",
+"wardi"
+],
+"rough": [
+"Mkaŕi"
+],
+"round": [
+"Mviriinge"
+],
+"route": [
+"Ndiŕa"
+],
+"routine": [
+"Daaimu"
+],
+"row": [
+"Safa"
+],
+"rub": [
+"Panguŕa"
+],
+"ruin": [
+"igoofu"
+],
+"rule": [
+"Matarsho"
+],
+"ruler": [
+"mwishtari"
+],
+"rum": [
+"ruum"
+],
+"run": [
+"Fakata"
+],
+"running": [
+"Nakhfakata"
+],
+"rupee": [
+"rupiya"
+],
+"rush": [
+"Taxanaani",
+"Mafakato"
+],
+"russia": [
+"Ruusya"
+],
+"russian": [
+"Ruusiya"
+],
+"rust": [
+"nkutu",
+"miriri"
+],
+"sac": [
+"nteenga"
+],
+"safe": [
+"Amaani",
+"khazaana",
+"khazna"
+],
+"sail": [
+"itaanga"
+],
+"salad": [
+"Ansalaata"
+],
+"salary": [
+"Mshahara"
+],
+"sale": [
+"Kuuza"
+],
+"salt": [
+"Munu",
+"munu"
+],
+"salute": [
+"saluuti"
+],
+"same": [
+"Sawa"
+],
+"sample": [
+"Modeela",
+"Saampuli"
+],
+"sand": [
+"Mtaanga",
+"mtaanga"
+],
+"sandals": [
+"Sandali"
+],
+"sandalwood": [
+"roohaani"
+],
+"sandpaper": [
+"msaasa"
+],
+"sardine": [
+"Muffu"
+],
+"satellite": [
+"Diishi"
+],
+"saturday": [
+"Mfumajima"
+],
+"sauce": [
+"Mtuzi"
+],
+"saucepan": [
+"Sufuriya"
+],
+"save": [
+"Kungamańya"
+],
+"saving": [
+"Ungamańiize"
+],
+"saw": [
+"musmiino"
+],
+"say": [
+"Hada"
+],
+"scabies": [
+"andho",
+"isnidhaamis"
+],
+"scale": [
+"Miizaani",
+"mtaange"
+],
+"scandal": [
+"Fadhiixa",
+"Kashfa"
+],
+"scare": [
+"chinaho"
+],
+"scarf": [
+"Hijaabu"
+],
+"scene": [
+"Xalqa"
+],
+"scheme": [
+"Mpaango"
+],
+"scholarship": [
+"Masoomo",
+"minha"
+],
+"school": [
+"Skoola",
+"skoola"
+],
+"science": [
+"Culuumu",
+"Scientific",
+"Scientist",
+"uluumu"
+],
+"scissors": [
+"maqasi"
+],
+"scratch": [
+"Ńyakuŕa"
+],
+"script": [
+"Kaandika"
+],
+"sea": [
+"Bahari",
+"tawala"
+],
+"search": [
+"Kumeera"
+],
+"seashells": [
+"Maambah"
+],
+"season": [
+"Hawa",
+"musimu"
+],
+"seat": [
+"Chitti"
+],
+"second": [
+"piili",
+"sekondo"
+],
+"secret": [
+"Sirri",
+"siri"
+],
+"secretary": [
+"Karaani",
+"segretaariyo"
+],
+"section": [
+"Daraja"
+],
+"security": [
+"Waardiya",
+"amni"
+],
+"seed": [
+"awuuri"
+],
+"seek": [
+"Kumeera"
+],
+"self": [
+"Menewe"
+],
+"sell": [
+"Uzá"
+],
+"seller": [
+"Muza"
+],
+"semen": [
+"maniyi",
+"shahawa"
+],
+"semester": [
+"simista"
+],
+"senator": [
+"Sindiko",
+"Sindaku"
+],
+"senior": [
+"Mzeeŕe"
+],
+"sense": [
+"Khtaambuŕa"
+],
+"sentence": [
+"Xokomowa"
+],
+"separate": [
+"Mbaŕi"
+],
+"september": [
+"Septembre"
+],
+"sequin": [
+"fiini"
+],
+"sergeant": [
+"sarjente"
+],
+"series": [
+"Musalsali"
+],
+"servant": [
+"Mtrumisho",
+"khaadimu",
+"mtuuma",
+"mtumishi"
+],
+"serve": [
+"Awańya"
+],
+"sesame": [
+"mashtaayta"
+],
+"settle": [
+"Khpatranisha"
+],
+"seven": [
+"Saba"
+],
+"sex": [
+"Jinsi"
+],
+"shade": [
+"Hoosi"
+],
+"shadow": [
+"Chivli"
+],
+"shake": [
+"Kiska"
+],
+"shame": [
+"Ebu"
+],
+"share": [
+"Awańya"
+],
+"shark": [
+"Mpaampa",
+"mpaampa"
+],
+"sharp": [
+"Mkaŕi"
+],
+"sheath": [
+"ijali"
+],
+"sheet": [
+"Lwarakha"
+],
+"sheikh": [
+"Sheikhi"
+],
+"shelf": [
+"rafu"
+],
+"shell": [
+"Maambah"
+],
+"shield": [
+"gaashaani"
+],
+"shilling": [
+"shiliingi"
+],
+"shine": [
+"Kuwaŕa"
+],
+"ship": [
+"Markabu",
+"markabu"
+],
+"shirt": [
+"Shaatri",
+"shaati"
+],
+"shit": [
+"Itruzi",
+"Matruzi"
+],
+"shock": [
+"Kunaha"
+],
+"shoe": [
+"Chiyaatru",
+"chilaatu"
+],
+"shoes": [
+"Ziyaatru"
+],
+"shop": [
+"Duka",
+"duka"
+],
+"short": [
+"Chigobe"
+],
+"shoulder": [
+"Garabu"
+],
+"shout": [
+"Lkelé"
+],
+"shovel": [
+"badiila"
+],
+"show": [
+"Koonesha"
+],
+"shower": [
+"Kowa"
+],
+"shrimp": [
+"ngaamba",
+"zigambari",
+"gambaruusi"
+],
+"shroud": [
+"kafani",
+"sanda"
+],
+"sick": [
+"Kuŕeewa"
+],
+"side": [
+"Jiha"
+],
+"sieve": [
+"Chimiiro",
+"shkukuunto",
+"chimiiro"
+],
+"sigh": [
+"Khpumuŕa"
+],
+"sight": [
+"Kuwona"
+],
+"sign": [
+"Ishaara",
+"seeni"
+],
+"signal": [
+"Xaraara",
+"seenyo"
+],
+"signature": [
+"sahiiha"
+],
+"silk": [
+"hariiri"
+],
+"silver": [
+"Bulukaato"
+],
+"simple": [
+"Sahaŕi"
+],
+"sin": [
+"Dhambih",
+"ithmu"
+],
+"singer": [
+"Fanaani",
+"mwimbaaji"
+],
+"singing": [
+"Kiimbah"
+],
+"single": [
+"Yopeke"
+],
+"sinking": [
+"Kuzaama"
+],
+"sinner": [
+"muðnibu"
+],
+"sins": [
+"Madhambih"
+],
+"sir": [
+"Maalimu"
+],
+"sister": [
+"mbuja"
+],
+"site": [
+"Mahala"
+],
+"situation": [
+"Haaŕi"
+],
+"six": [
+"Sita"
+],
+"sixth": [
+"sudusi"
+],
+"sixty": [
+"sitiini"
+],
+"size": [
+"Abiri"
+],
+"skin": [
+"Ngozi"
+],
+"skirt": [
+"Gona"
+],
+"sky": [
+"Kuzimu"
+],
+"slave": [
+"Mtraana",
+"hanti",
+"rakhi"
+],
+"sleep": [
+"Ŕaaŕa"
+],
+"slice": [
+"Faliikhi"
+],
+"slide": [
+"Sheera"
+],
+"slight": [
+"Shkhadaraa"
+],
+"slip": [
+"Sheera"
+],
+"small": [
+"Chihaba"
+],
+"smallpox": [
+"furuqu"
+],
+"smell": [
+"Nuunka",
+"arfu"
+],
+"smile": [
+"Teka"
+],
+"smiling": [
+"tabasamu"
+],
+"smoke": [
+"mooshi"
+],
+"smooth": [
+"Noŕooŕo"
+],
+"snake": [
+"noka"
+],
+"snatch": [
+"Kumńyakuŕa"
+],
+"snow": [
+"Barafu"
+],
+"soap": [
+"Saabuni",
+"saabuuni"
+],
+"social": [
+"Bashaaŕole"
+],
+"sock": [
+"Khufu",
+"Shkhufu",
+"khufu"
+],
+"socks": [
+"Khufu"
+],
+"solder": [
+"alhamu"
+],
+"soldier": [
+"Majeeshi"
+],
+"solenoid": [
+"bubiina"
+],
+"solution": [
+"Teŕe",
+"hali"
+],
+"somalia": [
+"Soomaaliya"
+],
+"son": [
+"Miimbiŕi"
+],
+"song": [
+"Liimbo",
+"ndriimbo",
+"liimbo"
+],
+"songs": [
+"Ndriimbo"
+],
+"soul": [
+"Ruuhu",
+"Nafsi"
+],
+"sound": [
+"Sabti",
+"dhokhookhi"
+],
+"soup": [
+"Shurba",
+"Mataaza"
+],
+"sour": [
+"Siita"
+],
+"soursop": [
+"Anuuna"
+],
+"south": [
+"Kusoto"
+],
+"space": [
+"Nafasi"
+],
+"spark": [
+"ltete"
+],
+"spear": [
+"ifumo"
+],
+"special": [
+"Spechaale"
+],
+"speech": [
+"Koodhi",
+"Maneeno",
+"khutba"
+],
+"speed": [
+"Fakatisha"
+],
+"spelling": [
+"hingaaði"
+],
+"spices": [
+"Hawaaji",
+"Xawaaji"
+],
+"spider": [
+"ankabuuti",
+"ivuuyu"
+],
+"spin": [
+"Meersha"
+],
+"spinach": [
+"Mboga"
+],
+"spirit": [
+"mpepo"
+],
+"spit": [
+"mate"
+],
+"spleen": [
+"Lwingu",
+"lwiingu"
+],
+"splinter": [
+"ntanu"
+],
+"split": [
+"Bigańya"
+],
+"sponge": [
+"sfanji"
+],
+"spoon": [
+"Lkoombe",
+"Lkombe"
+],
+"sport": [
+"Matezo",
+"spoorti"
+],
+"spot": [
+"Shtete",
+"Posto"
+],
+"sprain": [
+"murka"
+],
+"spread": [
+"Taaga"
+],
+"spring": [
+"Moola",
+"moola"
+],
+"spy": [
+"jaajuusi"
+],
+"square": [
+"Murabac"
+],
+"squeeze": [
+"Miira"
+],
+"squid": [
+"ngisi"
+],
+"stage": [
+"Daraja"
+],
+"stair": [
+"Itaraja"
+],
+"stairs": [
+"Mataraja"
+],
+"stand": [
+"Simama"
+],
+"standing": [
+"Khsimama"
+],
+"star": [
+"Nootra",
+"noota"
+],
+"stare": [
+"Ŕangala"
+],
+"start": [
+"Anza"
+],
+"state": [
+"Muyi"
+],
+"station": [
+"Steeshini"
+],
+"stay": [
+"Kayaanta"
+],
+"steak": [
+"Busteeki"
+],
+"steal": [
+"Kubooŕa"
+],
+"steel": [
+"Chuuma"
+],
+"step": [
+"Itaraja",
+"Chiziingitri",
+"talaawu"
+],
+"stick": [
+"Lutri",
+"luti"
+],
+"stir": [
+"Treendreza"
+],
+"stomach": [
+"Miimbah",
+"miimba"
+],
+"stone": [
+"Ijiwe",
+"ijiwe"
+],
+"stones": [
+"mawe"
+],
+"stop": [
+"Reebesha"
+],
+"storage": [
+"Maqaziina"
+],
+"store": [
+"Duka"
+],
+"storehouse": [
+"bakhaari",
+"bokhaari",
+"ghaala"
+],
+"storm": [
+"Tuufaani",
+"ðarba"
+],
+"story": [
+"Qisa",
+"hikaaya"
+],
+"straight": [
+"Dirito"
+],
+"stranger": [
+"muqariibu"
+],
+"strategy": [
+"Mpaango"
+],
+"strawberries": [
+"Farowla"
+],
+"street": [
+"Ndiŕa",
+"Ibańya"
+],
+"strength": [
+"Nguvu"
+],
+"stress": [
+"Murugu",
+"Mushkila"
+],
+"stretch": [
+"Giita",
+"Taaŕaza"
+],
+"strike": [
+"iðraabu"
+],
+"string": [
+"Luzi"
+],
+"stroll": [
+"tafaruji"
+],
+"struggle": [
+"ᴺDhibika"
+],
+"student": [
+"Maafunzi",
+"mwanaachiwo",
+"mwanafuunzi",
+"mwanaaskoola",
+"arday"
+],
+"studio": [
+"stuudiyo"
+],
+"study": [
+"Khsooma"
+],
+"stuff": [
+"Ziintru"
+],
+"stupid": [
+"Stubid",
+"Doqani"
+],
+"stuttering": [
+"itetela"
+],
+"style": [
+"Jeesto"
+],
+"subject": [
+"Maada"
+],
+"submarine": [
+"sotomariina"
+],
+"success": [
+"Mraadi",
+"ijaaba",
+"liwaani",
+"najaahi"
+],
+"sudan": [
+"Sudaani"
+],
+"suez": [
+"Suweesi"
+],
+"sugar": [
+"Suukari",
+"suukari"
+],
+"suit": [
+"Suutri"
+],
+"sultan": [
+"surtaani"
+],
+"summer": [
+"filaali"
+],
+"summons": [
+"baruwa"
+],
+"sun": [
+"Iwa",
+"shamsi",
+"iwa"
+],
+"sunday": [
+"Jimapiili"
+],
+"super": [
+"Ntro"
+],
+"superstition": [
+"ghuraafaati"
+],
+"supervision": [
+"kormeeri"
+],
+"supervisor": [
+"msimamishi",
+"msimamizi"
+],
+"supply": [
+"Khpakiza"
+],
+"support": [
+"Khsayda"
+],
+"surface": [
+"Nti"
+],
+"surgery": [
+"Camaliya"
+],
+"surprise": [
+"Mufaaja'A",
+"yaabu"
+],
+"survivor": [
+"Khsiigata"
+],
+"suspect": [
+"Mtuhiya"
+],
+"suspicion": [
+"ðana"
+],
+"sweep": [
+"Peeŕa"
+],
+"sweet": [
+"Ziloozi"
+],
+"sweets": [
+"Ziloozi"
+],
+"swim": [
+"Oweŕa"
+],
+"sword": [
+"lpaanga"
+],
+"swordfish": [
+"abuseefu"
+],
+"syphilis": [
+"ziloondra",
+"sifiilito"
+],
+"syria": [
+"Surya"
+],
+"table": [
+"Menza",
+"meeza"
+],
+"tactic": [
+"Taatica"
+],
+"tail": [
+"Ikiŕa",
+"Mkiŕa"
+],
+"tailor": [
+"saarto"
+],
+"take": [
+"Traaŕa"
+],
+"tale": [
+"Xikaaya",
+"Sheeko",
+"Qisa"
+],
+"talk": [
+"Koodha"
+],
+"tall": [
+"Muŕe",
+"Yiŕe"
+],
+"tamarind": [
+"Ukaawu"
+],
+"tank": [
+"Baŕmiiŕi"
+],
+"tanzania": [
+"Tanganyika",
+"Tanzaanya"
+],
+"tap": [
+"Bomba",
+"Tuubo"
+],
+"tape": [
+"Chijamu",
+"shariita",
+"shoroto"
+],
+"task": [
+"Ziintru",
+"Kaazi"
+],
+"tassel": [
+"shtaambi"
+],
+"tax": [
+"Taksi"
+],
+"tea": [
+"Chaayi",
+"chaayi"
+],
+"teach": [
+"Soomesha"
+],
+"teacher": [
+"Maalimu"
+],
+"team": [
+"tiimu"
+],
+"tear": [
+"Itozi",
+"itozi"
+],
+"teeth": [
+"Miino"
+],
+"telephone": [
+"Taleefano"
+],
+"television": [
+"Talaviziyoone",
+"tiivi"
+],
+"tell": [
+"Hada",
+"Maambiŕe"
+],
+"temperature": [
+"Xaraara"
+],
+"temporary": [
+"Kaambeŕe"
+],
+"ten": [
+"Ikumi",
+"ikumi"
+],
+"tension": [
+"Kumvuutra"
+],
+"tent": [
+"Kheema",
+"kheema"
+],
+"terms": [
+"Masharti"
+],
+"terror": [
+"Shtriisho"
+],
+"test": [
+"Imtihaani"
+],
+"testicle": [
+"Ikoondé",
+"ikoonde"
+],
+"testicles": [
+"Makoondé"
+],
+"testimony": [
+"Ushuhuudi"
+],
+"text": [
+"Ziina"
+],
+"thanks": [
+"shukri",
+"shukuru"
+],
+"theatre": [
+"Masraxiya"
+],
+"then": [
+"Numake"
+],
+"thick": [
+"Inené"
+],
+"thief": [
+"mwiizi",
+"mnyakuzi",
+"mtooro"
+],
+"thigh": [
+"Matrako"
+],
+"thimble": [
+"kustubaani"
+],
+"think": [
+"Fikira"
+],
+"thinking": [
+"Khfikira"
+],
+"third": [
+"Traatru",
+"taatu"
+],
+"thirst": [
+"ooni"
+],
+"thirteen": [
+"talataashara"
+],
+"thirty": [
+"Thalaathiini",
+"thalaathiini"
+],
+"thorn": [
+"mwiiwa"
+],
+"thought": [
+"Fikiri"
+],
+"thousand": [
+"Alfu",
+"alfu"
+],
+"thread": [
+"luzi"
+],
+"threat": [
+"Shtriisho",
+"gulguuli",
+"tahdiidi"
+],
+"three": [
+"Ntratru",
+"thalaatha"
+],
+"threshold": [
+"chiziingiti"
+],
+"throat": [
+"Lmiŕo",
+"dhuuni",
+"igoroombo",
+"chimizo"
+],
+"throw": [
+"latiya"
+],
+"thunder": [
+"guule"
+],
+"thursday": [
+"Arkhamiisi",
+"arkhamiisi"
+],
+"tick": [
+"mpʰapaasi"
+],
+"ticket": [
+"Tikiti",
+"bilyeeti",
+"tikiti"
+],
+"tie": [
+"Garavatá"
+],
+"tiger": [
+"Mpissi"
+],
+"tilapia": [
+"Talapiya"
+],
+"tire": [
+"ijuulu"
+],
+"tiredness": [
+"oofu"
+],
+"tissue": [
+"Mandiili"
+],
+"title": [
+"Inna"
+],
+"tobacco": [
+"Tibaaku",
+"tubaaku"
+],
+"today": [
+"Ŕeeŕo"
+],
+"tomato": [
+"Ńyańa",
+"nyaanya"
+],
+"tomatoes": [
+"Ńyańya"
+],
+"tomorrow": [
+"Keesho"
+],
+"tone": [
+"Sawti"
+],
+"tongue": [
+"Limi",
+"limi"
+],
+"tonsils": [
+"khuuni"
+],
+"tooth": [
+"Yiino",
+"yiino"
+],
+"topic": [
+"Mowdhuucu"
+],
+"torah": [
+"tooraati"
+],
+"tortoise": [
+"idiindiini",
+"igombegoombe",
+"ijungujuungu"
+],
+"toss": [
+"Latiya"
+],
+"total": [
+"Jumla"
+],
+"touch": [
+"Daara"
+],
+"tough": [
+"Mkaŕi"
+],
+"tour": [
+"Ziara"
+],
+"tourist": [
+"Dalxiis",
+"Khtamasha"
+],
+"tournament": [
+"Mashindramano"
+],
+"towel": [
+"Shogomano",
+"shogamaano"
+],
+"tower": [
+"Mnaara"
+],
+"town": [
+"muuyi"
+],
+"toy": [
+"jokaatoli"
+],
+"trademark": [
+"chappa"
+],
+"tradition": [
+"Dastuuri",
+"taqliidi"
+],
+"traditions": [
+"taqaaliidi"
+],
+"tragedy": [
+"Xuzni"
+],
+"trail": [
+"Ndiya"
+],
+"train": [
+"Tariina",
+"Tareena",
+"tereena"
+],
+"training": [
+"Mafuunzo",
+"tadriibu"
+],
+"tranquility": [
+"tamkiini"
+],
+"transition": [
+"Kubadila"
+],
+"translator": [
+"mfasiri",
+"mtarjumaani"
+],
+"travel": [
+"Safari"
+],
+"traveler": [
+"msaafiri"
+],
+"tree": [
+"Ishaka",
+"muti"
+],
+"trembling": [
+"shtetemeko",
+"shtetemo"
+],
+"trend": [
+"Ilbahi"
+],
+"tribe": [
+"Qabeeŕa"
+],
+"trick": [
+"Khiyaana"
+],
+"trip": [
+"Safari",
+"Rexla"
+],
+"troops": [
+"Majeeshi"
+],
+"trouble": [
+"Shida",
+"Mushkila"
+],
+"troubles": [
+"matata"
+],
+"trouser": [
+"Sarwaani"
+],
+"trousers": [
+"Sarwaani"
+],
+"true": [
+"Zalila"
+],
+"trust": [
+"Amaana",
+"thiqa"
+],
+"truth": [
+"Haqeeqa",
+"Xaqeeqa"
+],
+"try": [
+"Jaariba"
+],
+"tube": [
+"Tuubo"
+],
+"tuberculosis": [
+"urugu"
+],
+"tuesday": [
+"Jimaneh"
+],
+"tunnel": [
+"Bontaani"
+],
+"turban": [
+"chileemba"
+],
+"turk": [
+"mturki"
+],
+"turkey": [
+"Turkiya"
+],
+"turn": [
+"Meera",
+"tooka"
+],
+"turtles": [
+"Nkaasa"
+],
+"twelve": [
+"ithnaashara"
+],
+"twenty": [
+"Ishiriini",
+"ishiriini"
+],
+"twin": [
+"Mpata",
+"mpata"
+],
+"type": [
+"Andika"
+],
+"typhoon": [
+"Tuufaani"
+],
+"uganda": [
+"Ugaandra"
+],
+"ultimate": [
+"Aakhiri"
+],
+"umber": [
+"nambari",
+"raqamu"
+],
+"umbilicus": [
+"chishupa"
+],
+"umbrella": [
+"Shaatara",
+"ishaatara",
+"isheetara"
+],
+"underarms": [
+"maapa"
+],
+"understanding": [
+"Khfahamishoowa"
+],
+"undertaker": [
+"mziishi"
+],
+"university": [
+"Jaamaca"
+],
+"unknown": [
+"Haysoowi"
+],
+"urge": [
+"Xaaja"
+],
+"urine": [
+"mane"
+],
+"urse": [
+"farmiyeeri",
+"infermiyeere",
+"naarsi"
+],
+"ursing": [
+"farmiyeeri"
+],
+"user": [
+"Isticmaali"
+],
+"ust": [
+"jaraadi"
+],
+"utmeg": [
+"joozi"
+],
+"vacation": [
+"Khtamasha"
+],
+"vagina": [
+"Ndini"
+],
+"valley": [
+"Maduuri"
+],
+"valuable": [
+"Khiima"
+],
+"value": [
+"Khiima"
+],
+"vegetable": [
+"Khudhaari"
+],
+"vehicle": [
+"Gaari"
+],
+"version": [
+"Lamna"
+],
+"vessel": [
+"Barmiiŕi"
+],
+"victory": [
+"Khshiindra"
+],
+"video": [
+"Viidiyo"
+],
+"view": [
+"Kuŕangala"
+],
+"village": [
+"Shtuuŕo",
+"Maduuri"
+],
+"violation": [
+"Shadidi"
+],
+"virtue": [
+"Zeema"
+],
+"vision": [
+"Kuwona"
+],
+"visit": [
+"Mziyaarata"
+],
+"visitation": [
+"Ziyaara"
+],
+"voice": [
+"Sabti",
+"Sowti"
+],
+"volume": [
+"Sowti"
+],
+"vomit": [
+"Matrapika"
+],
+"wage": [
+"Mshahara"
+],
+"wait": [
+"Yiindra"
+],
+"wake": [
+"Koondroka"
+],
+"walk": [
+"Ineendra"
+],
+"wall": [
+"Ikutra",
+"lkuta"
+],
+"wallet": [
+"Chowovu"
+],
+"want": [
+"Khsuula"
+],
+"war": [
+"Harbi",
+"kharbi"
+],
+"warning": [
+"digi"
+],
+"warship": [
+"manwari"
+],
+"wart": [
+"shterteegi"
+],
+"warthog": [
+"kirkiri"
+],
+"wash": [
+"Osha"
+],
+"waste": [
+"Bilaashi"
+],
+"watch": [
+"Sa'A",
+"Kuŕangala"
+],
+"water": [
+"Maayi",
+"maayi"
+],
+"watermelon": [
+"Itriki",
+"itiki"
+],
+"wave": [
+"Maŕiimbi",
+"mooji",
+"iyiimbi"
+],
+"wealth": [
+"Maaŕi",
+"kasbu"
+],
+"weapon": [
+"Hupu",
+"silaaha"
+],
+"wear": [
+"Vaaŕa"
+],
+"weather": [
+"Hawa"
+],
+"wedding": [
+"Haruusi"
+],
+"wednesday": [
+"Arabiya",
+"arabiya"
+],
+"week": [
+"Ayaamu"
+],
+"weight": [
+"Mpiimo"
+],
+"weird": [
+"Lamuuna",
+"Lamna"
+],
+"welcome": [
+"Igema"
+],
+"west": [
+"Maghribi",
+"gharbi"
+],
+"western": [
+"Maghribiini"
+],
+"wet": [
+"Maymaayi"
+],
+"whale": [
+"yama"
+],
+"wheat": [
+"Wiisha",
+"ngano",
+"khamadi"
+],
+"wheel": [
+"Shukaani",
+"gurtumu"
+],
+"while": [
+"Hata"
+],
+"whip": [
+"chiboonkʰo",
+"garbaashi"
+],
+"whistle": [
+"firiimbi",
+"fooji"
+],
+"white": [
+"Nelpé"
+],
+"whole": [
+"Yote"
+],
+"whore": [
+"ntokolo"
+],
+"why": [
+"Kakhsani"
+],
+"wick": [
+"ltaambi"
+],
+"width": [
+"balaari"
+],
+"wig": [
+"buruko"
+],
+"wild": [
+"Ipisi"
+],
+"will": [
+"Khsuula"
+],
+"willing": [
+"Khiira",
+"Khsuula"
+],
+"win": [
+"Khshindra"
+],
+"wind": [
+"Ipepo"
+],
+"window": [
+"Choŕoko",
+"idiriisha",
+"choloko"
+],
+"wine": [
+"Qamri",
+"wiino"
+],
+"wing": [
+"Mbawa"
+],
+"winner": [
+"Khshiindra"
+],
+"winter": [
+"Bardi"
+],
+"wipe": [
+"Paanguŕa"
+],
+"wire": [
+"Koranta",
+"filodifero"
+],
+"wisdom": [
+"Akhiŕi",
+"hikma"
+],
+"wish": [
+"Tamana"
+],
+"witch": [
+"saahiri",
+"sihiroole"
+],
+"witchcraft": [
+"geðogeeðo"
+],
+"witness": [
+"Shaahidi"
+],
+"wok": [
+"Khawaawa"
+],
+"woman": [
+"Muke"
+],
+"womanizer": [
+"shahaari"
+],
+"wonder": [
+"Yaabu"
+],
+"wood": [
+"Mbawo"
+],
+"wool": [
+"laana",
+"suufi"
+],
+"word": [
+"Kilma",
+"kilma"
+],
+"words": [
+"kalaamu"
+],
+"work": [
+"Kaazi",
+"shughuli"
+],
+"worker": [
+"Fuunzi",
+"Shaqaale"
+],
+"workshop": [
+"Chidukah"
+],
+"world": [
+"Duniya",
+"lmiingu"
+],
+"worms": [
+"nvuno"
+],
+"worry": [
+"Murugu",
+"Fikiri",
+"welweli"
+],
+"worship": [
+"ibaada"
+],
+"wound": [
+"Ijaraha",
+"chidhoondha",
+"ijaraha"
+],
+"wrist": [
+"Chiŕungo"
+],
+"writing": [
+"Ziina"
+],
+"wrong": [
+"Khaltá"
+],
+"yard": [
+"Yaardi",
+"yaardi"
+],
+"yawn": [
+"mwaayo"
+],
+"year": [
+"Maaka"
+],
+"yeast": [
+"khamiiri"
+],
+"yell": [
+"Lkelé"
+],
+"yellow": [
+"Mtaandanu"
+],
+"yes": [
+"Eeh"
+],
+"yesterday": [
+"Yana"
+],
+"ylon": [
+"naylooni"
+],
+"ymphomania": [
+"handaasa"
+],
+"yoghurt": [
+"ipataane"
+],
+"young": [
+"Chihaba"
+],
+"zanzibar": [
+"Nguuja",
+"Zanzibaari",
+"Zinjibaari"
+],
+"zero": [
+"Ntrupu"
+],
+"zipper": [
+"shinyeeri"
+]
+},
+"stand_ins": {
+"kh": [
+"letter",
+"khati"
+],
+"nu": [
+"house",
+"nuumba"
+],
+"ch": [
+"food",
+"chaakuja"
+],
+"ni": [
+"are",
+"ni"
+],
+"na": [
+"meat",
+"nama"
+],
+"mw": [
+"child",
+"mwaana"
+],
+"iz": [
+"milk",
+"iziwa"
+],
+"mu": [
+"woman",
+"muke"
+],
+"ij": [
+"stone",
+"ijiwe"
+],
+"ng": [
+"clothes",
+"nguwo"
+],
+"mp": [
+"ball",
+"mpiira"
+],
+"lu": [
+"stick",
+"luti"
+],
+"fi": [
+"morning",
+"fijiri"
+],
+"ma": [
+"water",
+"maayi"
+],
+"mk": [
+"mogadishu",
+"mkhodiisho"
+],
+"iw": [
+"sun",
+"iwa"
+],
+"ba": [
+"father",
+"baaba"
+],
+"pe": [
+"money",
+"peesa"
+],
+"mb": [
+"bad",
+"mbovu"
+],
+"ru": [
+"permission",
+"rukhsa"
+],
+"ns": [
+"fish",
+"nsi"
+],
+"mt": [
+"prophet",
+"mtume"
+],
+"ku": [
+"food",
+"kuja"
+],
+"ny": [
+"bird",
+"nyunyi"
+],
+"ka": [
+"like",
+"kana"
+],
+"da": [
+"medicine",
+"dawa"
+],
+"ee": [
+"gazelle",
+"eelo"
+],
+"la": [
+"must",
+"laazima"
+],
+"nd": [
+"inside",
+"ndraani"
+],
+"sa": [
+"journey",
+"safari"
+],
+"ge": [
+"maize",
+"gele"
+],
+"ga": [
+"car",
+"gaari"
+],
+"fu": [
+"happiness",
+"furaha"
+],
+"ke": [
+"tomorrow",
+"keesho"
+],
+"im": [
+"examination",
+"imtihaani"
+],
+"si": [
+"secret",
+"siri"
+],
+"wa": [
+"minister",
+"waziiri"
+],
+"wo": [
+"river",
+"wowi"
+],
+"iv": [
+"dust",
+"ivuumbi"
+],
+"du": [
+"world",
+"duniya"
+],
+"pi": [
+"second",
+"piili"
+],
+"su": [
+"good",
+"suura"
+],
+"lk": [
+"wall",
+"lkuta"
+],
+"st": [
+"buttons",
+"stezo"
+],
+"oo": [
+"thirst",
+"ooni"
+],
+"ki": [
+"know",
+"kiiwa"
+],
+"mi": [
+"stomach",
+"miimba"
+],
+"de": [
+"debt",
+"deeni"
+],
+"ji": [
+"friday",
+"jima"
+],
+"ta": [
+"sea",
+"tawala"
+],
+"za": [
+"old",
+"zamaani"
+],
+"ha": [
+"wedding",
+"haruusi"
+],
+"ya": [
+"yesterday",
+"yana"
+],
+"it": [
+"eye",
+"ito"
+],
+"sp": [
+"hospital",
+"spitaale"
+],
+"ða": [
+"gold",
+"ðahabu"
+],
+"sh": [
+"shirt",
+"shaati"
+],
+"am": [
+"america",
+"ameerika"
+],
+"qa": [
+"judge",
+"qaaði"
+],
+"ik": [
+"ten",
+"ikumi"
+],
+"hu": [
+"red",
+"huundru"
+],
+"if": [
+"spear",
+"ifumo"
+],
+"lw": [
+"paper",
+"lwarakha"
+],
+"af": [
+"health",
+"afiya"
+],
+"uk": [
+"honey",
+"uki"
+],
+"as": [
+"policeman",
+"askari"
+],
+"fa": [
+"horse",
+"farasi"
+],
+"ja": [
+"jacket",
+"jaaka"
+],
+"mo": [
+"death",
+"mowti"
+],
+"ra": [
+"comfort",
+"raaha"
+],
+"ul": [
+"pain",
+"ulaazo"
+],
+"in": [
+"liver",
+"inyi"
+],
+"nv": [
+"rain",
+"nvula"
+],
+"mn": [
+"door",
+"mnaango"
+],
+"bu": [
+"blanket",
+"buraangeeti"
+],
+"nf": [
+"monkey",
+"nfuye"
+],
+"me": [
+"table",
+"meeza"
+],
+"is": [
+"muslim",
+"islaamu"
+],
+"di": [
+"religion",
+"diini"
+],
+"il": [
+"knowledge",
+"ilmu"
+],
+"no": [
+"snake",
+"noka"
+],
+"sk": [
+"school",
+"skoola"
+],
+"ms": [
+"traveler",
+"msaafiri"
+],
+"un": [
+"flour",
+"unga"
+],
+"li": [
+"tongue",
+"limi"
+],
+"yu": [
+"joseph",
+"yuusufu"
+],
+"ad": [
+"manners",
+"adabu"
+],
+"lf": [
+"key",
+"lfuungulo"
+],
+"ih": [
+"favor",
+"ihsaani"
+],
+"us": [
+"face",
+"uso"
+],
+"al": [
+"thousand",
+"alfu"
+],
+"hi": [
+"math",
+"hisaabu"
+],
+"lp": [
+"sword",
+"lpaanga"
+]
+}
+}

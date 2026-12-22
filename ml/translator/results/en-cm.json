@@ -40,5 +40,14 @@
     "beams": 4,
     "ms_per_sentence": 410,
     "dictionary_word_accuracy": 43.8
+  },
+  "v3-context": {
+    "chrF++": 47.53,
+    "BLEU": 16.82,
+    "label": "v3-context",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 554,
+    "dictionary_word_accuracy": 52.2
   }
 }

@@ -83,6 +83,8 @@ def main():
                     help="repeat each dictionary word N times (with case variants) so the model memorizes them")
     ap.add_argument("--sentence-fraction", type=float, default=1.0,
                     help="use only this share of the training sentences (for a short dictionary top-up)")
+    ap.add_argument("--extra", type=Path, action="append", default=[],
+                    help="extra training TSV, e.g. data/synthetic.tsv from augment.py (repeatable)")
     ap.add_argument("--save-last", action="store_true",
                     help="keep the final weights instead of the best dev checkpoint")
     args = ap.parse_args()
@@ -111,8 +113,9 @@ def main():
     words = read_tsv(args.data / "train.tsv", args.direction, kinds={"word"})
     if args.word_repeat > 1:
         words = [v for w in words for v in word_variants(*w)] * args.word_repeat
-    train = sentences + words
-    print(f"training pairs: {len(sentences)} sentences + {len(words)} dictionary words")
+    extra = [pair for path in args.extra for pair in read_tsv(path, args.direction)]
+    train = sentences + words + extra
+    print(f"training pairs: {len(sentences)} sentences + {len(words)} dictionary words + {len(extra)} extra")
     dev = read_tsv(args.data / "dev.tsv", args.direction)[: args.dev_size]
 
     # Tokenize once; bucket by length so batches have little padding.
