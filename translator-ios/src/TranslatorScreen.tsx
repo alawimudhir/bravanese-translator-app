@@ -11,6 +11,8 @@ type Result = {
   dir: Direction;
   translation: Translation | null;
   error: string | null;
+  /** The technical reason, so a problem can be reported */
+  detail?: string;
   chunks: Chunk[];
   examples: Example[] | null;
 };
@@ -68,7 +70,10 @@ export function TranslatorScreen() {
         update({ translation: await translator.translate(t, stale) });
       } catch (err) {
         console.warn(err);
-        update({ error: 'This could not be translated. The dictionary results are below.' });
+        update({
+          error: 'This could not be translated. The dictionary results are below.',
+          detail: err instanceof Error ? err.message : String(err),
+        });
       }
     } else {
       update({ error: 'Sentence translation is not included in this build. The dictionary results are below.' });
@@ -185,7 +190,14 @@ export function TranslatorScreen() {
                   </View>
                 </>
               ) : result.error ? (
-                <Text style={styles.answerMessage}>{result.error}</Text>
+                <>
+                  <Text style={styles.answerMessage}>{result.error}</Text>
+                  {result.detail ? (
+                    <Text testID="error-detail" style={styles.also} selectable numberOfLines={8}>
+                      {result.detail}
+                    </Text>
+                  ) : null}
+                </>
               ) : (
                 <View style={styles.busy}>
                   <ActivityIndicator color="#fff" />
