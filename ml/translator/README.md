@@ -106,6 +106,27 @@ dictionary word back ("Mi hupenda chaakuja" → "Mi hupenda chakulaata").
 `--no-dictionary` shows the model alone. The app should do the
 same: dictionary first, model for sentences.
 
+## Toward 80%: speaker review and a bigger model
+
+The book-sentence scores above can't tell whether a translation is *right*. The plan:
+
+1. **Speaker review.** `review/make_sheet.py` writes `review/speaker_review.xlsx`: 193
+   everyday English sentences (`review/everyday_en.txt`) with the model's Chimini. A
+   speaker marks each Yes/No and corrects the wrong ones. The share of Yes is the accuracy
+   that counts. `review/import_sheet.py speaker_review.xlsx` prints it and saves the rows
+   as `data/speaker.tsv` for training.
+2. **Bigger model.** `train_nllb_colab.ipynb` (free Google Colab GPU) trains NLLB-200
+   600M (`train_nllb.py`) as one model for both directions, with `--extra` files such as
+   `data/speaker.tsv` and `data/sources.tsv`. `trim_vocab.py` then cuts its 256k-token
+   vocabulary to the ~45k tokens Chimini and English need (600M → 400M parameters), so
+   the int8 ONNX export is ~550 MB. `translate.py <folder> --direction en-cm|cm-en` runs it.
+
+Extra sources: `extract_sources.py` reads the Brava religious-poetry book (2,403 verse
+pairs) and Kisseberth's phrasing paper (348 examples). On their own they did not raise the
+small models' scores on the book-sentence test set (one more epoch with them: en-cm 42.9 → 42.9,
+cm-en 44.7 → 44.1 on dev), so the shipped small models don't include them. Their output is
+git-ignored because both works are copyrighted.
+
 ## Running it on iPhone
 
 `export.py` writes an int8-quantized ONNX encoder and decoder plus the SentencePiece

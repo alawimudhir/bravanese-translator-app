@@ -55,6 +55,8 @@ def main():
     ap.add_argument("--eval-every", type=int, default=2000)
     ap.add_argument("--word-repeat", type=int, default=2)
     ap.add_argument("--extra", type=Path, action="append", default=[])
+    ap.add_argument("--dev-size", type=int, default=200)
+    ap.add_argument("--test-size", type=int, default=0, help="0 = whole test set")
     ap.add_argument("--seed", type=int, default=13)
     args = ap.parse_args()
 
@@ -78,7 +80,7 @@ def main():
             pairs += read_tsv(path, direction)
         items += load(tok, pairs, src, tgt, args.max_len)
         print(f"{direction}: {len(pairs)} training pairs")
-    dev = {d: read_tsv(data / "dev.tsv", d)[:200] for d in ("cm-en", "en-cm")}
+    dev = {d: read_tsv(data / "dev.tsv", d)[: args.dev_size] for d in ("cm-en", "en-cm")}
 
     def collate(batch):
         pad = tok.pad_token_id
@@ -131,6 +133,7 @@ def main():
     for d in ("cm-en", "en-cm"):
         src, tgt = d.split("-")
         test = read_tsv(data / "test.tsv", d)
+        test = test[: args.test_size] if args.test_size else test
         hyps = translate(model, tok, [s for s, _ in test], src, tgt, device)
         results[d] = score(hyps, [t for _, t in test])
         lines = [f"# NLLB {d} test samples\n"] + [

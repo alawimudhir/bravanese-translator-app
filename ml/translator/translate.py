@@ -166,17 +166,46 @@ class Translator:
         self.tok = AutoTokenizer.from_pretrained(self.folder)
         self.model = ORTModelForSeq2SeqLM.from_pretrained(self.folder)
         self.extra = {}
+        self.old_ids = None  # set for a vocabulary-trimmed model (trim_vocab.py)
+        map_path = self.folder / "vocab_map.json"
+        if map_path.exists():
+            self.old_ids = json.loads(map_path.read_text())
+            self.new_id = {o: n for n, o in enumerate(self.old_ids)}
         if self.model.config.model_type == "m2m_100":  # NLLB: language codes pick the direction
             codes = {"cm": "swh_Latn", "en": "eng_Latn"}
             src, tgt = self.direction.split("-")
             self.tok.src_lang = codes[src]
-            self.extra["forced_bos_token_id"] = self.tok.convert_tokens_to_ids(codes[tgt])
+            self.extra["forced_bos_token_id"] = self._to_new(self.tok.convert_tokens_to_ids(codes[tgt]))
+
+    def _to_new(self, old):
+        return old if self.old_ids is None else self.new_id[old]
+
+    def _encode(self, text):
+        import torch
+        ids = self.tok(text)["input_ids"]
+        if self.old_ids is not None:
+            mapped = []
+            for i in ids:
+                if i in self.new_id:
+                    mapped.append(self.new_id[i])
+                    continue
+                # A token dropped by trim_vocab.py: spell it out in single characters.
+                piece = self.tok.convert_ids_to_tokens(i)
+                chars = ([piece[:2]] if piece.startswith("▁") else [piece[0]]) + list(piece[2 if piece.startswith("▁") else 1:])
+                for c in chars:
+                    cid = self.tok.convert_tokens_to_ids(c)
+                    mapped.append(self.new_id.get(cid, self.new_id[self.tok.unk_token_id]))
+            ids = mapped
+        t = torch.tensor([ids])
+        return {"input_ids": t, "attention_mask": torch.ones_like(t)}
 
     def generate(self, src, k):
         if self.model is None:
             self._load()
-        out = self.model.generate(**self.tok([src], return_tensors="pt"), num_beams=k,
+        out = self.model.generate(**self._encode(src), num_beams=k,
                                   num_return_sequences=k, max_new_tokens=128, **self.extra)
+        if self.old_ids is not None:
+            out = [[self.old_ids[i] for i in row] for row in out.tolist()]
         return self.tok.batch_decode(out, skip_special_tokens=True)  # best model score first
 
     def __call__(self, text):
