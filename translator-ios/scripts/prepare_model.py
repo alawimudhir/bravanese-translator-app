@@ -38,13 +38,23 @@ def trimmed(pieces, vocab):
     return [vocab["</s>"], vocab["<unk>"], vocab["<pad>"]] + [vocab[p] for p, _ in kept], kept
 
 
-def slice_rows(graph, name, rows, axis=0):
+def slice_vocabulary(graph, size, rows):
+    """Keep only `rows` in every weight with one entry per vocabulary item.
+
+    Depending on the exporter's version the output layer either shares the embedding
+    table or has a transposed copy of it, so this goes by shape, not by name.
+    """
+    names = []
     for init in graph.initializer:
-        if init.name == name:
-            data = np.take(numpy_helper.to_array(init), rows, axis=axis)
-            init.CopyFrom(numpy_helper.from_array(data, name))
-            return data
-    raise SystemExit(f"{name} not found; was the model exported with ml/translator/export.py?")
+        if size in init.dims:
+            data = np.take(numpy_helper.to_array(init), rows, axis=list(init.dims).index(size))
+            init.CopyFrom(numpy_helper.from_array(data, init.name))
+            names.append(init.name)
+    for node in graph.node:
+        for attr in node.attribute:
+            if attr.type == onnx.AttributeProto.GRAPH:
+                names += slice_vocabulary(attr.g, size, rows)
+    return names
 
 
 def forget_shapes(graph):
@@ -59,23 +69,25 @@ def forget_shapes(graph):
                         out.type.tensor_type.shape.dim[2].dim_param = "vocabulary"
 
 
-def prepare_encoder(src, dst, rows):
+def prepare_encoder(src, dst, size, rows):
     model = onnx.load(src)
-    slice_rows(model.graph, "embed_tokens.weight_quantized", rows)
+    if not slice_vocabulary(model.graph, size, rows):
+        raise SystemExit(f"{src}: no embedding table found")
+    forget_shapes(model.graph)
     onnx.checker.check_model(model)
     onnx.save(model, dst)
 
 
-def prepare_decoder(src, dst, rows):
+def prepare_decoder(src, dst, size, rows):
     model = onnx.load(src)
     g = model.graph
-    slice_rows(g, "model.shared.weight_merged_0_quantized", rows)
-    bias = slice_rows(g, "final_logits_bias_merged_0", rows, axis=1).copy()
+    names = slice_vocabulary(g, size, rows)
+    biases = [i for i in g.initializer if i.name in names and list(i.dims) == [1, len(rows)]]
+    if len(biases) != 1:
+        raise SystemExit(f"{src}: expected one output bias, found {len(biases)}")
+    bias = numpy_helper.to_array(biases[0]).copy()
     bias[0, PAD] = -1e9  # the padding token must never be generated
-    for init in g.initializer:
-        if init.name == "final_logits_bias_merged_0":
-            init.CopyFrom(numpy_helper.from_array(bias, init.name))
-
+    biases[0].CopyFrom(numpy_helper.from_array(bias, biases[0].name))
     forget_shapes(g)
 
     # Reorder the cache to follow the beams chosen in the last step.
@@ -129,8 +141,8 @@ def prepare(folder, direction):
         "nouns": optional("nouns.json", {"stand_ins": {}, "nouns": {}}),
     }
     OUT.mkdir(parents=True, exist_ok=True)
-    prepare_encoder(folder / "encoder_model.onnx", OUT / f"{direction}-encoder.onnx", src_rows)
-    prepare_decoder(folder / "decoder_model_merged.onnx", OUT / f"{direction}-decoder.onnx", tgt_rows)
+    prepare_encoder(folder / "encoder_model.onnx", OUT / f"{direction}-encoder.onnx", len(vocab), src_rows)
+    prepare_decoder(folder / "decoder_model_merged.onnx", OUT / f"{direction}-decoder.onnx", len(vocab), tgt_rows)
     (OUT / f"{direction}-data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")),
                                                 encoding="utf-8")
     size = sum(f.stat().st_size for f in OUT.glob(f"{direction}*")) / 1e6
