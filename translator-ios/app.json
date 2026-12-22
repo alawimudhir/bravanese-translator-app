@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Chimini Translator",
+    "slug": "chimini-translator",
+    "version": "1.0.0",
+    "platforms": ["ios"],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.alawimudhir.chiminitranslator",
+      "supportsTablet": true,
+      "infoPlist": {
+        "CFBundleDisplayName": "Chimini",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-status-bar",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0E7C86",
+          "image": "./assets/splash.png",
+          "imageWidth": 160
+        }
+      ]
+    ]
+  }
+}

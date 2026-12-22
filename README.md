@@ -21,6 +21,11 @@ Android app later from the same code.
   that brings back the words you missed or haven't seen in a while.
 - Progress is saved in the browser. There are no accounts yet.
 
+## iPhone translator
+
+The translator is also a separate iPhone app that works offline: see
+[`translator-ios/`](translator-ios/README.md).
+
 ## Run it
 
 ```bash

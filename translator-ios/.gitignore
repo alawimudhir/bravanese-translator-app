@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+/ios
+/android
+expo-env.d.ts
+# The trained models are too big for git; see README.md
+assets/model/*.onnx
+assets/model/*.json
+build/
+shots/
+build.log

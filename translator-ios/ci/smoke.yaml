@@ -1,0 +1,37 @@
+appId: com.alawimudhir.chiminitranslator
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "thank you"
+    timeout: 60000
+- takeScreenshot: 1-home
+# A dictionary answer. With the stand-in models it is the word-by-word list that matters.
+- tapOn: "thank you"
+- extendedWaitUntil:
+    visible: "Example sentences"
+    timeout: 90000
+- takeScreenshot: 2-phrase
+- tapOn: "Clear text"
+- tapOn:
+    id: "input"
+- inputText: "The child is reading a book at school."
+- takeScreenshot: 3-typing
+- tapOn:
+    id: "translate"
+- extendedWaitUntil:
+    visible:
+      id: "translation"
+    timeout: 90000
+- takeScreenshot: 4-sentence
+- assertVisible: "Automatic translation.*"
+- tapOn: "Swap languages"
+- extendedWaitUntil:
+    visible: "Type Chimini|.*[a-z].*"
+    timeout: 5000
+- tapOn:
+    id: "translate"
+- extendedWaitUntil:
+    visible:
+      id: "translation"
+    timeout: 90000
+- takeScreenshot: 5-back-to-english
