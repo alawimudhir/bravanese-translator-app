@@ -85,7 +85,7 @@ jobs:
           xcodebuild -workspace ios/*.xcworkspace -scheme "$(basename ios/*.xcworkspace .xcworkspace)" \
             -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
             -derivedDataPath build ARCHS="$(uname -m)" ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO > build.log 2>&1 \
-            || { grep -E 'error:|fatal|FAILED' build.log | head -40; tail -40 build.log; exit 1; }
+            || { head -60 build.log | cut -c1-600; echo ...; grep -E '(^|[^r]:|\s)(fatal )?error: |FAILED' build.log | grep -v ' -\[' | head -40; tail -60 build.log | cut -c1-600; exit 1; }
           du -sh build/Build/Products/Release-iphonesimulator/*.app
       - name: Translate on a simulator
         env:
