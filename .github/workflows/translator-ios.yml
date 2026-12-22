@@ -57,7 +57,7 @@ jobs:
   simulator:
     needs: model
     runs-on: macos-26-intel # the Apple silicon runners were out of capacity
-    timeout-minutes: 75
+    timeout-minutes: 120
     defaults:
       run:
         working-directory: translator-ios
@@ -90,12 +90,17 @@ jobs:
       - name: Translate on a simulator
         env:
           MAESTRO_CLI_NO_ANALYTICS: 1
+          MAESTRO_DRIVER_STARTUP_TIMEOUT: 900000 # milliseconds; these runners are slow
         run: |
           curl -fsSL https://get.maestro.mobile.dev | bash
+          # Boot messages repeat many times a second, so keep them out of the log.
           UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; print([d['udid'] for r,ds in sorted(json.load(sys.stdin)['devices'].items()) if 'iOS' in r for d in ds if d['name'].startswith('iPhone')][-1])")
-          xcrun simctl boot "$UDID" && xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl boot "$UDID" && xcrun simctl bootstatus "$UDID" -b > /dev/null
           xcrun simctl install "$UDID" build/Build/Products/Release-iphonesimulator/*.app
           mkdir -p shots && cd shots
+          xcrun simctl launch "$UDID" com.alawimudhir.chiminitranslator
+          sleep 45
+          xcrun simctl io "$UDID" screenshot 0-launch.png
           status=0
           ~/.maestro/bin/maestro --device "$UDID" test ../ci/smoke.yaml || status=$?
           [ $status = 0 ] || xcrun simctl io "$UDID" screenshot failed.png
