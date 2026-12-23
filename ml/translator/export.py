@@ -22,11 +22,15 @@ HERE = Path(__file__).resolve().parent
 def write_dictionary(path):
     """Ship the dictionary's word pairs next to the model, for translate.py's lookups."""
     pairs = []
-    with open(HERE / "data" / "train.tsv", encoding="utf-8") as f:
-        for line in f:
-            cm, en, kind = line.rstrip("\n").split("\t")
-            if kind == "word":
-                pairs.append([cm, en])
+    # data/lexicon2004.tsv (extract_lexicon.py) is optional and adds the 2004 lexicon's words.
+    for name in ("train.tsv", "lexicon2004.tsv"):
+        if not (HERE / "data" / name).exists():
+            continue
+        with open(HERE / "data" / name, encoding="utf-8") as f:
+            for line in f:
+                cm, en, kind = line.rstrip("\n").split("\t")
+                if kind == "word" and [cm, en] not in pairs:
+                    pairs.append([cm, en])
     path.write_text(json.dumps(sorted(pairs), ensure_ascii=False), encoding="utf-8")
 
 

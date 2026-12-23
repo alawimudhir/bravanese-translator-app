@@ -2,3 +2,4 @@ models/
 __pycache__/
 data/sources.tsv
 data/speaker.tsv
+data/lexicon2004.tsv

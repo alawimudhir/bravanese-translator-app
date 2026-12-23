@@ -39,6 +39,41 @@ def words(text):
     return re.findall(r"[\w'’]+", fold(text))
 
 
+IRREGULAR = {
+    "ate": "eat", "eaten": "eat", "went": "go", "gone": "go", "came": "come", "saw": "see",
+    "seen": "see", "gave": "give", "given": "give", "took": "take", "taken": "take",
+    "made": "make", "said": "say", "told": "tell", "bought": "buy", "brought": "bring",
+    "drank": "drink", "slept": "sleep", "sat": "sit", "stood": "stand", "ran": "run",
+    "wrote": "write", "written": "write", "knew": "know", "known": "know", "found": "find",
+    "got": "get", "had": "have", "has": "have", "did": "do", "does": "do", "was": "be",
+    "were": "be", "is": "be", "are": "be", "am": "be", "children": "child", "men": "man",
+    "women": "woman", "feet": "foot", "teeth": "tooth", "mice": "mouse", "people": "person",
+    "wives": "wife", "knives": "knife", "lives": "life", "leaves": "leaf", "thieves": "thief",
+    "fell": "fall", "flew": "fly", "grew": "grow", "held": "hold", "left": "leave", "lost": "lose",
+    "met": "meet", "paid": "pay", "sold": "sell", "sent": "send", "spoke": "speak", "thought": "think",
+    "understood": "understand", "woke": "wake", "won": "win", "wore": "wear", "built": "build",
+    "caught": "catch", "taught": "teach", "fought": "fight", "felt": "feel", "kept": "keep",
+    "began": "begin", "broke": "break", "chose": "choose", "drove": "drive", "forgot": "forget",
+    "hid": "hide", "hit": "hit", "hurt": "hurt", "lay": "lie", "rode": "ride", "rose": "rise",
+    "sang": "sing", "swam": "swim", "threw": "throw",
+}
+
+
+def base_forms(word):
+    """Dictionary forms to try for an inflected English word: ate -> eat, dogs -> dog."""
+    if " " in word:
+        return []
+    out = [IRREGULAR[word]] if word in IRREGULAR else []
+    for suffix, repl in (("ies", "y"), ("ves", "f"), ("es", ""), ("s", ""), ("ied", "y"),
+                         ("ed", ""), ("ed", "e"), ("ing", ""), ("ing", "e"), ("er", ""), ("est", "")):
+        if word.endswith(suffix) and len(word) - len(suffix) >= 3:
+            stem = word[: -len(suffix)] + repl
+            out.append(stem)
+            if len(stem) > 3 and stem[-1] == stem[-2]:  # stopped -> stopp -> stop
+                out.append(stem[:-1])
+    return out
+
+
 def english_keys(gloss):
     """'to spit' -> {'spit'}; 'tough, stubborn' -> {'tough', 'stubborn'}."""
     keys = set()
@@ -65,8 +100,14 @@ class Dictionary:
 
     def lookup(self, text):
         k = " ".join(words(text))
+        self.matched = k
         if self.direction == "en-cm":
             k = re.sub(r"^(to|a|an|the) ", "", k)
+            for form in [k] + base_forms(k):
+                if form in self.index:
+                    self.matched = form
+                    return list(dict.fromkeys(self.index[form]))
+            return []
         return list(dict.fromkeys(self.index.get(k, [])))
 
     def word_hints(self, text):
@@ -213,7 +254,10 @@ class Translator:
         if self.dic and len(words(text)) <= 3:
             found = self.dic.lookup(text)
             if found:
-                return " / ".join(found), {}, True
+                note = True
+                if self.dic.matched != re.sub(r"^(to|a|an|the) ", "", " ".join(words(text))):
+                    note = self.dic.matched  # an inflected word: say which form was looked up
+                return " / ".join(found), {}, note
         candidates = self.generate(text, self.n)
         hints = self.dic.word_hints(text) if self.dic else {}
         best = candidates[0]
@@ -240,8 +284,10 @@ def main():
     translator = Translator(args.model, args.direction, not args.no_dictionary, args.candidates)
     best, hints, from_dictionary = translator(" ".join(args.text))
     print(best)
-    if from_dictionary:
+    if from_dictionary is True:
         print("(from the dictionary)")
+    elif from_dictionary:
+        print(f"(from the dictionary, as \"{from_dictionary}\"; the form may differ)")
     for w, opts in hints.items():
         print(f"  {w}: {' / '.join(opts[:4])}")
 

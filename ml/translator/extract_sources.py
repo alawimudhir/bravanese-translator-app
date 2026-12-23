@@ -72,6 +72,8 @@ def poems(path):
         common = sorted(set(a) & set(b))
         if common and len(common) >= 0.6 * max(len(a), len(b)):
             for k in common:
+                if "Abridged as" in a[k] + b[k]:
+                    continue  # list of poem titles, not verses
                 cm = fold_chimiini(strip_note_marks(a[k])).replace("= =", "").replace("=", "")
                 en = strip_note_marks(b[k])
                 pairs.append((cm, en, "poem"))
