@@ -1,0 +1,132 @@
+name: iPhone translator
+on:
+  pull_request:
+    paths:
+      - 'translator-ios/**'
+      - 'src/lib/translate.ts'
+      - 'src/data/**'
+      - '.github/workflows/translator-ios.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  EXPO_NO_TELEMETRY: 1
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: translator-ios
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: translator-ios/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+
+  # The trained Chimini models are not in git, so use the public ones they started from.
+  model:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12' # optimum's exporter does not work on 3.14 yet
+      - id: cache
+        uses: actions/cache@v4
+        with:
+          path: translator-ios/assets/model
+          key: base-model-${{ hashFiles('translator-ios/ci/export_base_model.py', 'translator-ios/scripts/prepare_model.py') }}
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install 'transformers<5' 'optimum-onnx[onnxruntime]' onnx sentencepiece
+          python translator-ios/ci/export_base_model.py /tmp/base
+          python translator-ios/scripts/prepare_model.py --en-cm /tmp/base/en-cm-onnx --cm-en /tmp/base/cm-en-onnx
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check that the models load and translate
+        working-directory: translator-ios
+        run: |
+          npm ci
+          node --experimental-strip-types ci/check_model.ts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: base-model
+          path: translator-ios/assets/model
+          retention-days: 3
+
+  simulator:
+    needs: model
+    runs-on: macos-26-intel # the Apple silicon runners were out of capacity
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: translator-ios
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: translator-ios/package-lock.json
+      - uses: actions/download-artifact@v4
+        with:
+          name: base-model
+          path: translator-ios/assets/model
+      - name: Use the newest Xcode
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
+          xcodebuild -version
+          xcrun simctl list devices available | grep -E '^--|iPhone' | tail -20
+      - run: npm ci
+      - run: npx expo prebuild --platform ios
+      - name: Build
+        run: |
+          set -o pipefail
+          xcodebuild -workspace ios/*.xcworkspace -scheme "$(basename ios/*.xcworkspace .xcworkspace)" \
+            -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build ARCHS="$(uname -m)" ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO -IDEBuildingContinueBuildingAfterErrors=YES > build.log 2>&1 \
+            || { head -60 build.log | cut -c1-600; echo ...; grep -E '(^|[^r]:|\s)(fatal )?error: |FAILED' build.log | grep -v ' -\[' | head -40; tail -60 build.log | cut -c1-600; exit 1; }
+          du -sh build/Build/Products/Release-iphonesimulator/*.app
+      - name: Translate on a simulator
+        env:
+          MAESTRO_CLI_NO_ANALYTICS: 1
+          MAESTRO_DRIVER_STARTUP_TIMEOUT: 900000 # milliseconds; these runners are slow
+        run: |
+          curl -fsSL https://get.maestro.mobile.dev | bash
+          # Boot messages repeat many times a second, so keep them out of the log.
+          UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; print([d['udid'] for r,ds in sorted(json.load(sys.stdin)['devices'].items()) if 'iOS' in r for d in ds if d['name'].startswith('iPhone')][-1])")
+          xcrun simctl boot "$UDID" && xcrun simctl bootstatus "$UDID" -b > /dev/null
+          xcrun simctl install "$UDID" build/Build/Products/Release-iphonesimulator/*.app
+          mkdir -p shots && cd shots
+          xcrun simctl launch "$UDID" com.alawimudhir.chiminitranslator
+          sleep 45
+          xcrun simctl io "$UDID" screenshot 0-launch.png
+          status=0
+          ~/.maestro/bin/maestro --device "$UDID" test ../ci/smoke.yaml || status=$?
+          find ~/.maestro/tests -name '*.png' -exec cp {} . \;
+          xcrun simctl io "$UDID" screenshot 9-end.png
+          [ $status = 0 ] || {
+            xcrun simctl spawn "$UDID" log show --last 15m --style compact --predicate 'process == "ChiminiTranslator" AND (subsystem BEGINSWITH "com.facebook.react" OR messageType == error)' | tail -40 | cut -c1-500
+          }
+          exit $status
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: translator-ios/shots
+          if-no-files-found: ignore
+      - name: Print small copies of the screenshots
+        if: always()
+        run: |
+          for f in $(find shots -maxdepth 1 -name '*.png'); do
+            sips -Z 1100 -s format jpeg -s formatOptions 60 "$f" --out /tmp/s.jpg >/dev/null
+            echo "SHOT $(basename "$f" .png) $(base64 -i /tmp/s.jpg | tr -d '\n')"
+          done

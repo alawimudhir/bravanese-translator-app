@@ -20,11 +20,16 @@
     },
     "web": {
       "favicon": "./assets/favicon.png",
-      "output": "single",
+      "output": "static",
       "bundler": "metro"
     },
     "plugins": [
-      "expo-router"
+      [
+        "expo-router",
+        {
+          "apiRoutes": true
+        }
+      ]
     ],
     "scheme": "chimini"
   }

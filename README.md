@@ -21,6 +21,11 @@ Android app later from the same code.
   that brings back the words you missed or haven't seen in a while.
 - Progress is saved in the browser. There are no accounts yet.
 
+## iPhone translator
+
+The translator is also a separate iPhone app that works offline: see
+[`translator-ios/`](translator-ios/README.md).
+
 ## Run it
 
 ```bash
@@ -30,10 +35,52 @@ npm test             # lesson builder, grading, streak and review rules
 npm run typecheck
 ```
 
-To build the static site run `npx expo export --platform web`. That writes `dist/`,
-and you can upload it to any static host (Netlify, Vercel, Cloudflare Pages,
-GitHub Pages). For hosts that serve deep links like `/lesson/family-1` directly,
-copy `dist/index.html` to `dist/404.html` or set up a single-page-app fallback.
+To build the site run `npx expo export --platform web`. That writes
+`dist/client` (the pages) and `dist/server` (the AI translator's API route).
+`dist/client` alone still works on any static host (Netlify, Vercel, Cloudflare
+Pages, GitHub Pages): lessons and the offline dictionary work, and the AI
+translation shows a "not set up" note. For the AI part, deploy to a host that
+runs Expo Router API routes, such as Expo Hosting (`npx eas-cli@latest deploy`),
+and set `ANTHROPIC_API_KEY` as a server environment variable there.
+
+## Translator
+
+The Translator screen (button at the top of the home page) translates English ⇄
+Chimini in two layers:
+
+1. **Offline dictionary.** Word-by-word lookup across 9,764 entries and a search
+   of 34,056 example sentences. It matches set phrases ("thank you"), English
+   plurals and verb forms, Chimini plurals (waana → mwaana), the locative -ni,
+   common prefixes and endings, and both spellings (the word list's `Ntratru`,
+   `Mbiŕi`, `muntru` and Kisseberth's `tatu`, `mbili`, `muuntʰu`).
+2. **AI translation** (`src/app/api/translate+api.ts`). For each request the
+   server picks the matching dictionary entries and up to 30 example sentences,
+   adds the grammar notes in `src/lib/grammar.ts`, and asks Claude
+   (`claude-opus-5-5`) for a translation. It can translate words and sentences
+   the sources don't cover directly by following the patterns in the examples,
+   and it marks each piece as dictionary, example or inferred, with a
+   confidence level. The API key stays on the server.
+
+To try the AI part locally:
+
+```bash
+ANTHROPIC_API_KEY=sk-ant-... npm run web
+```
+
+The data is built from two sources:
+
+```
+content/sources/chimini-dictionary.json   community word list (English → Chimini)
+content/build_dictionary.py               merges it with the 2019 Kisseberth lexicon PDF
+src/data/dictionary.json, examples.json   the output the translator loads
+```
+
+```bash
+python3 content/build_dictionary.py --pdf path/to/Kisseberth-Chimiini-Lexicon-2019.pdf
+```
+
+The PDF parser is heuristic, so some glosses and example pairs are cut or
+merged wrongly. A speaker should spot-check them, and the AI's "inferred" parts.
 
 ## Course content
 
@@ -70,10 +117,16 @@ src/lib/exercises.ts         turns a lesson into a list of exercises
 src/lib/grade.ts, answer.ts  checking answers
 src/lib/progress-core.ts     XP, streak and spaced-review rules
 src/lib/progress.tsx         saves progress on the device
+src/app/translate.tsx        translator screen
+src/app/api/translate+api.ts AI translation endpoint (server)
+src/lib/translate.ts         dictionary lookup, word-by-word and example search
+src/lib/grammar.ts, ai-prompt.ts  what the AI is told
 ```
 
 ## Source and credit
 
 Words, glosses and example sentences come from C. W. Kisseberth et al.,
-*Chimiini Lexicon and Chrestomathy* (2016). Confirm the authors' terms before
+*Chimiini Lexicon and Chrestomathy* (2016). The translator also uses Charles
+W. Kisseberth, *Contributions to the Description of Chimiini #1: Chimiini Lexicon
+and Chrestomathy* (draft of 12-25-2019) and the community Chimini word list. Confirm the authors' terms before
 publishing the app publicly.
