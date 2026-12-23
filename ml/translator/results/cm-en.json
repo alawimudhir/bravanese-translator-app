@@ -1,0 +1,53 @@
+{
+  "fine-tuned": {
+    "chrF++": 46.1,
+    "BLEU": 27.23,
+    "label": "fine-tuned",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 338
+  },
+  "swahili-base": {
+    "chrF++": 10.58,
+    "BLEU": 0.31,
+    "label": "swahili-base",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 463
+  },
+  "int8-onnx": {
+    "chrF++": 46.38,
+    "BLEU": 27.65,
+    "label": "int8-onnx",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 500
+  },
+  "v2-dictionary": {
+    "chrF++": 46.02,
+    "BLEU": 27.47,
+    "label": "v2-dictionary",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 159,
+    "dictionary_word_accuracy": 31.0
+  },
+  "v1": {
+    "chrF++": 46.1,
+    "BLEU": 27.23,
+    "label": "v1",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 140,
+    "dictionary_word_accuracy": 26.8
+  },
+  "v3-context": {
+    "chrF++": 47.15,
+    "BLEU": 28.48,
+    "label": "v3-context",
+    "sentences": 1000,
+    "beams": 4,
+    "ms_per_sentence": 162,
+    "dictionary_word_accuracy": 39.8
+  }
+}
