@@ -12,7 +12,8 @@ It is only the translator; the learning course stays in the web app one folder u
 You need a Mac with [Xcode](https://apps.apple.com/app/xcode/id497799835) 26.4 or later and
 [Node.js](https://nodejs.org) 22.13 or later, and an iPhone on iOS 16.4 or later. A free Apple ID is enough.
 
-1. Add the model files (they are too big for git). Either unzip `chimini-iphone-model.zip`
+1. Add the model files (they are too big for git). Skip this if `assets/model/` already has
+   them, as in the `chimini-translator-iphone-app.zip` download. Either unzip `chimini-iphone-model.zip`
    into `assets/model/`, or make them from the exported models:
 
    ```bash
@@ -61,6 +62,12 @@ the same as the original models:
 |---|---|---|
 | Original export | chrF++ 47.5, BLEU 16.8 | chrF++ 47.2, BLEU 28.5 |
 | This app's code | chrF++ 47.7, BLEU 16.9 | chrF++ 47.1, BLEU 28.5 |
+
+Two fixes for the packages underneath, both safe to drop once upstream catches up:
+
+- `plugins/onnxruntime-c` takes ONNX Runtime from Microsoft's NuGet package, because the
+  usual CocoaPods download has a [broken certificate](https://github.com/microsoft/onnxruntime/issues/34408).
+- `patches/` makes `onnxruntime-react-native` 1.24.3 build with React Native 0.88.
 
 ## Checks
 
